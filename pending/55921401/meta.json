@@ -1,0 +1,30 @@
+{
+  "id": "55921401",
+  "name": "Sad Sounds",
+  "category": "mega-kill",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "NoFaceHead",
+      "isNew": true,
+      "newAuthorUrl": ""
+    }
+  ],
+  "filenameBase": "Sad Sounds",
+  "zip": {
+    "path": "pending/55921401/Sad Sounds.zip",
+    "sha": "a5002ba455e95e52e01ae6e059214bd160ca1630",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/55921401/Sad Sounds.webp",
+    "sha": "c97779d32decf326edac342fd36165419c9d7978",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1795943315732,
+  "ipFingerprint": "_OFX3x6P6oRNSG8LZFolIi3f"
+}
