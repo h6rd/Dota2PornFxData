@@ -1,0 +1,30 @@
+{
+  "id": "c40d3a27",
+  "name": "Maryday",
+  "category": "other",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "Levi",
+      "isNew": true,
+      "newAuthorUrl": ""
+    }
+  ],
+  "filenameBase": "Maryday",
+  "zip": {
+    "path": "pending/c40d3a27/Maryday.zip",
+    "sha": "83cfe99d26b5c68d0b755b2baccaa4df29e6ed17",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/c40d3a27/Maryday.webp",
+    "sha": "30257a963b74927eb679be981a6b7239a13b0f99",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1795976240326,
+  "ipFingerprint": "1ojBA14rNWzMpakGriF6Puj2"
+}
