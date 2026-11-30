@@ -1,0 +1,33 @@
+{
+  "id": "27bdd092",
+  "name": "Windranger Arcana",
+  "category": "heroes",
+  "heroName": "Windranger",
+  "subcategory": null,
+  "tags": {
+    "effects": true,
+    "icons": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "bldthx",
+      "isNew": true,
+      "newAuthorUrl": "https://t.me/vpkbldthx"
+    }
+  ],
+  "filenameBase": "Windranger Arcana",
+  "zip": {
+    "path": "pending/27bdd092/Windranger Arcana.zip",
+    "sha": "13a2c29b54b847e95e20abf28b8fec1d31b30f29",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/27bdd092/Windranger Arcana.webp",
+    "sha": "4a1a5b15d061578dcad18d6ae910c1fa6ebdada0",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1796042364888,
+  "ipFingerprint": "GQxfYS2JEl-46RWgWAf5UjwJ"
+}
