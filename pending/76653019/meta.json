@@ -1,0 +1,30 @@
+{
+  "id": "76653019",
+  "name": "Kez Itachi Vip",
+  "category": "heroes",
+  "heroName": "Kez",
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "kostyan",
+      "isNew": true,
+      "newAuthorUrl": "https://t.me/PrivetKakNastroenie"
+    }
+  ],
+  "filenameBase": "Kez Itachi Vip",
+  "zip": {
+    "path": "pending/76653019/Kez Itachi Vip.zip",
+    "sha": "67858cba995bceac3e31e85c467e30bb12725023",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/76653019/Kez Itachi Vip.webp",
+    "sha": "4de8d7c4498586bcdd0626b2816cc0c795c5ee35",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1796062847961,
+  "ipFingerprint": "Zv-Go8bofEH0MSy8jXG7caJ0"
+}
