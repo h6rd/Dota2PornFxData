@@ -1,0 +1,30 @@
+{
+  "id": "dc8898fd",
+  "name": "Rick Laugh Music",
+  "category": "music",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "schizoware",
+      "isNew": true,
+      "newAuthorUrl": "https://schizoware.cc/"
+    }
+  ],
+  "filenameBase": "Rick Laugh Music",
+  "zip": {
+    "path": "pending/dc8898fd/Rick Laugh Music.zip",
+    "sha": "7a311c6893c383982661457dbb5c5b5e69471aad",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/dc8898fd/Rick Laugh Music.webp",
+    "sha": "ee2148bcf5f6f968667189eb4ddd4e435129e60f",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1796079941087,
+  "ipFingerprint": "zU9Z7aYvuiLIsR4bxXyjXUzd"
+}
