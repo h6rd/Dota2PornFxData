@@ -1,0 +1,30 @@
+{
+  "id": "5b93afc6",
+  "name": "Viper Hollow Purple Fixed",
+  "category": "heroes",
+  "heroName": "Viper",
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "archikun",
+      "isNew": true,
+      "newAuthorUrl": ""
+    }
+  ],
+  "filenameBase": "Viper Hollow Purple Fixed",
+  "zip": {
+    "path": "pending/5b93afc6/Viper Hollow Purple Fixed.zip",
+    "sha": "bd87fdba560b89b929af503ce901097dae38f9bb",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/5b93afc6/Viper Hollow Purple Fixed.webp",
+    "sha": "d1d9212936ae1a6395b71eb62000ef52d18a753f",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1796131215801,
+  "ipFingerprint": "FBWYCcXECHQ8arkt9xANZUAZ"
+}
