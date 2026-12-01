@@ -1,0 +1,30 @@
+{
+  "id": "70772010",
+  "name": "Monkey King Bart Update",
+  "category": "item-icons",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "c0nf1",
+      "isNew": true,
+      "newAuthorUrl": "https://steamcommunity.com/id/c0nf1/"
+    }
+  ],
+  "filenameBase": "Monkey King Bart Update",
+  "zip": {
+    "path": "pending/70772010/Monkey King Bart Update.zip",
+    "sha": "75c4fd9402998c491bdcaaad7df54169fd84ceb7",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/70772010/Monkey King Bart Update.webp",
+    "sha": "fd44702ee4caca6e9a626ff6967a30fa7ff1eb09",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1796126089143,
+  "ipFingerprint": "PSAsJie4ybUM2zvAJ-zJhQEu"
+}
