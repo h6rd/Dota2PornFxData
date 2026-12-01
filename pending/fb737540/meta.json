@@ -1,0 +1,32 @@
+{
+  "id": "fb737540",
+  "name": "Anti Mage Sergayy",
+  "category": "heroes",
+  "heroName": "Anti-Mage",
+  "subcategory": null,
+  "tags": {
+    "icons": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "Kaspolter",
+      "isNew": true,
+      "newAuthorUrl": ""
+    }
+  ],
+  "filenameBase": "Anti Mage Sergayy",
+  "zip": {
+    "path": "pending/fb737540/Anti Mage Sergayy.zip",
+    "sha": "031bd0edc0a89a872ff0f58a25f4d70a30460ef3",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/fb737540/Anti Mage Sergayy.webp",
+    "sha": "1a581222c1052ed913cc59b78e37cbf18e34b9a7",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1796134710105,
+  "ipFingerprint": "RMxr8HEB2LcG4L9_R20MzkC9"
+}
