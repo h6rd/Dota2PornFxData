@@ -1,0 +1,30 @@
+{
+  "id": "23c0ec5b",
+  "name": "Show Networth",
+  "category": "parts",
+  "heroName": null,
+  "subcategory": "scoreboard",
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "bleaked",
+      "isNew": true,
+      "newAuthorUrl": "https://t.me/bleaked"
+    }
+  ],
+  "filenameBase": "Show Networth",
+  "zip": {
+    "path": "pending/23c0ec5b/Show Networth.zip",
+    "sha": "4fbbd7832966f69f8e132e1c6b4eeea22a6c5d30",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/23c0ec5b/Show Networth.webp",
+    "sha": "b95947dceaef14bd4f715751ac006f6795911edd",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1796200848035,
+  "ipFingerprint": "mBZi860N0BFftpSD07aV_8mu"
+}
