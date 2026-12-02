@@ -1,0 +1,34 @@
+{
+  "id": "d3c0c66c",
+  "name": "Largo Larg",
+  "category": "hero-sounds",
+  "heroName": "Largo",
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "Липтон 7319",
+      "isNew": false
+    },
+    {
+      "type": "preview",
+      "url": "https://youtu.be/8pyn6UlGNvs",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Largo Larg",
+  "zip": {
+    "path": "pending/d3c0c66c/Largo Larg.zip",
+    "sha": "fe7a56745c166159e6b9bb1c2b9f5d6e485635aa",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/d3c0c66c/Largo Larg.webp",
+    "sha": "09b38ab5f9e6118430b9a7abc84534e8a9ad65d9",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1796237119267,
+  "ipFingerprint": "QFzz-aRsA4EoyBFADygqn__B"
+}
