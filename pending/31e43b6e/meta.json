@@ -1,0 +1,32 @@
+{
+  "id": "31e43b6e",
+  "name": "Spectre Crescent Huntress",
+  "category": "heroes",
+  "heroName": "Spectre",
+  "subcategory": null,
+  "tags": {
+    "effects": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "bldthx",
+      "isNew": true,
+      "newAuthorUrl": "https://t.me/vpkbldthx"
+    }
+  ],
+  "filenameBase": "Spectre Crescent Huntress",
+  "zip": {
+    "path": "pending/31e43b6e/Spectre Crescent Huntress.zip",
+    "sha": "9b039d346dae195ce57caa35d12385c0180bbffd",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/31e43b6e/Spectre Crescent Huntress.webp",
+    "sha": "fbc854cfe901d703dd02e83e084dcab393b746e4",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1796206033565,
+  "ipFingerprint": "yaKX51S6bQeyVbRzHIT4WSQB"
+}
