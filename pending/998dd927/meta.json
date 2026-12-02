@@ -1,0 +1,30 @@
+{
+  "id": "998dd927",
+  "name": "Tinker Peashooter Turrets",
+  "category": "herofx",
+  "heroName": "Tinker",
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "edict",
+      "isNew": true,
+      "newAuthorUrl": ""
+    }
+  ],
+  "filenameBase": "Tinker Peashooter Turrets",
+  "zip": {
+    "path": "pending/998dd927/Tinker Peashooter Turrets.zip",
+    "sha": "0048a481a611a73dc4c94c201c157b5c3116c1d3",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/998dd927/Tinker Peashooter Turrets.webp",
+    "sha": "7348dfc912eda94ed855a053cc7d772abd16963c",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1796215796907,
+  "ipFingerprint": "zGi_HL_-c0zclEstONQMlc77"
+}
