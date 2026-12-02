@@ -1,0 +1,32 @@
+{
+  "id": "48e24393",
+  "name": "Broodmother Bee Swarm",
+  "category": "herofx",
+  "heroName": "Broodmother",
+  "subcategory": null,
+  "tags": {
+    "effects": true,
+    "icons": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "beedota",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Broodmother Bee Swarm",
+  "zip": {
+    "path": "pending/48e24393/Broodmother Bee Swarm.zip",
+    "sha": "55b32978a51e2b7de60ae78dafbfd057129daf73",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/48e24393/Broodmother Bee Swarm.webp",
+    "sha": "ca7abc8e532cb0a8bd3ec32dc663d1639b0f7951",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1796207052843,
+  "ipFingerprint": "wm7d1ksGcMMWQfjQ1VjCfF7K"
+}
