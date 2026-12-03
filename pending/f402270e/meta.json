@@ -1,0 +1,30 @@
+{
+  "id": "f402270e",
+  "name": "Tinker Peashooter",
+  "category": "herofx",
+  "heroName": "Tinker",
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "edict",
+      "isNew": true,
+      "newAuthorUrl": ""
+    }
+  ],
+  "filenameBase": "Tinker Peashooter",
+  "zip": {
+    "path": "pending/f402270e/Tinker Peashooter.zip",
+    "sha": "368a653fa1e645e905f38522a35e96519df18e7d",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/f402270e/Tinker Peashooter.webp",
+    "sha": "7348dfc912eda94ed855a053cc7d772abd16963c",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1796288897653,
+  "ipFingerprint": "IW2pqPqKFB-dwJPxA_A3RXrR"
+}
