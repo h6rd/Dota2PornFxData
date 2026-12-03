@@ -1,0 +1,32 @@
+{
+  "id": "d54c4031",
+  "name": "Tokyo Ghoul Bg",
+  "category": "backgrounds",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {
+    "video": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "sont6na",
+      "isNew": true,
+      "newAuthorUrl": ""
+    }
+  ],
+  "filenameBase": "Tokyo Ghoul Bg",
+  "zip": {
+    "path": "pending/d54c4031/Tokyo Ghoul Bg.zip",
+    "sha": "e79d5fe1851ed2f3e37bd7295376e2a348afaf8c",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/d54c4031/Tokyo Ghoul Bg.webp",
+    "sha": "e24119c15b71d73e11e515860ba57978c1f3c173",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1796317826378,
+  "ipFingerprint": "uHzrhr9BBp-RUAOonv2g5yxW"
+}
