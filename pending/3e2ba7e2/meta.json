@@ -1,0 +1,65 @@
+{
+  "id": "3e2ba7e2",
+  "name": "Warcraft 3 Names And Items",
+  "category": "other",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "Ai",
+      "isNew": true,
+      "newAuthorUrl": ""
+    }
+  ],
+  "filenameBase": "Warcraft 3 Names And Items",
+  "zip": {
+    "path": "pending/3e2ba7e2/Warcraft 3 Names And Items.zip",
+    "sha": "0c4b29596480df057bbc0047ab566e98d8b192cf",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/3e2ba7e2/Warcraft 3 Names And Items.webp",
+    "sha": "aaa3b19f41cb0089787740088f2b34d08d4cf298",
+    "ext": "webp"
+  },
+  "styles": [
+    {
+      "label": "Name",
+      "colors": [
+        "#ddd4ff",
+        "#ff8f8f"
+      ],
+      "zip": {
+        "path": "pending/3e2ba7e2/Warcraft 3 Names And Items.zip",
+        "sha": "0c4b29596480df057bbc0047ab566e98d8b192cf",
+        "ext": "zip"
+      },
+      "preview": {
+        "path": "pending/3e2ba7e2/Warcraft 3 Names And Items.webp",
+        "sha": "aaa3b19f41cb0089787740088f2b34d08d4cf298",
+        "ext": "webp"
+      }
+    },
+    {
+      "label": "Name N Item",
+      "colors": [
+        "#ff8f8f"
+      ],
+      "zip": {
+        "path": "pending/3e2ba7e2/Warcraft 3 Names And Items Name N Item.zip",
+        "sha": "cebc6d75d3cbb053a8961e591452c3132ac387ff",
+        "ext": "zip"
+      },
+      "preview": {
+        "path": "pending/3e2ba7e2/Warcraft 3 Names And Items Name N Item.webp",
+        "sha": "29bbf49fa05bb3c5001884ef2f531a729d32c016",
+        "ext": "webp"
+      }
+    }
+  ],
+  "status": "pending",
+  "createdAt": 1796352253928,
+  "ipFingerprint": "VVVMv0_jnjtJAYiWcX1lywLS"
+}
