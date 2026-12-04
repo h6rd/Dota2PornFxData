@@ -1,0 +1,30 @@
+{
+  "id": "bb4f5cf1",
+  "name": "Midway-Of-Madness-Ru",
+  "category": "other",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "sexmaster007",
+      "isNew": true,
+      "newAuthorUrl": ""
+    }
+  ],
+  "filenameBase": "Midway-Of-Madness-Ru",
+  "zip": {
+    "path": "pending/bb4f5cf1/Midway-Of-Madness-Ru.zip",
+    "sha": "6f91bf88c9cf59ba3bed9fe65381ee1b3aec1c5e",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/bb4f5cf1/Midway-Of-Madness-Ru.webp",
+    "sha": "3da27f5f25726c7c9a680bca1722dbdfb7808dc9",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1796387455512,
+  "ipFingerprint": "FWy3nx4PiojVuD5gtGH5Pull"
+}
