@@ -1,0 +1,32 @@
+{
+  "id": "1bcefed7",
+  "name": "Aoi Mukou",
+  "category": "backgrounds",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {
+    "image": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "NoName",
+      "isNew": true,
+      "newAuthorUrl": ""
+    }
+  ],
+  "filenameBase": "Aoi Mukou",
+  "zip": {
+    "path": "pending/1bcefed7/Aoi Mukou.zip",
+    "sha": "5e35bab05e9b2f26978cb970898c1c574ed66235",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/1bcefed7/Aoi Mukou.webp",
+    "sha": "b7bf71836789b6278c7497392ab66b4f4399dded",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1796491870625,
+  "ipFingerprint": "hR0Vxp9b_iJEJRAulyXHchav"
+}
