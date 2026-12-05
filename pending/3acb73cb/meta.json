@@ -1,0 +1,32 @@
+{
+  "id": "3acb73cb",
+  "name": "Mamulechka",
+  "category": "backgrounds",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {
+    "image": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "mtrv",
+      "isNew": true,
+      "newAuthorUrl": ""
+    }
+  ],
+  "filenameBase": "Mamulechka",
+  "zip": {
+    "path": "pending/3acb73cb/Mamulechka.zip",
+    "sha": "7d5ab3818cbe0744d65fb9bd7f8e858343d31259",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/3acb73cb/Mamulechka.webp",
+    "sha": "f685f22668bcb4d61f4faabdaf9cc5b81dd96729",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1796491235406,
+  "ipFingerprint": "-cEGxa7hZKKj6CZOgZOQxfiX"
+}
