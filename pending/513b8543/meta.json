@@ -1,0 +1,34 @@
+{
+  "id": "513b8543",
+  "name": "Tidehunter Automaton Ru",
+  "category": "hero-sounds",
+  "heroName": "Tidehunter",
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "Swin-РукаBlood",
+      "isNew": false
+    },
+    {
+      "type": "preview",
+      "url": "https://youtu.be/wcgu8CcZGe8",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Tidehunter Automaton Ru",
+  "zip": {
+    "path": "pending/513b8543/Tidehunter Automaton Ru.zip",
+    "sha": "dc30d51e7369ed3d808eba383aebb3c92ffe09a5",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/513b8543/Tidehunter Automaton Ru.webp",
+    "sha": "6f1ad928e4e20dd4169bc48020b9c6313df47eed",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1796567087228,
+  "ipFingerprint": "_7lK02nDoBlu-7-99eh-t1XO"
+}
