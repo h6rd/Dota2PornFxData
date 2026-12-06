@@ -1,0 +1,34 @@
+{
+  "id": "907a1e8f",
+  "name": "Bristleback Automaton Ru",
+  "category": "hero-sounds",
+  "heroName": "Bristleback",
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "Swin-РукаBlood",
+      "isNew": false
+    },
+    {
+      "type": "preview",
+      "url": "https://youtu.be/3WBsSn6GJ5Q",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Bristleback Automaton Ru",
+  "zip": {
+    "path": "pending/907a1e8f/Bristleback Automaton Ru.zip",
+    "sha": "0e15c37abc483fb4ee1cae18b90a650adc80d2b2",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/907a1e8f/Bristleback Automaton Ru.webp",
+    "sha": "88c8f91606f0f765246eb768ceb4ea2553288250",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1796564317568,
+  "ipFingerprint": "_7lK02nDoBlu-7-99eh-t1XO"
+}
