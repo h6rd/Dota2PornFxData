@@ -1,0 +1,30 @@
+{
+  "id": "53bee489",
+  "name": "Naga Siren Bloody Nun",
+  "category": "heroes",
+  "heroName": "Naga Siren",
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "Suffererfrommentallines",
+      "isNew": true,
+      "newAuthorUrl": ""
+    }
+  ],
+  "filenameBase": "Naga Siren Bloody Nun",
+  "zip": {
+    "path": "pending/53bee489/Naga Siren Bloody Nun.zip",
+    "sha": "c167da363bc9f4bf14fef1ae2df19f4b8d92ffec",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/53bee489/Naga Siren Bloody Nun.webp",
+    "sha": "335f54385ab98b0337fa6c76fe6b6aca0d1f413e",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1796581660524,
+  "ipFingerprint": "CgeB8aG_-7f9_nnlRo2gNM6i"
+}
