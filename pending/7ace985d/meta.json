@@ -1,0 +1,32 @@
+{
+  "id": "7ace985d",
+  "name": "Senpai",
+  "category": "backgrounds",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {
+    "video": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "NoName",
+      "isNew": true,
+      "newAuthorUrl": ""
+    }
+  ],
+  "filenameBase": "Senpai",
+  "zip": {
+    "path": "pending/7ace985d/Senpai.zip",
+    "sha": "18517d5dc4b9785849821bae8aea26e8b64152bf",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/7ace985d/Senpai.webp",
+    "sha": "20ab8738b814c2d95d02b18c276ee8176169dc28",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1796529346956,
+  "ipFingerprint": "hR0Vxp9b_iJEJRAulyXHchav"
+}
