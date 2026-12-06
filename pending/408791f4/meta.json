@@ -1,0 +1,30 @@
+{
+  "id": "408791f4",
+  "name": "Shadow Fiend Ult Sound Onda",
+  "category": "hero-sounds",
+  "heroName": "Shadow Fiend",
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "exolure",
+      "isNew": true,
+      "newAuthorUrl": ""
+    }
+  ],
+  "filenameBase": "Shadow Fiend Ult Sound Onda",
+  "zip": {
+    "path": "pending/408791f4/Shadow Fiend Ult Sound Onda.zip",
+    "sha": "4577f9d26e44e548bc71734a7c24f0cfd065639e",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/408791f4/Shadow Fiend Ult Sound Onda.webp",
+    "sha": "3d6b12ac3c20d7b015cdf7de4131e5dec2662460",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1796538009662,
+  "ipFingerprint": "Ob6bpD6v_nXsYkVICMZ7zCmr"
+}
