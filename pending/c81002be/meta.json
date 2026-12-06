@@ -1,0 +1,32 @@
+{
+  "id": "c81002be",
+  "name": "Tokyo Ghoul",
+  "category": "backgrounds",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {
+    "video": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "NoName",
+      "isNew": true,
+      "newAuthorUrl": ""
+    }
+  ],
+  "filenameBase": "Tokyo Ghoul",
+  "zip": {
+    "path": "pending/c81002be/Tokyo Ghoul.zip",
+    "sha": "d230f594ab7590159203c2e1e088f74a5ae74a0a",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/c81002be/Tokyo Ghoul.webp",
+    "sha": "192c7af4629ab496e12ae11bd0145f376067cb57",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1796529277339,
+  "ipFingerprint": "hR0Vxp9b_iJEJRAulyXHchav"
+}
