@@ -1,0 +1,33 @@
+{
+  "id": "76c8392d",
+  "name": "Minato Storm Spirit",
+  "category": "herofx",
+  "heroName": "Storm Spirit",
+  "subcategory": null,
+  "tags": {
+    "effects": true,
+    "icons": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "kira",
+      "isNew": true,
+      "newAuthorUrl": ""
+    }
+  ],
+  "filenameBase": "Minato Storm Spirit",
+  "zip": {
+    "path": "pending/76c8392d/Minato Storm Spirit.zip",
+    "sha": "e5e0469eb472ae25fb9295baf2090ccb38305106",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/76c8392d/Minato Storm Spirit.webp",
+    "sha": "5197b4fef9c123022ae4c6372103dde5efb2d553",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1796693073201,
+  "ipFingerprint": "VDhYEd1942p2qcvhWCV_4IyU"
+}
