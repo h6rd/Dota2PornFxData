@@ -1,0 +1,30 @@
+{
+  "id": "e1e333d3",
+  "name": "Milky Pink Top Bar",
+  "category": "parts",
+  "heroName": null,
+  "subcategory": "top-bar",
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "шемле",
+      "isNew": true,
+      "newAuthorUrl": ""
+    }
+  ],
+  "filenameBase": "Milky Pink Top Bar",
+  "zip": {
+    "path": "pending/e1e333d3/Milky Pink Top Bar.zip",
+    "sha": "a75db4ff50b22900fbd9c0594c1cf09e261a11ac",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/e1e333d3/Milky Pink Top Bar.webp",
+    "sha": "138e1623c7dba294bdcff6ad92e90a224dbdf479",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1796903858625,
+  "ipFingerprint": "bwp45jNOCmemHWQAGDIrczVk"
+}
