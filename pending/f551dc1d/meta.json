@@ -4,7 +4,9 @@
   "category": "parts",
   "heroName": null,
   "subcategory": null,
-  "tags": {},
+  "tags": {
+    "css": true
+  },
   "links": [
     {
       "type": "author",
