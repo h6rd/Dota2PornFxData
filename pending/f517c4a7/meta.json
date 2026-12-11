@@ -1,0 +1,31 @@
+{
+  "id": "f517c4a7",
+  "name": "Akame Ga Kill",
+  "category": "backgrounds",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {
+    "video": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "dispxrsion",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Akame Ga Kill",
+  "zip": {
+    "path": "pending/f517c4a7/Akame Ga Kill.zip",
+    "sha": "76512010d30bc30eae81a30ed3353f2e039d6e8e",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/f517c4a7/Akame Ga Kill.webp",
+    "sha": "e405980b53214f4eb07ef9895993133a6b2444b6",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1796964670423,
+  "ipFingerprint": "26M73SV6vNFxyEX9vDPZ_Ums"
+}
