@@ -1,0 +1,29 @@
+{
+  "id": "7d51ad86",
+  "name": "Emae Mama Zvoni Game Startup",
+  "category": "sounds",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "bledina",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Emae Mama Zvoni Game Startup",
+  "zip": {
+    "path": "pending/7d51ad86/Emae Mama Zvoni Game Startup.zip",
+    "sha": "d69d7b9f4644b083f0430f3a3088d63fc1fd3f40",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/7d51ad86/Emae Mama Zvoni Game Startup.webp",
+    "sha": "39e9330df60d6d662184e2557c1e28bf3ddc751a",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1796924644894,
+  "ipFingerprint": "x-JLZLtHJDhL9MZ34QiYFXcQ"
+}
