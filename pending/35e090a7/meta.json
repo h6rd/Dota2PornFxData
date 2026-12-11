@@ -1,0 +1,31 @@
+{
+  "id": "35e090a7",
+  "name": "Megumi Shimizu",
+  "category": "backgrounds",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {
+    "video": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "dispxrsion",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Megumi Shimizu",
+  "zip": {
+    "path": "pending/35e090a7/Megumi Shimizu.zip",
+    "sha": "7e84f4b5577fe331b26abd5390e2bda80f6044d9",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/35e090a7/Megumi Shimizu.webp",
+    "sha": "c60eb0ee9cbfb23faf4b9ba99b4daa1881f1ccdd",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1797013446855,
+  "ipFingerprint": "26M73SV6vNFxyEX9vDPZ_Ums"
+}
