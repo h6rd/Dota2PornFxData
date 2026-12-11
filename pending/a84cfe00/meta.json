@@ -1,6 +1,6 @@
 {
   "id": "a84cfe00",
-  "name": "Bex & Bogg The Midnight Famil",
+  "name": "Bex Bogg The Midnight Famil",
   "category": "heroes",
   "heroName": "Bex & Bogg",
   "subcategory": null,
@@ -12,14 +12,14 @@
       "isNew": false
     }
   ],
-  "filenameBase": "Bex & Bogg The Midnight Famil",
+  "filenameBase": "Bex Bogg The Midnight Famil",
   "zip": {
-    "path": "pending/a84cfe00/Bex & Bogg The Midnight Famil.zip",
+    "path": "pending/a84cfe00/Bex Bogg The Midnight Famil.zip",
     "sha": "5136fd9805bfde9c2f76099b78361f8c8a0b83a9",
     "ext": "zip"
   },
   "preview": {
-    "path": "pending/a84cfe00/Bex & Bogg The Midnight Famil.webp",
+    "path": "pending/a84cfe00/Bex Bogg The Midnight Famil.webp",
     "sha": "9199d42600a2eca6f3e1ccff0bbb71366856d551",
     "ext": "webp"
   },
