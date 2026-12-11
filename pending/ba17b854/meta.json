@@ -1,0 +1,35 @@
+{
+  "id": "ba17b854",
+  "name": "Winter Samurai The Last Battl",
+  "category": "backgrounds",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "шемле",
+      "isNew": false,
+      "locked": true
+    }
+  ],
+  "filenameBase": "Winter Samurai The Last Battl",
+  "zip": {
+    "path": "pending/ba17b854/Winter Samurai The Last Battl.zip",
+    "sha": "5bd75f174b41e47bd5e13d386a08b34a70bba93a",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/ba17b854/Winter Samurai The Last Battl.webp",
+    "sha": "bacbdff2a833655cc781b11e98482bac815723c8",
+    "ext": "webp"
+  },
+  "update": {
+    "name": "Winter Samurai The Last Battl",
+    "file": "Winter Samurai The Last Battl.zip",
+    "preview": "Winter Samurai The Last Battl.webp"
+  },
+  "status": "pending",
+  "createdAt": 1796923060090,
+  "ipFingerprint": "bwp45jNOCmemHWQAGDIrczVk"
+}
