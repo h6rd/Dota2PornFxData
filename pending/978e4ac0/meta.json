@@ -1,0 +1,30 @@
+{
+  "id": "978e4ac0",
+  "name": "Arlekin 40000",
+  "category": "mega-kill",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "Anonymous",
+      "isNew": true,
+      "newAuthorUrl": ""
+    }
+  ],
+  "filenameBase": "Arlekin 40000",
+  "zip": {
+    "path": "pending/978e4ac0/Arlekin 40000.zip",
+    "sha": "ba6b5847f93492108b67e5c3a6d455132306432f",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/978e4ac0/Arlekin 40000.webp",
+    "sha": "f8d1fafe330cb785655349e60de301e6a75d060d",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1796995729881,
+  "ipFingerprint": "xCVE015ENV-EUVxIln8jVUil"
+}
