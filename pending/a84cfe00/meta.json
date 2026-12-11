@@ -1,0 +1,29 @@
+{
+  "id": "a84cfe00",
+  "name": "Bex X Bogg The Midnight Famil",
+  "category": "other",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "4d4mf",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Bex X Bogg The Midnight Famil",
+  "zip": {
+    "path": "pending/a84cfe00/Bex X Bogg The Midnight Famil.zip",
+    "sha": "5136fd9805bfde9c2f76099b78361f8c8a0b83a9",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/a84cfe00/Bex X Bogg The Midnight Famil.webp",
+    "sha": "9199d42600a2eca6f3e1ccff0bbb71366856d551",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1796996926992,
+  "ipFingerprint": "OlqYSM3gYOU299uZELpDPK3s"
+}
