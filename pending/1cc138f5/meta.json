@@ -1,0 +1,31 @@
+{
+  "id": "1cc138f5",
+  "name": "Manaka Nemu",
+  "category": "backgrounds",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {
+    "video": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "dispxrsion",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Manaka Nemu",
+  "zip": {
+    "path": "pending/1cc138f5/Manaka Nemu.zip",
+    "sha": "58b3c812ac5224f7088287957af22ebb293247aa",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/1cc138f5/Manaka Nemu.webp",
+    "sha": "fd6d826cacf7dd430cd72fb142a5e898eae13832",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1797013625773,
+  "ipFingerprint": "26M73SV6vNFxyEX9vDPZ_Ums"
+}
