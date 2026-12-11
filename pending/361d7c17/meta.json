@@ -1,0 +1,30 @@
+{
+  "id": "361d7c17",
+  "name": "Kaneki",
+  "category": "backgrounds",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "gothprince",
+      "isNew": true,
+      "newAuthorUrl": ""
+    }
+  ],
+  "filenameBase": "Kaneki",
+  "zip": {
+    "path": "pending/361d7c17/Kaneki.zip",
+    "sha": "c784608c8b4541276882f45ec1f64d517ac4bc36",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/361d7c17/Kaneki.webp",
+    "sha": "9557d3a6ea92d5b54c2e74599d38acc93c66a0c0",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1796989080483,
+  "ipFingerprint": "bxrloMsZfbBq6yRAJ1gQsxis"
+}
