@@ -1,0 +1,30 @@
+{
+  "id": "638a5c4f",
+  "name": "Drow Ranger",
+  "category": "backgrounds",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "gothprince",
+      "isNew": true,
+      "newAuthorUrl": ""
+    }
+  ],
+  "filenameBase": "Drow Ranger",
+  "zip": {
+    "path": "pending/638a5c4f/Drow Ranger.zip",
+    "sha": "58235d18dea72aaa194a515684dc123ed7e62f18",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/638a5c4f/Drow Ranger.webp",
+    "sha": "d8fd5830ab605e1e768226f5c3115f390559a39d",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1797006375007,
+  "ipFingerprint": "6EnJ1VuWzVdLz0bFVIdKQwnw"
+}
