@@ -1,0 +1,29 @@
+{
+  "id": "f7d8bff5",
+  "name": "Milky Pink Spell Radius",
+  "category": "other",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "шемле",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Milky Pink Spell Radius",
+  "zip": {
+    "path": "pending/f7d8bff5/Milky Pink Spell Radius.zip",
+    "sha": "6ecdd4c074d618862ef39019142d7eb59dc44746",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/f7d8bff5/Milky Pink Spell Radius.webp",
+    "sha": "20a0f2238c5074341a58110d3cad091daf7b6af0",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1797009703648,
+  "ipFingerprint": "DQvBL9EgbGPlr88sJ2HnLmYy"
+}
