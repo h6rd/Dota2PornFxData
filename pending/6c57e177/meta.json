@@ -1,0 +1,30 @@
+{
+  "id": "6c57e177",
+  "name": "Gothviolence",
+  "category": "mega-kill",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "rizzer",
+      "isNew": true,
+      "newAuthorUrl": ""
+    }
+  ],
+  "filenameBase": "Gothviolence",
+  "zip": {
+    "path": "pending/6c57e177/Gothviolence.zip",
+    "sha": "496c720da0e87668b871ad0ffd6ecc33ed57e8e9",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/6c57e177/Gothviolence.webp",
+    "sha": "3bb8dbe1354f28547455ddf0cc8707f2030d49af",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1797037649399,
+  "ipFingerprint": "Bbfi_8Dpt-jHeB5D8_0t0HQv"
+}
