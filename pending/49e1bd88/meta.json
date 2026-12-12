@@ -1,0 +1,37 @@
+{
+  "id": "49e1bd88",
+  "name": "Ichigo Bleach",
+  "category": "backgrounds",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {
+    "video": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "gothprince",
+      "isNew": false
+    },
+    {
+      "type": "source",
+      "url": "https://t.me/umbriferous01",
+      "isNew": false,
+      "direct": true
+    }
+  ],
+  "filenameBase": "Ichigo Bleach",
+  "zip": {
+    "path": "pending/49e1bd88/Ichigo Bleach.zip",
+    "sha": "6f48ef7ac409fca2b71af5e450312122df09d7be",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/49e1bd88/Ichigo Bleach.webp",
+    "sha": "0457416ee3d5e6c5e075d348117d451ff3701f19",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1797095115434,
+  "ipFingerprint": "bxrloMsZfbBq6yRAJ1gQsxis"
+}
