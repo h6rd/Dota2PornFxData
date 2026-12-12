@@ -1,0 +1,35 @@
+{
+  "id": "8c5b3338",
+  "name": "Bleach Moon",
+  "category": "backgrounds",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "gothprince",
+      "isNew": false,
+      "locked": true
+    }
+  ],
+  "filenameBase": "Bleach Moon",
+  "zip": {
+    "path": "pending/8c5b3338/Bleach Moon.zip",
+    "sha": "e8d55dc73d26975639943000a12769026d9119aa",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/8c5b3338/Bleach Moon.webp",
+    "sha": "af4d0363cac2f885dccae12df9a127bfa3c442d0",
+    "ext": "webp"
+  },
+  "update": {
+    "name": "Bleach Moon",
+    "file": "Bleach Moon.zip",
+    "preview": "Bleach Moon.webp"
+  },
+  "status": "pending",
+  "createdAt": 1797076827603,
+  "ipFingerprint": "6EnJ1VuWzVdLz0bFVIdKQwnw"
+}
