@@ -1,0 +1,37 @@
+{
+  "id": "afc83756",
+  "name": "Kaneki Ken",
+  "category": "backgrounds",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {
+    "video": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "gothprince",
+      "isNew": false
+    },
+    {
+      "type": "source",
+      "url": "https://t.me/umbriferous01",
+      "isNew": false,
+      "direct": true
+    }
+  ],
+  "filenameBase": "Kaneki Ken",
+  "zip": {
+    "path": "pending/afc83756/Kaneki Ken.zip",
+    "sha": "6159bb0d7d78b289a28ed92bdd0e9fa29a76c605",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/afc83756/Kaneki Ken.webp",
+    "sha": "f1ce13e2fc2b203a3489565fa895c194fed6a88e",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1797099345898,
+  "ipFingerprint": "bxrloMsZfbBq6yRAJ1gQsxis"
+}
