@@ -1,0 +1,31 @@
+{
+  "id": "95f3e36a",
+  "name": "Roses",
+  "category": "backgrounds",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {
+    "video": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "gothprince",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Roses",
+  "zip": {
+    "path": "pending/95f3e36a/Roses.zip",
+    "sha": "f2e02b9a5992d6a996df4ec88d65b39de2e6ef6a",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/95f3e36a/Roses.webp",
+    "sha": "e89ef3e8ebf9bde6ad8a8c333ed2639a04defc65",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1797079381701,
+  "ipFingerprint": "6EnJ1VuWzVdLz0bFVIdKQwnw"
+}
