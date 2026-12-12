@@ -1,0 +1,31 @@
+{
+  "id": "63a065dc",
+  "name": "Kaneki Color",
+  "category": "backgrounds",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {
+    "video": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "gothprince",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Kaneki Color",
+  "zip": {
+    "path": "pending/63a065dc/Kaneki Color.zip",
+    "sha": "46c99963d520c14a0a5df8b7d8eda2434a80743b",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/63a065dc/Kaneki Color.webp",
+    "sha": "38b1bd684fa32bd2938b5412b99def06c8ad8fb2",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1797080376034,
+  "ipFingerprint": "X7IKhI2q4qle8LuxXh8hGbQN"
+}
