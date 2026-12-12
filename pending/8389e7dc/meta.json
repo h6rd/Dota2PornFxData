@@ -1,0 +1,37 @@
+{
+  "id": "8389e7dc",
+  "name": "Show Networth",
+  "category": "parts",
+  "heroName": null,
+  "subcategory": "kda",
+  "tags": {
+    "css": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "Тамир",
+      "isNew": true,
+      "newAuthorUrl": ""
+    },
+    {
+      "type": "source",
+      "url": "Minify",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Show Networth",
+  "zip": {
+    "path": "pending/8389e7dc/Show Networth.zip",
+    "sha": "9659c129a1e4b84e711d09f5023fc28fba9a74cc",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/8389e7dc/Show Networth.webp",
+    "sha": "f7f82c7c7527a7a3c7a9c27db29559b5bb3156aa",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1797081535377,
+  "ipFingerprint": "-zN-VlRcpfT_ogF1iDzxfdkX"
+}
