@@ -14,7 +14,8 @@ concurrency:
   cancel-in-progress: true
 
 env:
-  VRF_VERSION: latest
+  VRF_VERSION: "21.1"
+  VRF_SHA256: "6c76b646485977480b9f25bcf5026c30856f70e5d138a1eb127b52d768156843"
   VRF_REPO: ValveResourceFormat/ValveResourceFormat
   DOTNET_NOLOGO: "1"
   DOTNET_CLI_TELEMETRY_OPTOUT: "1"
@@ -28,13 +29,13 @@ jobs:
 
     steps:
       - name: Checkout PR branch
-        uses: actions/checkout@v6
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
           ref: ${{ github.event.pull_request.head.sha }}
           fetch-depth: 1
 
       - name: Setup Python
-        uses: actions/setup-python@v6
+        uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
         with:
           python-version: '3.10'
 
@@ -61,6 +62,11 @@ jobs:
           echo "Downloading $ASSET ($VRF_VERSION)"
           mkdir -p s2v/bin
           gh release download $TAG --repo "$VRF_REPO" --pattern "$ASSET" --dir s2v
+          if [ -n "$VRF_SHA256" ]; then
+            echo "$VRF_SHA256  s2v/$ASSET" | sha256sum -c -
+          else
+            echo "::warning::VRF_SHA256 is empty, the downloaded CLI is not verified. Pin VRF_VERSION and VRF_SHA256."
+          fi
           unzip -q "s2v/$ASSET" -d s2v/bin
 
           BIN=$(find s2v/bin -type f -iname 'Source2Viewer-CLI' | head -n 1 || true)

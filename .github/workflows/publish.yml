@@ -16,11 +16,12 @@ permissions:
 jobs:
   publish:
     runs-on: ubuntu-latest
+    environment: publish
     if: github.ref == 'refs/heads/main'
     steps:
       - name: Mint installation token (GitHub App)
         id: app_token
-        uses: actions/create-github-app-token@v1
+        uses: actions/create-github-app-token@d72941d797fd3113feb6b93fd0dec494b13a2547
         with:
           app-id: ${{ secrets.MAIN_REPO_APP_ID }}
           private-key: ${{ secrets.MAIN_REPO_APP_PRIVATE_KEY }}
@@ -28,7 +29,7 @@ jobs:
           repositories: ${{ vars.MODS_STORAGE == 'releases' && secrets.RELEASES_PAT == '' && format('{0},{1},{2}', secrets.MAIN_REPO_NAME, vars.RELEASES_REPO_NAME || 'Dota2PornFx', github.event.repository.name) || format('{0},{1}', secrets.MAIN_REPO_NAME, github.event.repository.name) }}
 
       - name: Checkout DATA repo
-        uses: actions/checkout@v6
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
           path: data-repo
           fetch-depth: 1
@@ -49,7 +50,7 @@ jobs:
 
       - name: Checkout main catalog repo
         if: steps.pending.outputs.has_pending == 'true'
-        uses: actions/checkout@v6
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
           repository: ${{ secrets.MAIN_REPO_OWNER }}/${{ secrets.MAIN_REPO_NAME }}
           token: ${{ steps.app_token.outputs.token }}
@@ -62,7 +63,7 @@ jobs:
 
       - name: Checkout releases repo (MODS_STORAGE=releases only; manifest.json is updated and pushed by the publish script)
         if: steps.pending.outputs.has_pending == 'true' && vars.MODS_STORAGE == 'releases'
-        uses: actions/checkout@v6
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
           repository: ${{ secrets.MAIN_REPO_OWNER }}/${{ vars.RELEASES_REPO_NAME || 'Dota2PornFx' }}
           token: ${{ secrets.RELEASES_PAT || steps.app_token.outputs.token }}
@@ -73,7 +74,7 @@ jobs:
 
       - name: Setup Node.js
         if: steps.pending.outputs.has_pending == 'true'
-        uses: actions/setup-node@v6
+        uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
         with:
           node-version: ${{ vars.NODE_VERSION || '24' }}
 

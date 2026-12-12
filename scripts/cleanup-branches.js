@@ -55,22 +55,41 @@ function main() {
   for (const branch of listBranches()) {
     try {
       const pulls = listPulls(branch.name);
-      if (pulls.some((p) => p.state === "open")) continue;
+      if (!pulls.length) {
+        console.log(`keep ${branch.name}: no pull request found for this branch`);
+        continue;
+      }
+      if (pulls.some((p) => p.state === "open")) {
+        console.log(`keep ${branch.name}: has an open pull request`);
+        continue;
+      }
       const merged = pulls.find((p) => p.merged_at && p.base === BASE_BRANCH && p.sha === branch.sha);
-      if (!merged) continue;
+      if (!merged) {
+        const info = pulls
+          .map((p) => `#${p.number} merged=${Boolean(p.merged_at)} base=${p.base} head=${p.sha.slice(0, 7)}`)
+          .join("; ");
+        console.log(`keep ${branch.name}: no merged PR into ${BASE_BRANCH} matches branch tip ${branch.sha.slice(0, 7)} (${info})`);
+        continue;
+      }
       const ids = submissionIds(merged.number);
-      if (ids.length) candidates.push({ ...branch, ids });
+      if (!ids.length) {
+        console.log(`keep ${branch.name}: merged PR #${merged.number} has no files under pending/`);
+        continue;
+      }
+      candidates.push({ ...branch, ids });
     } catch (err) {
       failures++;
       console.warn(`keep ${branch.name}: ${err.message}`);
     }
   }
 
+  console.log(`Branches ready to delete after the pending/ check: ${candidates.length}`);
   if (candidates.length) {
     const pending = pendingOnBase();
     for (const { name, sha, ids } of candidates) {
-      if (ids.some((id) => pending.has(id))) {
-        console.log(`keep ${name}: not published yet`);
+      const waiting = ids.filter((id) => pending.has(id));
+      if (waiting.length) {
+        console.log(`keep ${name}: still in pending/ on ${BASE_BRANCH}: ${waiting.join(", ")}`);
         continue;
       }
       if (DRY_RUN) {
