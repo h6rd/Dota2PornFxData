@@ -1,0 +1,31 @@
+{
+  "id": "05dd48f8",
+  "name": "Girl1",
+  "category": "backgrounds",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {
+    "video": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "gothprince",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Girl1",
+  "zip": {
+    "path": "pending/05dd48f8/Girl1.zip",
+    "sha": "ae6e60b2b30493663dcacba411626594a9f685e4",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/05dd48f8/Girl1.webp",
+    "sha": "f8c19da8d6ea9286e8f09081f43b76ba328336b4",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1797080950378,
+  "ipFingerprint": "X7IKhI2q4qle8LuxXh8hGbQN"
+}
