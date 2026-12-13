@@ -1,0 +1,30 @@
+{
+  "id": "17252e67",
+  "name": "Waitureally Mega-Kill New",
+  "category": "mega-kill",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "Anonymous",
+      "isNew": true,
+      "newAuthorUrl": ""
+    }
+  ],
+  "filenameBase": "Waitureally Mega-Kill New",
+  "zip": {
+    "path": "pending/17252e67/Waitureally Mega-Kill New.zip",
+    "sha": "fac871f564a453e0c6fca2a8a8ad8f048a594671",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/17252e67/Waitureally Mega-Kill New.webp",
+    "sha": "41f5b883ab55ddcc54a84cf55703220d7801b9e8",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1797135462465,
+  "ipFingerprint": "yzX5LlpfBesb9f068SNVSHST"
+}
