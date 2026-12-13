@@ -1,0 +1,30 @@
+{
+  "id": "8bdca3fd",
+  "name": "Bex Bogg Dynasty",
+  "category": "heroes",
+  "heroName": "Bex Bogg",
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "sakerada",
+      "isNew": true,
+      "newAuthorUrl": ""
+    }
+  ],
+  "filenameBase": "Bex Bogg Dynasty",
+  "zip": {
+    "path": "pending/8bdca3fd/Bex Bogg Dynasty.zip",
+    "sha": "d2e944851a0872a7cde23020a892beffe4032a1a",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/8bdca3fd/Bex Bogg Dynasty.webp",
+    "sha": "1f3c67a70703549e9ccddecea6c90098a0b9675d",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1797147887806,
+  "ipFingerprint": "bFFVu1JROugQerc9CoiWpTPh"
+}
