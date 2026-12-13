@@ -1,0 +1,30 @@
+{
+  "id": "991ae7bd",
+  "name": "Xectoh",
+  "category": "mega-kill",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "дмитрий кабан",
+      "isNew": true,
+      "newAuthorUrl": ""
+    }
+  ],
+  "filenameBase": "Xectoh",
+  "zip": {
+    "path": "pending/991ae7bd/Xectoh.zip",
+    "sha": "b3bbbd0d292532a917e65edb0aaa150778028b61",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/991ae7bd/Xectoh.webp",
+    "sha": "d6f1adadad92e8762878d23a0c43c01592c58348",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1797171868301,
+  "ipFingerprint": "UU35nt3ezwtXo5dhEUwTBB6P"
+}
