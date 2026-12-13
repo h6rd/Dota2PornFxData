@@ -1,0 +1,31 @@
+{
+  "id": "cb9387d5",
+  "name": "Sssnake V2",
+  "category": "backgrounds",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {
+    "video": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "dispxrsion",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Sssnake V2",
+  "zip": {
+    "path": "pending/cb9387d5/Sssnake V2.zip",
+    "sha": "08440532105c29e801df5821682e1cca2d14759a",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/cb9387d5/Sssnake V2.webp",
+    "sha": "eb2a0bca1e52b7e7d7d653274f961306e2fb1564",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1797135310650,
+  "ipFingerprint": "26M73SV6vNFxyEX9vDPZ_Ums"
+}
