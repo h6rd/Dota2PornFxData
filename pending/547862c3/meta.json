@@ -1,0 +1,34 @@
+{
+  "id": "547862c3",
+  "name": "Spirit Breaker Byxanter",
+  "category": "hero-sounds",
+  "heroName": "Spirit Breaker",
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "Липтон 7319",
+      "isNew": false
+    },
+    {
+      "type": "preview",
+      "url": "https://youtu.be/JaokE4EpjMc",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Spirit Breaker Byxanter",
+  "zip": {
+    "path": "pending/547862c3/Spirit Breaker Byxanter.zip",
+    "sha": "b1120d56dfc975b224acf01c6b607b106e6ea0d7",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/547862c3/Spirit Breaker Byxanter.webp",
+    "sha": "61523477dcd34070df6fa32808d4947becc0eae8",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1797270707854,
+  "ipFingerprint": "mNF5MuNrxJPVuNEKATsXhoF3"
+}
