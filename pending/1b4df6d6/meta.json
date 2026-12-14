@@ -1,0 +1,35 @@
+{
+  "id": "1b4df6d6",
+  "name": "Nude Windranger",
+  "category": "heroes",
+  "heroName": "Windranger",
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "Fr0dech",
+      "isNew": false
+    },
+    {
+      "type": "source",
+      "url": "https://smutba.se/",
+      "isNew": false,
+      "direct": true
+    }
+  ],
+  "filenameBase": "Nude Windranger",
+  "zip": {
+    "path": "pending/1b4df6d6/Nude Windranger.zip",
+    "sha": "d72f90f369be7def1048901b100683bf38055b70",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/1b4df6d6/Nude Windranger.webp",
+    "sha": "054ecea536d8188885584ce766e4351a25a7f8d4",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1797230009778,
+  "ipFingerprint": "iTbogiAv4giqfisiR_n934Gp"
+}
