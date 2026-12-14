@@ -1,0 +1,69 @@
+{
+  "id": "dfdf1b56",
+  "name": "Princess Luna Mount",
+  "category": "heroes",
+  "heroName": "Luna",
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "Fr0dech",
+      "isNew": false
+    },
+    {
+      "type": "source",
+      "url": "https://ponysfm.com/",
+      "isNew": false,
+      "direct": true
+    }
+  ],
+  "filenameBase": "Princess Luna Mount",
+  "zip": {
+    "path": "pending/dfdf1b56/Princess Luna Mount.zip",
+    "sha": "003c982f76dfea7e45fcd9ddead7b44c2ee8ad71",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/dfdf1b56/Princess Luna Mount.webp",
+    "sha": "382491843ab007a4e2de7df365197b559fa4fec9",
+    "ext": "webp"
+  },
+  "styles": [
+    {
+      "label": "Nova Luna",
+      "colors": [
+        "#474649"
+      ],
+      "zip": {
+        "path": "pending/dfdf1b56/Princess Luna Mount.zip",
+        "sha": "003c982f76dfea7e45fcd9ddead7b44c2ee8ad71",
+        "ext": "zip"
+      },
+      "preview": {
+        "path": "pending/dfdf1b56/Princess Luna Mount.webp",
+        "sha": "382491843ab007a4e2de7df365197b559fa4fec9",
+        "ext": "webp"
+      }
+    },
+    {
+      "label": "Princess",
+      "colors": [
+        "#1319d8"
+      ],
+      "zip": {
+        "path": "pending/dfdf1b56/Princess Luna Mount Princess.zip",
+        "sha": "3ad6933ca7f82b75c5be382b43c7450668de5b40",
+        "ext": "zip"
+      },
+      "preview": {
+        "path": "pending/dfdf1b56/Princess Luna Mount Princess.webp",
+        "sha": "b02bdb7a6e566a16cb495a06ced11616a07e81e1",
+        "ext": "webp"
+      }
+    }
+  ],
+  "status": "pending",
+  "createdAt": 1797237347198,
+  "ipFingerprint": "iTbogiAv4giqfisiR_n934Gp"
+}
