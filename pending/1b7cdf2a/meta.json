@@ -1,0 +1,34 @@
+{
+  "id": "1b7cdf2a",
+  "name": "Largo Lag",
+  "category": "hero-sounds",
+  "heroName": "Largo",
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "Липтон 7319",
+      "isNew": false
+    },
+    {
+      "type": "preview",
+      "url": "https://youtu.be/8pyn6UlGNvs",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Largo Lag",
+  "zip": {
+    "path": "pending/1b7cdf2a/Largo Lag.zip",
+    "sha": "b663fb0ece1ba36f962685cf87ef9b3f3ba975e5",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/1b7cdf2a/Largo Lag.webp",
+    "sha": "43a89323eda22a060b63a9bf70ebb9038ade603d",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1797270814129,
+  "ipFingerprint": "mNF5MuNrxJPVuNEKATsXhoF3"
+}
