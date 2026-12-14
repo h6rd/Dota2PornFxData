@@ -4,7 +4,9 @@
   "category": "heroes",
   "heroName": "Marci",
   "subcategory": null,
-  "tags": {},
+  "tags": {
+    "adult": true
+  },
   "links": [
     {
       "type": "author",
