@@ -1,0 +1,71 @@
+{
+  "id": "88e96bbd",
+  "name": "Princess Luna",
+  "category": "heroes",
+  "heroName": "Luna",
+  "subcategory": null,
+  "tags": {
+    "effects": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "Fr0dech",
+      "isNew": false
+    },
+    {
+      "type": "source",
+      "url": "https://ponysfm.com/",
+      "isNew": false,
+      "direct": true
+    }
+  ],
+  "filenameBase": "Princess Luna",
+  "zip": {
+    "path": "pending/88e96bbd/Princess Luna.zip",
+    "sha": "05f79d3148f118546752f8de2c65bd7e0dcac02a",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/88e96bbd/Princess Luna.webp",
+    "sha": "2ce8968fefed47ca214659e577a767809cb7d819",
+    "ext": "webp"
+  },
+  "styles": [
+    {
+      "label": "Nova Luna",
+      "colors": [
+        "#666666"
+      ],
+      "zip": {
+        "path": "pending/88e96bbd/Princess Luna.zip",
+        "sha": "05f79d3148f118546752f8de2c65bd7e0dcac02a",
+        "ext": "zip"
+      },
+      "preview": {
+        "path": "pending/88e96bbd/Princess Luna.webp",
+        "sha": "2ce8968fefed47ca214659e577a767809cb7d819",
+        "ext": "webp"
+      }
+    },
+    {
+      "label": "Princess",
+      "colors": [
+        "#143bff"
+      ],
+      "zip": {
+        "path": "pending/88e96bbd/Princess Luna Princess.zip",
+        "sha": "48cf9b2a0c736d022174f60f85a85845875488e4",
+        "ext": "zip"
+      },
+      "preview": {
+        "path": "pending/88e96bbd/Princess Luna Princess.webp",
+        "sha": "c22fe732f4540476e91d9b74576a648ac440e621",
+        "ext": "webp"
+      }
+    }
+  ],
+  "status": "pending",
+  "createdAt": 1797237684330,
+  "ipFingerprint": "iTbogiAv4giqfisiR_n934Gp"
+}
