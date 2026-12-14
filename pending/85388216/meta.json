@@ -1,0 +1,36 @@
+{
+  "id": "85388216",
+  "name": "No Homo Largo",
+  "category": "hero-sounds",
+  "heroName": "Largo",
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "Tom Snus",
+      "isNew": true,
+      "newAuthorUrl": "https://steamcommunity.com/profiles/76561199161971932/"
+    },
+    {
+      "type": "author",
+      "url": "Choni",
+      "isNew": true,
+      "newAuthorUrl": "https://steamcommunity.com/profiles/76561199631139898"
+    }
+  ],
+  "filenameBase": "No Homo Largo",
+  "zip": {
+    "path": "pending/85388216/No Homo Largo.zip",
+    "sha": "4450df305a0f1d2824b23474a96f3cbb82a8958b",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/85388216/No Homo Largo.webp",
+    "sha": "d817eb7383979cf9110688e96a1bd919250b0be1",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1797091540591,
+  "ipFingerprint": "UHFd-4GJt44VvIK-CD24D4UN"
+}
