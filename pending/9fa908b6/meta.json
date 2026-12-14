@@ -1,0 +1,31 @@
+{
+  "id": "9fa908b6",
+  "name": "T0Kyo Ghoul",
+  "category": "backgrounds",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {
+    "video": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "dispxrsion",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "T0Kyo Ghoul",
+  "zip": {
+    "path": "pending/9fa908b6/T0Kyo Ghoul.zip",
+    "sha": "e04a7e1d011492ce98a2748657545c141ada5e01",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/9fa908b6/T0Kyo Ghoul.webp",
+    "sha": "32f63a7f074ae8034ffe450f12bba86b4d721127",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1797099274619,
+  "ipFingerprint": "26M73SV6vNFxyEX9vDPZ_Ums"
+}
