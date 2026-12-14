@@ -1,0 +1,32 @@
+{
+  "id": "5963ec5c",
+  "name": "Rika",
+  "category": "backgrounds",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {
+    "video": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "333MOGG333",
+      "isNew": true,
+      "newAuthorUrl": ""
+    }
+  ],
+  "filenameBase": "Rika",
+  "zip": {
+    "path": "pending/5963ec5c/Rika.zip",
+    "sha": "9a785aa0fb09e39c44fb83e2c8d7798b2888e4c1",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/5963ec5c/Rika.webp",
+    "sha": "fcbfa7b62534029e82a2c425307a27b7ded0ff3f",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1797224263020,
+  "ipFingerprint": "CCRA0yWKXT52URQKJK8Bo6Km"
+}
