@@ -1,0 +1,30 @@
+{
+  "id": "51d09602",
+  "name": "Crystal Maiden Fallen Nighers",
+  "category": "hero-sounds",
+  "heroName": "Crystal Maiden",
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "sharpness",
+      "isNew": true,
+      "newAuthorUrl": ""
+    }
+  ],
+  "filenameBase": "Crystal Maiden Fallen Nighers",
+  "zip": {
+    "path": "pending/51d09602/Crystal Maiden Fallen Nighers.zip",
+    "sha": "a736c994114e3e8dfd8ec85a3b8b1f83a8a498cc",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/51d09602/Crystal Maiden Fallen Nighers.webp",
+    "sha": "3a27eb51258264a3c769741972f08476858eda54",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1797169175101,
+  "ipFingerprint": "w2MHmEipVAapGkdNhHpazN1r"
+}
