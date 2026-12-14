@@ -1,0 +1,38 @@
+{
+  "id": "48d0fe01",
+  "name": "Bex Bogg Witch Of The Decay",
+  "category": "heroes",
+  "heroName": "Bex Bogg",
+  "subcategory": null,
+  "tags": {
+    "effects": true,
+    "icons": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "001killjo",
+      "isNew": true,
+      "newAuthorUrl": "https://discord.com/users/604680251418738688"
+    },
+    {
+      "type": "author",
+      "url": "Flutter",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Bex Bogg Witch Of The Decay",
+  "zip": {
+    "path": "pending/48d0fe01/Bex Bogg Witch Of The Decay.zip",
+    "sha": "a57ced528c1149dfd5a2d0778d699919ba34588b",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/48d0fe01/Bex Bogg Witch Of The Decay.webp",
+    "sha": "a62e67900beae00f7acbc1089478a586ffdb4e07",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1797220089416,
+  "ipFingerprint": "JMm99jVZ_5G6U1TN1NpNBf_C"
+}
