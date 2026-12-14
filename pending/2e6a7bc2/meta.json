@@ -1,0 +1,30 @@
+{
+  "id": "2e6a7bc2",
+  "name": "Femmesoul Brewmaster Icon",
+  "category": "hero-icons",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "RRR",
+      "isNew": true,
+      "newAuthorUrl": "https://steamcommunity.com/profiles/76561198836540295/"
+    }
+  ],
+  "filenameBase": "Femmesoul Brewmaster Icon",
+  "zip": {
+    "path": "pending/2e6a7bc2/Femmesoul Brewmaster Icon.zip",
+    "sha": "ded29fde906194c9a05d8028fce83c90501cdc0f",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/2e6a7bc2/Femmesoul Brewmaster Icon.webp",
+    "sha": "ad5af4bb9ab27f9a365631eb448787df2f7d6464",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1797179766657,
+  "ipFingerprint": "Xg4meRvA7tYlcpfZC_pKxAo_"
+}
