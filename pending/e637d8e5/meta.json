@@ -1,0 +1,32 @@
+{
+  "id": "e637d8e5",
+  "name": "Riki Girl",
+  "category": "heroes",
+  "heroName": "Riki",
+  "subcategory": null,
+  "tags": {
+    "icons": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "ximyu",
+      "isNew": true,
+      "newAuthorUrl": ""
+    }
+  ],
+  "filenameBase": "Riki Girl",
+  "zip": {
+    "path": "pending/e637d8e5/Riki Girl.zip",
+    "sha": "0e941e4f0dd7e36f9b8c86c859c7d2e74b69f132",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/e637d8e5/Riki Girl.webp",
+    "sha": "863fff62e43cfbe8d65c130373abf08ad024c8b4",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1797340884003,
+  "ipFingerprint": "sFspN0s-15nNw4ZsmrYuKnSv"
+}
