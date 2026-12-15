@@ -1,0 +1,29 @@
+{
+  "id": "87563190",
+  "name": "Black Realistic Minimap",
+  "category": "parts",
+  "heroName": null,
+  "subcategory": "minimap",
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "YZT",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Black Realistic Minimap",
+  "zip": {
+    "path": "pending/87563190/Black Realistic Minimap.zip",
+    "sha": "f1c9e18585728589a0329144046a484ce4e5fa9f",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/87563190/Black Realistic Minimap.webp",
+    "sha": "3bdb0b69c606d917ee111050e7d09f12d5921e4e",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1797244625451,
+  "ipFingerprint": "tLbM4bedYySXO3J4hQtdsu1e"
+}
