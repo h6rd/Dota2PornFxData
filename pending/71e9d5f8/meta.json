@@ -1,0 +1,37 @@
+{
+  "id": "71e9d5f8",
+  "name": "Girl2",
+  "category": "backgrounds",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {
+    "video": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "gothprince",
+      "isNew": false
+    },
+    {
+      "type": "source",
+      "url": "https://t.me/umbriferous01",
+      "isNew": false,
+      "direct": true
+    }
+  ],
+  "filenameBase": "Girl2",
+  "zip": {
+    "path": "pending/71e9d5f8/Girl2.zip",
+    "sha": "db50540578b2f5fb5471d531e0e28cfee6dc812d",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/71e9d5f8/Girl2.webp",
+    "sha": "1808a625eca1ccfa7c0c31288362831aa8eb5a0a",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1797320718429,
+  "ipFingerprint": "6EnJ1VuWzVdLz0bFVIdKQwnw"
+}
