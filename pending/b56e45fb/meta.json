@@ -1,0 +1,69 @@
+{
+  "id": "b56e45fb",
+  "name": "Princess Vice Principal Luna",
+  "category": "heroes",
+  "heroName": "Luna",
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "Fr0dech",
+      "isNew": false
+    },
+    {
+      "type": "source",
+      "url": "https://ponysfm.com/",
+      "isNew": false,
+      "direct": true
+    }
+  ],
+  "filenameBase": "Princess Vice Principal Luna",
+  "zip": {
+    "path": "pending/b56e45fb/Princess Vice Principal Luna.zip",
+    "sha": "4ad9a22a14ad8c687143522ccdbc5de8b2a128ff",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/b56e45fb/Princess Vice Principal Luna.webp",
+    "sha": "1022e3f80f24e49f920417089e1da69a42bd97d3",
+    "ext": "webp"
+  },
+  "styles": [
+    {
+      "label": "Nova Luna",
+      "colors": [
+        "#545454"
+      ],
+      "zip": {
+        "path": "pending/b56e45fb/Princess Vice Principal Luna.zip",
+        "sha": "4ad9a22a14ad8c687143522ccdbc5de8b2a128ff",
+        "ext": "zip"
+      },
+      "preview": {
+        "path": "pending/b56e45fb/Princess Vice Principal Luna.webp",
+        "sha": "1022e3f80f24e49f920417089e1da69a42bd97d3",
+        "ext": "webp"
+      }
+    },
+    {
+      "label": "Princess",
+      "colors": [
+        "#2238dd"
+      ],
+      "zip": {
+        "path": "pending/b56e45fb/Princess Vice Principal Luna Princess.zip",
+        "sha": "263cdf98aa3dc2edd77da55a18566ba077d7672d",
+        "ext": "zip"
+      },
+      "preview": {
+        "path": "pending/b56e45fb/Princess Vice Principal Luna Princess.webp",
+        "sha": "7d226cf67ea2515fb685f74da8e47cb75f4d3453",
+        "ext": "webp"
+      }
+    }
+  ],
+  "status": "pending",
+  "createdAt": 1797237533015,
+  "ipFingerprint": "iTbogiAv4giqfisiR_n934Gp"
+}
