@@ -1,0 +1,31 @@
+{
+  "id": "752384cb",
+  "name": "Satokoandrika",
+  "category": "backgrounds",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {
+    "video": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "333MOGG333",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Satokoandrika",
+  "zip": {
+    "path": "pending/752384cb/Satokoandrika.zip",
+    "sha": "57282aaeca6db507b96e3e14e5436f403900ae28",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/752384cb/Satokoandrika.webp",
+    "sha": "13823179aca251c903aa0e96efe8c39651ad1835",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1797356912740,
+  "ipFingerprint": "Y3p0p_HYX-IObyJfModEPjXA"
+}
