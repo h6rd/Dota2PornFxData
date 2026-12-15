@@ -1,0 +1,35 @@
+{
+  "id": "19f5b6a6",
+  "name": "Girls",
+  "category": "backgrounds",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "gothprince",
+      "isNew": false,
+      "locked": true
+    }
+  ],
+  "filenameBase": "Girls",
+  "zip": {
+    "path": "pending/19f5b6a6/Girls.zip",
+    "sha": "722030f9e0791379c2ae8d41a5cadedd76527b95",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/19f5b6a6/Girls.webp",
+    "sha": "a402abdad08e9214d0cdede779bc8e6e163f1955",
+    "ext": "webp"
+  },
+  "update": {
+    "name": "Girls",
+    "file": "Girls.zip",
+    "preview": "Girls.webp"
+  },
+  "status": "pending",
+  "createdAt": 1797257923711,
+  "ipFingerprint": "bxrloMsZfbBq6yRAJ1gQsxis"
+}
