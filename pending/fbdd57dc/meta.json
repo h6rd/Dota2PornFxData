@@ -1,0 +1,34 @@
+{
+  "id": "fbdd57dc",
+  "name": "Vizor Hud",
+  "category": "huds",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "preview",
+      "url": "https://youtu.be/DJGNsgN3jXQ"
+    },
+    {
+      "type": "author",
+      "url": "Bavav",
+      "isNew": true,
+      "newAuthorUrl": "https://t.me/tear_of_fear"
+    }
+  ],
+  "filenameBase": "Vizor Hud",
+  "zip": {
+    "path": "pending/fbdd57dc/Vizor Hud.zip",
+    "sha": "d8613601b8e3267efe5dbb069336707279882f52",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/fbdd57dc/Vizor Hud.webp",
+    "sha": "78882f3292d818cf8eb4f51a9814d70894af10f6",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1797255586086,
+  "ipFingerprint": "5xS9QWeogduipxX5Iu9rNZyq"
+}
