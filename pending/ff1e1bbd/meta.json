@@ -1,0 +1,32 @@
+{
+  "id": "ff1e1bbd",
+  "name": "Madaramisanthropy",
+  "category": "backgrounds",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {
+    "video": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "333MOGG333",
+      "isNew": true,
+      "newAuthorUrl": ""
+    }
+  ],
+  "filenameBase": "Madaramisanthropy",
+  "zip": {
+    "path": "pending/ff1e1bbd/Madaramisanthropy.zip",
+    "sha": "83060b5a71b6e93c896d1af74d28ae9834db5ed1",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/ff1e1bbd/Madaramisanthropy.webp",
+    "sha": "1b04bf2ab08bdfc696c90c6939ed0a5d85d8908c",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1797223980202,
+  "ipFingerprint": "CCRA0yWKXT52URQKJK8Bo6Km"
+}
