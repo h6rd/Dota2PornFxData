@@ -1,0 +1,34 @@
+{
+  "id": "84ba5778",
+  "name": "Techies Fart",
+  "category": "hero-sounds",
+  "heroName": "Techies",
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "Липтон 7319",
+      "isNew": false
+    },
+    {
+      "type": "preview",
+      "url": "https://youtu.be/b6vExelmG1s",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Techies Fart",
+  "zip": {
+    "path": "pending/84ba5778/Techies Fart.zip",
+    "sha": "c462263ec9bf7556b4bff551a6d8f0809c18ac97",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/84ba5778/Techies Fart.webp",
+    "sha": "e3afa4ae8068c1ccba8d359b01604cf6e4c3f7fd",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1797439182516,
+  "ipFingerprint": "0rT1UzEddNFO2mokDnVPmGDk"
+}
