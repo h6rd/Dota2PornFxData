@@ -1,0 +1,37 @@
+{
+  "id": "869131cd",
+  "name": "Pink Play Button",
+  "category": "parts",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {
+    "css": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "YZT",
+      "isNew": false,
+      "locked": true
+    }
+  ],
+  "filenameBase": "Pink Play Button",
+  "zip": {
+    "path": "pending/869131cd/Pink Play Button.zip",
+    "sha": "c1b2609b1a0dfbdb8c8a17cbf8424460151d0325",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/869131cd/Pink Play Button.webp",
+    "sha": "a2970128af3bdca9d181194f9a248f3cd717904e",
+    "ext": "webp"
+  },
+  "update": {
+    "name": "Pink Play Button",
+    "file": "Pink Play Button.zip",
+    "preview": "Pink Play Button.webp"
+  },
+  "status": "pending",
+  "createdAt": 1797380438831,
+  "ipFingerprint": "AIQm8wY1D20H4wrtqwCg5j9y"
+}
