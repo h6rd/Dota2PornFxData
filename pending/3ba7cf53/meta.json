@@ -1,0 +1,34 @@
+{
+  "id": "3ba7cf53",
+  "name": "Mars Gladiator",
+  "category": "hero-sounds",
+  "heroName": "Mars",
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "Липтон 7319",
+      "isNew": false
+    },
+    {
+      "type": "preview",
+      "url": "https://youtu.be/igCL_nBxfcY",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Mars Gladiator",
+  "zip": {
+    "path": "pending/3ba7cf53/Mars Gladiator.zip",
+    "sha": "7b2d3eb614ae5efeddf7483484ab3ac42bd2de93",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/3ba7cf53/Mars Gladiator.webp",
+    "sha": "ee3e2093e2e877baf7538cd258ebabfade5b480c",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1797440368978,
+  "ipFingerprint": "0rT1UzEddNFO2mokDnVPmGDk"
+}
