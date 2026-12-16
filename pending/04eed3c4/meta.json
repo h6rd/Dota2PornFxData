@@ -1,0 +1,31 @@
+{
+  "id": "04eed3c4",
+  "name": "Sssnake V3",
+  "category": "backgrounds",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {
+    "video": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "dispxrsion",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Sssnake V3",
+  "zip": {
+    "path": "pending/04eed3c4/Sssnake V3.zip",
+    "sha": "4532ee195c13ad50fe8b747dd9774ec3eac39b53",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/04eed3c4/Sssnake V3.webp",
+    "sha": "dccf3967387a491f8ed81ad527d0188211f5575e",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1797387629111,
+  "ipFingerprint": "26M73SV6vNFxyEX9vDPZ_Ums"
+}
