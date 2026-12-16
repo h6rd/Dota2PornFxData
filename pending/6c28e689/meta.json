@@ -1,0 +1,29 @@
+{
+  "id": "6c28e689",
+  "name": "Mge Status Mega Kill",
+  "category": "mega-kill",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "rasstegai",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Mge Status Mega Kill",
+  "zip": {
+    "path": "pending/6c28e689/Mge Status Mega Kill.zip",
+    "sha": "f72ec6947b3ac164aea9cbb769dae308d95f1822",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/6c28e689/Mge Status Mega Kill.webp",
+    "sha": "29f7394d986d73d9d8ffcafda35245f87d70c2e3",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1797402916278,
+  "ipFingerprint": "EMjB2LJbUn_8JqoBemJhAJUQ"
+}
