@@ -1,0 +1,37 @@
+{
+  "id": "9061cf76",
+  "name": "Ambient2",
+  "category": "backgrounds",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {
+    "video": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "gothprince",
+      "isNew": false
+    },
+    {
+      "type": "source",
+      "url": "https://t.me/umbriferous01",
+      "isNew": false,
+      "direct": true
+    }
+  ],
+  "filenameBase": "Ambient2",
+  "zip": {
+    "path": "pending/9061cf76/Ambient2.zip",
+    "sha": "58e612fb1e6dc6cd7bc791e2d80506007c72bdea",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/9061cf76/Ambient2.webp",
+    "sha": "e69a5490bda1aa0db331b39ce21f63a0986a51d1",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1797419204570,
+  "ipFingerprint": "f41wnjbo9NhcS3-6lvYwLNJL"
+}
