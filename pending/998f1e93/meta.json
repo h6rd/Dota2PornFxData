@@ -1,0 +1,37 @@
+{
+  "id": "998f1e93",
+  "name": "Sky Play Button",
+  "category": "parts",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {
+    "css": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "YZT",
+      "isNew": false,
+      "locked": true
+    }
+  ],
+  "filenameBase": "Sky Play Button",
+  "zip": {
+    "path": "pending/998f1e93/Sky Play Button.zip",
+    "sha": "0a94f100e020c263e7694d8d15cb2afdf12292ce",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/998f1e93/Sky Play Button.webp",
+    "sha": "a4734f9a90885a9974b87f2e8a1838522d24b311",
+    "ext": "webp"
+  },
+  "update": {
+    "name": "Sky Play Button",
+    "file": "Sky Play Button.zip",
+    "preview": "Sky Play Button.webp"
+  },
+  "status": "pending",
+  "createdAt": 1797380687612,
+  "ipFingerprint": "AIQm8wY1D20H4wrtqwCg5j9y"
+}
