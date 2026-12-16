@@ -1,0 +1,35 @@
+{
+  "id": "5a81f00f",
+  "name": "Bex Bogg Box",
+  "category": "hero-sounds",
+  "heroName": "Bex Bogg",
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "Липтон 7319",
+      "isNew": false,
+      "locked": true
+    }
+  ],
+  "filenameBase": "Bex Bogg Box",
+  "zip": {
+    "path": "pending/5a81f00f/Bex Bogg Box.zip",
+    "sha": "03b2dbdc2fd733c9fb7e51a2c65589e4947f7b23",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/5a81f00f/Bex Bogg Box.webp",
+    "sha": "cc3e994b0b55ce8484d3b0121068b8e60b0371c9",
+    "ext": "webp"
+  },
+  "update": {
+    "name": "Bex Bogg Box",
+    "file": "Bex Bogg Box.zip",
+    "preview": "Bex Bogg Box.webp"
+  },
+  "status": "pending",
+  "createdAt": 1797421446506,
+  "ipFingerprint": "snUOEb_HPT89h5mJ5ORoSN2M"
+}
