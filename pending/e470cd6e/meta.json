@@ -1,0 +1,35 @@
+{
+  "id": "e470cd6e",
+  "name": "Dark Willow Fanat Vocaloidov",
+  "category": "hero-sounds",
+  "heroName": "Dark Willow",
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "WhyVermut",
+      "isNew": true,
+      "newAuthorUrl": ""
+    },
+    {
+      "type": "preview",
+      "url": "https://youtu.be/kMhWs4GannM",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Dark Willow Fanat Vocaloidov",
+  "zip": {
+    "path": "pending/e470cd6e/Dark Willow Fanat Vocaloidov.zip",
+    "sha": "de470d3fa118d93966b78f6a45cff7605a9eb021",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/e470cd6e/Dark Willow Fanat Vocaloidov.webp",
+    "sha": "7b6de59b0a71e85c31b49f26de887f3db6e612c6",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1797417853473,
+  "ipFingerprint": "HJu6Tlh0k6-BLe8KJY5_ChrB"
+}
