@@ -11,14 +11,13 @@
   "links": [
     {
       "type": "author",
-      "url": "gothprince",
+      "url": "Harlord",
       "isNew": false
     },
     {
-      "type": "source",
-      "url": "https://t.me/umbriferous01",
-      "isNew": false,
-      "direct": true
+      "type": "modded",
+      "url": "gothprince",
+      "isNew": false
     }
   ],
   "filenameBase": "Keeper Of The Light Kinetic Gem",
