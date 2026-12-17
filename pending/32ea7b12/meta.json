@@ -1,0 +1,38 @@
+{
+  "id": "32ea7b12",
+  "name": "Keeper Of The Light Kinetic Gem",
+  "category": "heroes",
+  "heroName": "Keeper of the Light",
+  "subcategory": null,
+  "tags": {
+    "effects": true,
+    "icons": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "gothprince",
+      "isNew": false
+    },
+    {
+      "type": "source",
+      "url": "https://t.me/umbriferous01",
+      "isNew": false,
+      "direct": true
+    }
+  ],
+  "filenameBase": "Keeper Of The Light Kinetic Gem",
+  "zip": {
+    "path": "pending/32ea7b12/Keeper Of The Light Kinetic Gem.zip",
+    "sha": "3ffd58014804ece3af49810c7d435a950f35c076",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/32ea7b12/Keeper Of The Light Kinetic Gem.webp",
+    "sha": "e6fd62f1f6dfd57308005125d0537408848346c8",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1797475994323,
+  "ipFingerprint": "xsR3C9okY1RGgXXYbRPgPIJH"
+}
