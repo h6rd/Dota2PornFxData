@@ -1,0 +1,35 @@
+{
+  "id": "50e260f9",
+  "name": "White Play Button",
+  "category": "parts",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "cursedseizures",
+      "isNew": false,
+      "locked": true
+    }
+  ],
+  "filenameBase": "White Play Button",
+  "zip": {
+    "path": "pending/50e260f9/White Play Button.zip",
+    "sha": "44fec6129aef9a0b89be3b59c89d058bb229b451",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/50e260f9/White Play Button.webp",
+    "sha": "dfcf25547ab916b49b43b514df1a44059e34b41f",
+    "ext": "webp"
+  },
+  "update": {
+    "name": "White Play Button",
+    "file": "White Play Button.zip",
+    "preview": "White Play Button.webp"
+  },
+  "status": "pending",
+  "createdAt": 1797404202240,
+  "ipFingerprint": "KOdmQlaAsFEuvumrnzcbcvqb"
+}
