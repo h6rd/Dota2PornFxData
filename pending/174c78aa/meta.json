@@ -1,0 +1,40 @@
+{
+  "id": "174c78aa",
+  "name": "Anti Mage Kura Champion",
+  "category": "hero-sounds",
+  "heroName": "Anti-Mage",
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "Kaspolter",
+      "isNew": false
+    },
+    {
+      "type": "author",
+      "url": "Kura",
+      "isNew": true,
+      "newAuthorUrl": "https://t.me/GomofobMusic"
+    },
+    {
+      "type": "preview",
+      "url": "https://youtu.be/-Xs4IfmcBQM",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Anti Mage Kura Champion",
+  "zip": {
+    "path": "pending/174c78aa/Anti Mage Kura Champion.zip",
+    "sha": "674c73745d63baa02d7b25123b61583f903b8173",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/174c78aa/Anti Mage Kura Champion.webp",
+    "sha": "3d990a97dd59b2208a557d38d65bf3585fd199b4",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1797567072478,
+  "ipFingerprint": "RMxr8HEB2LcG4L9_R20MzkC9"
+}
