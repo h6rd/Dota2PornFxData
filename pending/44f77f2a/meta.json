@@ -1,0 +1,30 @@
+{
+  "id": "44f77f2a",
+  "name": "Invoker Baby Cupid",
+  "category": "heroes",
+  "heroName": "Invoker",
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "Anonymous",
+      "isNew": true,
+      "newAuthorUrl": ""
+    }
+  ],
+  "filenameBase": "Invoker Baby Cupid",
+  "zip": {
+    "path": "pending/44f77f2a/Invoker Baby Cupid.zip",
+    "sha": "6190de49bbb089a9895e8c113d9dde4e779bdc52",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/44f77f2a/Invoker Baby Cupid.webp",
+    "sha": "fc0150828f05cdd0b30a5690b03884f6d78b4930",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1797578511973,
+  "ipFingerprint": "DcRc_4uUF3ual1AOQoahv4Wj"
+}
