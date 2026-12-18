@@ -1,0 +1,37 @@
+{
+  "id": "38ea4763",
+  "name": "Material You Interface",
+  "category": "parts",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {
+    "css": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "Swin-РукаBlood",
+      "isNew": false,
+      "locked": true
+    }
+  ],
+  "filenameBase": "Material You Interface",
+  "zip": {
+    "path": "pending/38ea4763/Material You Interface.zip",
+    "sha": "fed30999b73b61124720e408427a8337b521c521",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/38ea4763/Material You Interface.webp",
+    "sha": "1a4067e4949e9af1eda8e98d490d8c2be96cf368",
+    "ext": "webp"
+  },
+  "update": {
+    "name": "Material You Interface",
+    "file": "Material You Interface.zip",
+    "preview": "Material You Interface.webp"
+  },
+  "status": "pending",
+  "createdAt": 1797604865811,
+  "ipFingerprint": "_7lK02nDoBlu-7-99eh-t1XO"
+}
