@@ -1,0 +1,34 @@
+{
+  "id": "8c54a2d5",
+  "name": "White Candy Hud",
+  "category": "huds",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "gbc",
+      "isNew": true,
+      "newAuthorUrl": ""
+    },
+    {
+      "type": "source",
+      "url": "https://vpkgod.github.io/dota-hud-studio/"
+    }
+  ],
+  "filenameBase": "White Candy Hud",
+  "zip": {
+    "path": "pending/8c54a2d5/White Candy Hud.zip",
+    "sha": "3f7d306c342471f0ecc461ca8d31e935727e96c3",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/8c54a2d5/White Candy Hud.webp",
+    "sha": "2a98d0d70f56305cd1a6676ef94d50bc3515f847",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1797520319769,
+  "ipFingerprint": "hvLVhrzrZguhxKd6-9c0k54G"
+}
