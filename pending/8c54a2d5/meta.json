@@ -11,6 +11,10 @@
       "url": "gbc",
       "isNew": true,
       "newAuthorUrl": ""
+    },
+    {
+      "type": "source",
+      "url": "https://vpkgod.github.io/dota-hud-studio/"
     }
   ],
   "filenameBase": "White Candy Hud",
