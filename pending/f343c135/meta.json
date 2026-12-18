@@ -1,0 +1,30 @@
+{
+  "id": "f343c135",
+  "name": "Cosmic Tinker An Immortal",
+  "category": "heroes",
+  "heroName": "Tinker",
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "Anonymous",
+      "isNew": true,
+      "newAuthorUrl": ""
+    }
+  ],
+  "filenameBase": "Cosmic Tinker An Immortal",
+  "zip": {
+    "path": "pending/f343c135/Cosmic Tinker An Immortal.zip",
+    "sha": "edcfe6ae8008da3199aeaee60a286aaf927f1154",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/f343c135/Cosmic Tinker An Immortal.webp",
+    "sha": "1b71dc51cd8cdf93e2836f37ba09b2997cf1b9be",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1797577930515,
+  "ipFingerprint": "DcRc_4uUF3ual1AOQoahv4Wj"
+}
