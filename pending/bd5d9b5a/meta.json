@@ -1,0 +1,31 @@
+{
+  "id": "bd5d9b5a",
+  "name": "Fat Man Dance",
+  "category": "backgrounds",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {
+    "video": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "bledina",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Fat Man Dance",
+  "zip": {
+    "path": "pending/bd5d9b5a/Fat Man Dance.zip",
+    "sha": "bcbd59dc8ccc4b017d802a7e3607c280842bec7f",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/bd5d9b5a/Fat Man Dance.webp",
+    "sha": "7ee4d9260d685706b7c9bc9ee64c19d620e2a485",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1797681025494,
+  "ipFingerprint": "e-cP6UFoUOJEbqP_UZO-QXK7"
+}
