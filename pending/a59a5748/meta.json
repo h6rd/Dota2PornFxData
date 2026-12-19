@@ -1,0 +1,30 @@
+{
+  "id": "a59a5748",
+  "name": "Enigma Blackhole Codered",
+  "category": "hero-sounds",
+  "heroName": "Enigma",
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "koro4ka_5712",
+      "isNew": true,
+      "newAuthorUrl": ""
+    }
+  ],
+  "filenameBase": "Enigma Blackhole Codered",
+  "zip": {
+    "path": "pending/a59a5748/Enigma Blackhole Codered.zip",
+    "sha": "b456b464afff8095578b59941fc1810a968f55e7",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/a59a5748/Enigma Blackhole Codered.webp",
+    "sha": "d3acc50398d25feed586351ec7365b354ad064d5",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1797686735073,
+  "ipFingerprint": "W3x-HnpwV6P0Rs8w_mHZXwfT"
+}
