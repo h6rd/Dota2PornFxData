@@ -1,0 +1,37 @@
+{
+  "id": "5dc0e61f",
+  "name": "Sagrada Familia",
+  "category": "backgrounds",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {
+    "video": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "gothprince",
+      "isNew": false
+    },
+    {
+      "type": "source",
+      "url": "https://t.me/umbriferous01",
+      "isNew": false,
+      "direct": true
+    }
+  ],
+  "filenameBase": "Sagrada Familia",
+  "zip": {
+    "path": "pending/5dc0e61f/Sagrada Familia.zip",
+    "sha": "3f5df0301c669d24267efb6ad7994cabb19d1711",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/5dc0e61f/Sagrada Familia.webp",
+    "sha": "6b0f355575668b8f8a82884280cf2cb1dc7b1e6a",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1797674874369,
+  "ipFingerprint": "PbJE96obltpewCKFwsK9QhXW"
+}
