@@ -1,0 +1,30 @@
+{
+  "id": "d18b135a",
+  "name": "Tiers Koma",
+  "category": "other",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "Daisyk",
+      "isNew": true,
+      "newAuthorUrl": ""
+    }
+  ],
+  "filenameBase": "Tiers Koma",
+  "zip": {
+    "path": "pending/d18b135a/Tiers Koma.zip",
+    "sha": "6de48cf1cff8896e296f9229b77c543ae8cb4317",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/d18b135a/Tiers Koma.webp",
+    "sha": "abcc2d9ad2a65081d97ae0acc4cbe8584da77471",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1797687700258,
+  "ipFingerprint": "rWSW5_F17wuCo1k3Kf6B5IU_"
+}
