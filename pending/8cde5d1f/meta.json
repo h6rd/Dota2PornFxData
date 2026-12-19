@@ -1,0 +1,30 @@
+{
+  "id": "8cde5d1f",
+  "name": "Bexbogg Where Is",
+  "category": "herofx",
+  "heroName": "Bex Bogg",
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "aelqir",
+      "isNew": true,
+      "newAuthorUrl": ""
+    }
+  ],
+  "filenameBase": "Bexbogg Where Is",
+  "zip": {
+    "path": "pending/8cde5d1f/Bexbogg Where Is.zip",
+    "sha": "0a30750d1e05150d2c127f3d1cfe94c823f03648",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/8cde5d1f/Bexbogg Where Is.webp",
+    "sha": "93515663f1a3c584e1609a6d91cec51945c8133b",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1797670648664,
+  "ipFingerprint": "OdEWt8bzdrzlqBTdidq6uKt_"
+}
