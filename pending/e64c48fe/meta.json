@@ -1,0 +1,30 @@
+{
+  "id": "e64c48fe",
+  "name": "Invoker Baby Inviker Cupid",
+  "category": "heroes",
+  "heroName": "Invoker",
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "maksonbrainrot777",
+      "isNew": true,
+      "newAuthorUrl": ""
+    }
+  ],
+  "filenameBase": "Invoker Baby Inviker Cupid",
+  "zip": {
+    "path": "pending/e64c48fe/Invoker Baby Inviker Cupid.zip",
+    "sha": "89001072402edfd6daa536ccf040908d43c77967",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/e64c48fe/Invoker Baby Inviker Cupid.webp",
+    "sha": "fc0150828f05cdd0b30a5690b03884f6d78b4930",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1797579101214,
+  "ipFingerprint": "DcRc_4uUF3ual1AOQoahv4Wj"
+}
