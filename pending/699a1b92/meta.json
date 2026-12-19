@@ -1,0 +1,31 @@
+{
+  "id": "699a1b92",
+  "name": "Ll D V2",
+  "category": "backgrounds",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {
+    "video": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "dispxrsion",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Ll D V2",
+  "zip": {
+    "path": "pending/699a1b92/Ll D V2.zip",
+    "sha": "692928f4899f6dcf5cc72c8f1fa0bf63be659110",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/699a1b92/Ll D V2.webp",
+    "sha": "52bd6f8c17cf75b5dd9e7c5d973ec42eb9e915e1",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1797557424250,
+  "ipFingerprint": "26M73SV6vNFxyEX9vDPZ_Ums"
+}
