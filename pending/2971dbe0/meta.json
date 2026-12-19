@@ -1,0 +1,32 @@
+{
+  "id": "2971dbe0",
+  "name": "Hoodwink Zxc",
+  "category": "heroes",
+  "heroName": "Hoodwink",
+  "subcategory": null,
+  "tags": {
+    "icons": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "lunarwasdeleted",
+      "isNew": true,
+      "newAuthorUrl": "https://steamcommunity.com/id/lunarwasdeleted/"
+    }
+  ],
+  "filenameBase": "Hoodwink Zxc",
+  "zip": {
+    "path": "pending/2971dbe0/Hoodwink Zxc.zip",
+    "sha": "92da6360f5037f3115c325164400b4f776b5d7db",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/2971dbe0/Hoodwink Zxc.webp",
+    "sha": "b1abe77b024a4c8a32ae74287537e908c0b3fe3e",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1797673276528,
+  "ipFingerprint": "UG-SSF7WEyNS9aEXVuE4PmxM"
+}
