@@ -1,0 +1,35 @@
+{
+  "id": "8a43a542",
+  "name": "Cosmic Tinker And Immortal",
+  "category": "heroes",
+  "heroName": "Tinker",
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "modded",
+      "url": "maksonbrainrot777",
+      "isNew": true,
+      "newAuthorUrl": ""
+    },
+    {
+      "type": "author",
+      "url": "Harlord",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Cosmic Tinker And Immortal",
+  "zip": {
+    "path": "pending/8a43a542/Cosmic Tinker And Immortal.zip",
+    "sha": "3dd928093111d5d154fe1761e3fd2185814874cd",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/8a43a542/Cosmic Tinker And Immortal.webp",
+    "sha": "1b71dc51cd8cdf93e2836f37ba09b2997cf1b9be",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1797579241912,
+  "ipFingerprint": "DcRc_4uUF3ual1AOQoahv4Wj"
+}
