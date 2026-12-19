@@ -1,0 +1,71 @@
+{
+  "id": "78c2b8c6",
+  "name": "Eiffel Tower",
+  "category": "backgrounds",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {
+    "video": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "gothprince",
+      "isNew": false
+    },
+    {
+      "type": "source",
+      "url": "https://t.me/umbriferous01",
+      "isNew": false,
+      "direct": true
+    }
+  ],
+  "filenameBase": "Eiffel Tower",
+  "zip": {
+    "path": "pending/78c2b8c6/Eiffel Tower.zip",
+    "sha": "9c90b5c2830d8d06a1e8b7e97170866c7c6f0054",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/78c2b8c6/Eiffel Tower.webp",
+    "sha": "3f5c782286d9afc526e7c02edfe289ccbbf680d6",
+    "ext": "webp"
+  },
+  "styles": [
+    {
+      "label": "1",
+      "colors": [
+        "#ffffff"
+      ],
+      "zip": {
+        "path": "pending/78c2b8c6/Eiffel Tower.zip",
+        "sha": "9c90b5c2830d8d06a1e8b7e97170866c7c6f0054",
+        "ext": "zip"
+      },
+      "preview": {
+        "path": "pending/78c2b8c6/Eiffel Tower.webp",
+        "sha": "3f5c782286d9afc526e7c02edfe289ccbbf680d6",
+        "ext": "webp"
+      }
+    },
+    {
+      "label": "2",
+      "colors": [
+        "#000000"
+      ],
+      "zip": {
+        "path": "pending/78c2b8c6/Eiffel Tower 2.zip",
+        "sha": "4de919fd8a3247ce47551a5374c9ca29e7d531d2",
+        "ext": "zip"
+      },
+      "preview": {
+        "path": "pending/78c2b8c6/Eiffel Tower 2.webp",
+        "sha": "2f6ea972d8e2ee3b6114eb49376b161ce2a3407c",
+        "ext": "webp"
+      }
+    }
+  ],
+  "status": "pending",
+  "createdAt": 1797678154466,
+  "ipFingerprint": "PbJE96obltpewCKFwsK9QhXW"
+}
