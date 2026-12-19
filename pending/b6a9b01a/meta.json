@@ -1,0 +1,37 @@
+{
+  "id": "b6a9b01a",
+  "name": "Ambient 10",
+  "category": "backgrounds",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {
+    "video": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "gothprince",
+      "isNew": false
+    },
+    {
+      "type": "source",
+      "url": "https://t.me/umbriferous01",
+      "isNew": false,
+      "direct": true
+    }
+  ],
+  "filenameBase": "Ambient 10",
+  "zip": {
+    "path": "pending/b6a9b01a/Ambient 10.zip",
+    "sha": "e1943544139469429e32d2f1b823c352e4052cad",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/b6a9b01a/Ambient 10.webp",
+    "sha": "fd53c5292927681da78a06d89061dbeaf6224f4d",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1797673744460,
+  "ipFingerprint": "PbJE96obltpewCKFwsK9QhXW"
+}
