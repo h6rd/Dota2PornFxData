@@ -1,0 +1,29 @@
+{
+  "id": "697db03a",
+  "name": "Swaghuskar",
+  "category": "heroes",
+  "heroName": "Huskar",
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "shears001",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Swaghuskar",
+  "zip": {
+    "path": "pending/697db03a/Swaghuskar.zip",
+    "sha": "49ee361d2e8f83129825cf913d5510c2e519ec62",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/697db03a/Swaghuskar.webp",
+    "sha": "dfd54e6266a1793ea354b0eaa633efa7a23fcff7",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1797659097163,
+  "ipFingerprint": "mdXXDxJcJhxAg-ugyWeR2HoW"
+}
