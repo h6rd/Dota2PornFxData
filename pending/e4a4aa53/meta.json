@@ -1,0 +1,30 @@
+{
+  "id": "e4a4aa53",
+  "name": "Waitureally Mega-Kill New",
+  "category": "mega-kill",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "asia",
+      "isNew": true,
+      "newAuthorUrl": ""
+    }
+  ],
+  "filenameBase": "Waitureally Mega-Kill New",
+  "zip": {
+    "path": "pending/e4a4aa53/Waitureally Mega-Kill New.zip",
+    "sha": "f484b7b8ca62bbeaa35bb4ca4c4c6a9463a68c6e",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/e4a4aa53/Waitureally Mega-Kill New.webp",
+    "sha": "81616d8d46cddfa3234fb6a1c1a24fd9e60a2353",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1797499165400,
+  "ipFingerprint": "yzX5LlpfBesb9f068SNVSHST"
+}
