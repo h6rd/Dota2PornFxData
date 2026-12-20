@@ -1,0 +1,40 @@
+{
+  "id": "ef405778",
+  "name": "Anti Mage Serega Chapalov",
+  "category": "hero-sounds",
+  "heroName": "Anti-Mage",
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "Kaspolter",
+      "isNew": false
+    },
+    {
+      "type": "author",
+      "url": "Kura",
+      "isNew": true,
+      "newAuthorUrl": ""
+    },
+    {
+      "type": "preview",
+      "url": "https://www.youtube.com/watch?v=D-hhic1To_Y",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Anti Mage Serega Chapalov",
+  "zip": {
+    "path": "pending/ef405778/Anti Mage Serega Chapalov.zip",
+    "sha": "14fe932570aaa885905db1f6206be78af3ff99ff",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/ef405778/Anti Mage Serega Chapalov.webp",
+    "sha": "3d990a97dd59b2208a557d38d65bf3585fd199b4",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1797731482277,
+  "ipFingerprint": "RMxr8HEB2LcG4L9_R20MzkC9"
+}
