@@ -1,0 +1,32 @@
+{
+  "id": "9f8fe58b",
+  "name": "Naga Siren Custom Immortal",
+  "category": "heroes",
+  "heroName": "Naga Siren",
+  "subcategory": null,
+  "tags": {
+    "effects": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "Gluttony",
+      "isNew": true,
+      "newAuthorUrl": "https://steamcommunity.com/id/GreedArchbishop/"
+    }
+  ],
+  "filenameBase": "Naga Siren Custom Immortal",
+  "zip": {
+    "path": "pending/9f8fe58b/Naga Siren Custom Immortal.zip",
+    "sha": "6e4726eae1ee78ca8c35c8643f3c3f94c4c58603",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/9f8fe58b/Naga Siren Custom Immortal.webp",
+    "sha": "1440147b2b79731b668f9b0e2b710618807a8fcd",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1797767097492,
+  "ipFingerprint": "YNmKIuevEEu0RPpeI1Vgoe5x"
+}
