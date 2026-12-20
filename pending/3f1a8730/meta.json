@@ -1,0 +1,87 @@
+{
+  "id": "3f1a8730",
+  "name": "Tsum Moscow",
+  "category": "backgrounds",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {
+    "video": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "gothprince",
+      "isNew": false
+    },
+    {
+      "type": "source",
+      "url": "https://t.me/umbriferous01",
+      "isNew": false,
+      "direct": true
+    }
+  ],
+  "filenameBase": "Tsum Moscow",
+  "zip": {
+    "path": "pending/3f1a8730/Tsum Moscow.zip",
+    "sha": "09a8031dd977bc76c3912cb14cc85bd8f87f550e",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/3f1a8730/Tsum Moscow.webp",
+    "sha": "883261bd2a2fa9190c986299be43a74debb8a52d",
+    "ext": "webp"
+  },
+  "styles": [
+    {
+      "label": "1",
+      "colors": [
+        "#ffffff"
+      ],
+      "zip": {
+        "path": "pending/3f1a8730/Tsum Moscow.zip",
+        "sha": "09a8031dd977bc76c3912cb14cc85bd8f87f550e",
+        "ext": "zip"
+      },
+      "preview": {
+        "path": "pending/3f1a8730/Tsum Moscow.webp",
+        "sha": "883261bd2a2fa9190c986299be43a74debb8a52d",
+        "ext": "webp"
+      }
+    },
+    {
+      "label": "2",
+      "colors": [
+        "#000000"
+      ],
+      "zip": {
+        "path": "pending/3f1a8730/Tsum Moscow 2.zip",
+        "sha": "aaa24ca06000d5ac2948388a4778eb882dc8d849",
+        "ext": "zip"
+      },
+      "preview": {
+        "path": "pending/3f1a8730/Tsum Moscow 2.webp",
+        "sha": "d24f9f2c5f1d647431a3b413d21276b664d1d77c",
+        "ext": "webp"
+      }
+    },
+    {
+      "label": "2full",
+      "colors": [
+        "#000000"
+      ],
+      "zip": {
+        "path": "pending/3f1a8730/Tsum Moscow 2full.zip",
+        "sha": "e555221d3a9c457215a9e9d06fd060eb104de91e",
+        "ext": "zip"
+      },
+      "preview": {
+        "path": "pending/3f1a8730/Tsum Moscow 2full.webp",
+        "sha": "3dd33afe0537163251b0ea9ff437063827ba696d",
+        "ext": "webp"
+      }
+    }
+  ],
+  "status": "pending",
+  "createdAt": 1797758042737,
+  "ipFingerprint": "XIJXPjM2hZcB8rdegSSFIFKe"
+}
