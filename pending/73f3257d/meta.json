@@ -1,0 +1,31 @@
+{
+  "id": "73f3257d",
+  "name": "Cs2 Nuke Snowy Night",
+  "category": "backgrounds",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {
+    "video": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "bledina",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Cs2 Nuke Snowy Night",
+  "zip": {
+    "path": "pending/73f3257d/Cs2 Nuke Snowy Night.zip",
+    "sha": "30fefa324f62117fce82edde83599152632550fc",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/73f3257d/Cs2 Nuke Snowy Night.webp",
+    "sha": "e5b32c11ef950fadec2d802e468b2c6d8f5323c4",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1797679682131,
+  "ipFingerprint": "QJYW0oPDPnh0efzkgjPZ7Wxq"
+}
