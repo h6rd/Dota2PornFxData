@@ -1,0 +1,32 @@
+{
+  "id": "f72fd7d6",
+  "name": "Alchemist Zima",
+  "category": "heroes",
+  "heroName": "Alchemist",
+  "subcategory": null,
+  "tags": {
+    "effects": true,
+    "icons": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "Masuo",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Alchemist Zima",
+  "zip": {
+    "path": "pending/f72fd7d6/Alchemist Zima.zip",
+    "sha": "fde6448baf489dcf1adce2a895cd41786ccb7784",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/f72fd7d6/Alchemist Zima.webp",
+    "sha": "a7f444c8a266dc6d8d8889bfd795cf82511e6161",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1797767676698,
+  "ipFingerprint": "E-Jodmgr86ggjnB3yYf-MnfZ"
+}
