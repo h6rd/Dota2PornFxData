@@ -1,0 +1,30 @@
+{
+  "id": "dc833818",
+  "name": "Void Spirit Ghoul",
+  "category": "heroes",
+  "heroName": "Void Spirit",
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "Ametist1337",
+      "isNew": true,
+      "newAuthorUrl": "https://t.me/ametist1337"
+    }
+  ],
+  "filenameBase": "Void Spirit Ghoul",
+  "zip": {
+    "path": "pending/dc833818/Void Spirit Ghoul.zip",
+    "sha": "d84e7d118b0362be11ce9d21d00a31531504777f",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/dc833818/Void Spirit Ghoul.webp",
+    "sha": "d17336f2021adc172d6e7f6739eede4767251ea0",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1797771240558,
+  "ipFingerprint": "iqZcJEuEnMwGBY1Rz4va3SB3"
+}
