@@ -1,0 +1,31 @@
+{
+  "id": "63143dbb",
+  "name": "Razor Arima Kisho",
+  "category": "heroes",
+  "heroName": "Razor",
+  "subcategory": null,
+  "tags": {
+    "effects": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "Anonymous",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Razor Arima Kisho",
+  "zip": {
+    "path": "pending/63143dbb/Razor Arima Kisho.zip",
+    "sha": "9f41a93e89a2414408f0c87126002bac7a3bc860",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/63143dbb/Razor Arima Kisho.webp",
+    "sha": "08a0000df5726331d558a86c36b5b1b277f73eda",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1797770483263,
+  "ipFingerprint": "iqZcJEuEnMwGBY1Rz4va3SB3"
+}
