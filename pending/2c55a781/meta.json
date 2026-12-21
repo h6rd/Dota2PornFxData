@@ -1,0 +1,30 @@
+{
+  "id": "2c55a781",
+  "name": "Sven Mellstroy",
+  "category": "hero-sounds",
+  "heroName": "Sven",
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "aemeare",
+      "isNew": true,
+      "newAuthorUrl": ""
+    }
+  ],
+  "filenameBase": "Sven Mellstroy",
+  "zip": {
+    "path": "pending/2c55a781/Sven Mellstroy.zip",
+    "sha": "8e8bc7d549a4d9c69f9e733cb8553e317df159e6",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/2c55a781/Sven Mellstroy.webp",
+    "sha": "e0856b6b207d335d9beaaddb0c885f8cadf2b25e",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1797859141880,
+  "ipFingerprint": "EGHakHp_pjyFqyS8JWGYbq6O"
+}
