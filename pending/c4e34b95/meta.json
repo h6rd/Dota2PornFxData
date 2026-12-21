@@ -1,0 +1,31 @@
+{
+  "id": "c4e34b95",
+  "name": "Alchemist Zimak",
+  "category": "heroes",
+  "heroName": "Alchemist",
+  "subcategory": null,
+  "tags": {
+    "icons": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "Masuo",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Alchemist Zimak",
+  "zip": {
+    "path": "pending/c4e34b95/Alchemist Zimak.zip",
+    "sha": "0a7f55892433335764aebfab4256239befb760f9",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/c4e34b95/Alchemist Zimak.webp",
+    "sha": "a7f444c8a266dc6d8d8889bfd795cf82511e6161",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1797850902682,
+  "ipFingerprint": "E-Jodmgr86ggjnB3yYf-MnfZ"
+}
