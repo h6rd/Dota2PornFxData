@@ -1,9 +1,9 @@
 {
   "id": "42203fec",
   "name": "Shadow Fiend Harvest Red",
-  "category": "heroes",
+  "category": "hero-items",
   "heroName": "Shadow Fiend",
-  "subcategory": null,
+  "subcategory": "Shadow Fiend",
   "tags": {},
   "links": [
     {
