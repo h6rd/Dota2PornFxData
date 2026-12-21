@@ -1,0 +1,37 @@
+{
+  "id": "d124cff4",
+  "name": "Ambient 3",
+  "category": "backgrounds",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {
+    "video": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "gothprince",
+      "isNew": false
+    },
+    {
+      "type": "source",
+      "url": "https://t.me/umbriferous01",
+      "isNew": false,
+      "direct": true
+    }
+  ],
+  "filenameBase": "Ambient 3",
+  "zip": {
+    "path": "pending/d124cff4/Ambient 3.zip",
+    "sha": "3dd4fdd3dcea2b6cf2acb81fc9bee8696d239990",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/d124cff4/Ambient 3.webp",
+    "sha": "f3d7331ba1dcb86ec5c0d1a0c3d779e5fda342c0",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1797859809258,
+  "ipFingerprint": "f41wnjbo9NhcS3-6lvYwLNJL"
+}
