@@ -1,0 +1,38 @@
+{
+  "id": "425c68d4",
+  "name": "Shadow Demon Devil Shaman",
+  "category": "heroes",
+  "heroName": "Shadow Demon",
+  "subcategory": null,
+  "tags": {
+    "icons": true,
+    "effects": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "lunarwasdeleted",
+      "isNew": false,
+      "locked": true
+    }
+  ],
+  "filenameBase": "Shadow Demon Devil Shaman",
+  "zip": {
+    "path": "pending/425c68d4/Shadow Demon Devil Shaman.zip",
+    "sha": "0faaabb315389c783e5beef5efa89323b37a242b",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/425c68d4/Shadow Demon Devil Shaman.webp",
+    "sha": "25d1b37abfbd09dee34d9537bfa191cb7952dcf1",
+    "ext": "webp"
+  },
+  "update": {
+    "name": "Shadow Demon Devil Shaman",
+    "file": "Shadow Demon Devil Shaman.zip",
+    "preview": "Shadow Demon Devil Shaman.webp"
+  },
+  "status": "pending",
+  "createdAt": 1797861890879,
+  "ipFingerprint": "UG-SSF7WEyNS9aEXVuE4PmxM"
+}
