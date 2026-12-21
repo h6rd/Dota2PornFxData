@@ -3,8 +3,11 @@
   "name": "Shadow Fiend Harvest Red",
   "category": "hero-items",
   "heroName": "Shadow Fiend",
-  "subcategory": "Shadow Fiend",
-  "tags": {},
+  "subcategory": none,
+  "tags": {
+    "shoulders": true,
+    "effects": true,
+  },
   "links": [
     {
       "type": "author",
