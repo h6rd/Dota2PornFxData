@@ -1,0 +1,35 @@
+{
+  "id": "3e7034a8",
+  "name": "Gyrocopter Hoi4 German Voice",
+  "category": "hero-sounds",
+  "heroName": "Gyrocopter",
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "slavik3310",
+      "isNew": true,
+      "newAuthorUrl": "https://www.youtube.com/@slavik4421"
+    },
+    {
+      "type": "preview",
+      "url": "https://youtu.be/pICNWxgah6o",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Gyrocopter Hoi4 German Voice",
+  "zip": {
+    "path": "pending/3e7034a8/Gyrocopter Hoi4 German Voice.zip",
+    "sha": "791e32dea7eb13b05ccf1e43e9e3d733205b4b19",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/3e7034a8/Gyrocopter Hoi4 German Voice.webp",
+    "sha": "12416ec4bada011c4975dcdb5bead4e0cd01180c",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1797863475904,
+  "ipFingerprint": "26vOTEhfP4H9v8xQnINWXQrQ"
+}
