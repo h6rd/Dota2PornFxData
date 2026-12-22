@@ -1,0 +1,33 @@
+{
+  "id": "ffc9654d",
+  "name": "Io Yuno Gasai",
+  "category": "heroes",
+  "heroName": "Io",
+  "subcategory": null,
+  "tags": {
+    "effects": true,
+    "icons": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "GJSTUB",
+      "isNew": true,
+      "newAuthorUrl": ""
+    }
+  ],
+  "filenameBase": "Io Yuno Gasai",
+  "zip": {
+    "path": "pending/ffc9654d/Io Yuno Gasai.zip",
+    "sha": "0a06ca6c5b7aaf489f35d1acb05b5cb5def2c77c",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/ffc9654d/Io Yuno Gasai.webp",
+    "sha": "66cadbb335e97ec7e71b2a35c5b6548fef184915",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1797946278747,
+  "ipFingerprint": "IZpIrom2lzz_P11BnbIwSo0r"
+}
