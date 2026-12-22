@@ -1,0 +1,32 @@
+{
+  "id": "6c80bdd4",
+  "name": "Ash Blossom Katana",
+  "category": "backgrounds",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {
+    "video": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "толстопузый",
+      "isNew": true,
+      "newAuthorUrl": ""
+    }
+  ],
+  "filenameBase": "Ash Blossom Katana",
+  "zip": {
+    "path": "pending/6c80bdd4/Ash Blossom Katana.zip",
+    "sha": "34ecd3fcae6f6d79cf1faa01538063e0fed892cf",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/6c80bdd4/Ash Blossom Katana.webp",
+    "sha": "4b2f022b30e7b59456c493fea46539964b9641c9",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1797932828382,
+  "ipFingerprint": "I0D_2AGWCYgtfUrLLcTmh1Wf"
+}
