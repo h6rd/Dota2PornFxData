@@ -1,0 +1,35 @@
+{
+  "id": "02ffb2bf",
+  "name": "Banner Banda Of The Cat Wife",
+  "category": "other",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "Чипикао",
+      "isNew": false
+    },
+    {
+      "type": "author",
+      "url": "Mia",
+      "isNew": true,
+      "newAuthorUrl": ""
+    }
+  ],
+  "filenameBase": "Banner Banda Of The Cat Wife",
+  "zip": {
+    "path": "pending/02ffb2bf/Banner Banda Of The Cat Wife.zip",
+    "sha": "0d822bb12136f8b06346c0b12dbbf68ec70c44cc",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/02ffb2bf/Banner Banda Of The Cat Wife.webp",
+    "sha": "a11dcf00e36367cf22ab23b9881452285ad7f1dd",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1797945749903,
+  "ipFingerprint": "QHhUaKclyn9jiCKZXYoXwAaP"
+}
