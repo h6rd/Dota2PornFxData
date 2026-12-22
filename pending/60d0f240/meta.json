@@ -1,0 +1,32 @@
+{
+  "id": "60d0f240",
+  "name": "Bex Bogg Chell N Wheatley",
+  "category": "heroes",
+  "heroName": "Bex Bogg",
+  "subcategory": null,
+  "tags": {
+    "effects": true,
+    "icons": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "Fr0dech",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Bex Bogg Chell N Wheatley",
+  "zip": {
+    "path": "pending/60d0f240/Bex Bogg Chell N Wheatley.zip",
+    "sha": "c527f49b0099210728008fdff3ef73a2dd6f447c",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/60d0f240/Bex Bogg Chell N Wheatley.webp",
+    "sha": "e74b7c39f035f9c0c08562616b0e6bc00cce9593",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1797923121017,
+  "ipFingerprint": "6A910sK5_O_Nc3QJRkQH8866"
+}
