@@ -1,0 +1,32 @@
+{
+  "id": "30746232",
+  "name": "Shadow Fiend Harvest Red",
+  "category": "hero-items",
+  "heroName": "Shadow Fiend",
+  "subcategory": null,
+  "tags": {
+    "shoulders": true,
+    "effects": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "XIIIpsiblade",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Shadow Fiend Harvest Red",
+  "zip": {
+    "path": "pending/30746232/Shadow Fiend Harvest Red.zip",
+    "sha": "43cb6767675787b6a01ae5e8fa7c8d07e30cda04",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/30746232/Shadow Fiend Harvest Red.webp",
+    "sha": "bb297551de2fd071069d73c46f37dc806de657e6",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1797935987465,
+  "ipFingerprint": "GP2nFVDs6DrLn4-js6FNiygO"
+}
