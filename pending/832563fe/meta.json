@@ -1,0 +1,32 @@
+{
+  "id": "832563fe",
+  "name": "Unrivaled Blade",
+  "category": "backgrounds",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {
+    "video": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "толстопузый",
+      "isNew": true,
+      "newAuthorUrl": ""
+    }
+  ],
+  "filenameBase": "Unrivaled Blade",
+  "zip": {
+    "path": "pending/832563fe/Unrivaled Blade.zip",
+    "sha": "527ae082ca207de0e177b1110f9efc4456fbecd2",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/832563fe/Unrivaled Blade.webp",
+    "sha": "263e42255826a2c540525dc53a501c3b6cbb02e8",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1797933520769,
+  "ipFingerprint": "I0D_2AGWCYgtfUrLLcTmh1Wf"
+}
