@@ -1,0 +1,30 @@
+{
+  "id": "fb7fcc85",
+  "name": "Mld8Nk Megakill",
+  "category": "mega-kill",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "templestdouble",
+      "isNew": true,
+      "newAuthorUrl": "https://github.com/skeetcs2"
+    }
+  ],
+  "filenameBase": "Mld8Nk Megakill",
+  "zip": {
+    "path": "pending/fb7fcc85/Mld8Nk Megakill.zip",
+    "sha": "fe337077d12a87c9d6bd4ad760c532d0809368d0",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/fb7fcc85/Mld8Nk Megakill.webp",
+    "sha": "e7d86ff3a3d2f350ad971a8847ecb7ae554b3cdb",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1797947187480,
+  "ipFingerprint": "Tkii3GaXS1LXaDynkufhWCa8"
+}
