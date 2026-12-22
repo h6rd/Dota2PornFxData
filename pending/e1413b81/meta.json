@@ -1,0 +1,32 @@
+{
+  "id": "e1413b81",
+  "name": "Chrome Crown",
+  "category": "backgrounds",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {
+    "video": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "толстопузый",
+      "isNew": true,
+      "newAuthorUrl": ""
+    }
+  ],
+  "filenameBase": "Chrome Crown",
+  "zip": {
+    "path": "pending/e1413b81/Chrome Crown.zip",
+    "sha": "b336aa8462cc72b90b4cc15d49362628dd950e8a",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/e1413b81/Chrome Crown.webp",
+    "sha": "84e9e63e76875a7d2f6df0c953a41ed1f01298c3",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1797933351789,
+  "ipFingerprint": "I0D_2AGWCYgtfUrLLcTmh1Wf"
+}
