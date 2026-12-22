@@ -1,0 +1,29 @@
+{
+  "id": "e6fcfcc8",
+  "name": "Don Quixote Limbus Mega-Kill",
+  "category": "mega-kill",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "S0med2y",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Don Quixote Limbus Mega-Kill",
+  "zip": {
+    "path": "pending/e6fcfcc8/Don Quixote Limbus Mega-Kill.zip",
+    "sha": "b90e7afc1ab1612d9552beedbb4d117d9d03cc7e",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/e6fcfcc8/Don Quixote Limbus Mega-Kill.webp",
+    "sha": "c7898fda981666bbea4221cc6bea7b0f5bcb0508",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1797946491597,
+  "ipFingerprint": "Cwq-VXjIWQHxnd2GsjC94MCN"
+}
