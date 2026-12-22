@@ -1,0 +1,29 @@
+{
+  "id": "d99e28bb",
+  "name": "Bex Bogg V Mene V Mozgah",
+  "category": "hero-sounds",
+  "heroName": "Bex Bogg",
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "Шарбек Гульвижинов",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Bex Bogg V Mene V Mozgah",
+  "zip": {
+    "path": "pending/d99e28bb/Bex Bogg V Mene V Mozgah.zip",
+    "sha": "062a2964fc04fa1c7d93a52e1e120cca6f3a5309",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/d99e28bb/Bex Bogg V Mene V Mozgah.webp",
+    "sha": "6501f2635cb45c41f3a8a69cce23d6e69a3b2420",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1797923702378,
+  "ipFingerprint": "tHYTyjXbx8zI7bjP5pnzSyQT"
+}
