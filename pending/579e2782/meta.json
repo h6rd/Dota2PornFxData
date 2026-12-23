@@ -1,0 +1,32 @@
+{
+  "id": "579e2782",
+  "name": "Phantom Lancer Marin Kitagawa",
+  "category": "heroes",
+  "heroName": "Phantom Lancer",
+  "subcategory": null,
+  "tags": {
+    "icons": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "SakiMoni",
+      "isNew": true,
+      "newAuthorUrl": "https://steamcommunity.com/profiles/76561198423471017/"
+    }
+  ],
+  "filenameBase": "Phantom Lancer Marin Kitagawa",
+  "zip": {
+    "path": "pending/579e2782/Phantom Lancer Marin Kitagawa.zip",
+    "sha": "b232138de7c18413b1ad32723b01ac467d95295a",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/579e2782/Phantom Lancer Marin Kitagawa.webp",
+    "sha": "9fb52dc5b2c2d9ad724d1d86daad9c0215b667ec",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798009307593,
+  "ipFingerprint": "P9KeqkWZ1SXizYJg9fYVAlis"
+}
