@@ -1,0 +1,30 @@
+{
+  "id": "076ab6a5",
+  "name": "Rize And Kaneki",
+  "category": "backgrounds",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "...",
+      "isNew": true,
+      "newAuthorUrl": ""
+    }
+  ],
+  "filenameBase": "Rize And Kaneki",
+  "zip": {
+    "path": "pending/076ab6a5/Rize And Kaneki.zip",
+    "sha": "7b16a751142b75d3c4ac75b4f96d2ce941d1d835",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/076ab6a5/Rize And Kaneki.webp",
+    "sha": "77e72aa9d19d40234081535b6ccf3d4406d85a5d",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798023299489,
+  "ipFingerprint": "5j5yVsMWXU7PJQLUuJLcP9oe"
+}
