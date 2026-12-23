@@ -1,0 +1,37 @@
+{
+  "id": "9a807e3f",
+  "name": "Santa Claus",
+  "category": "backgrounds",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {
+    "video": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "красивое уебище",
+      "isNew": false,
+      "locked": true
+    }
+  ],
+  "filenameBase": "Santa Claus",
+  "zip": {
+    "path": "pending/9a807e3f/Santa Claus.zip",
+    "sha": "12902d4139b82a8f934806ccf9717b18f998d5fa",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/9a807e3f/Santa Claus.webp",
+    "sha": "81d854f93776dc035b9064f481d15acb22d3971f",
+    "ext": "webp"
+  },
+  "update": {
+    "name": "Santa Claus",
+    "file": "Santa Claus.zip",
+    "preview": "Santa Claus.webp"
+  },
+  "status": "pending",
+  "createdAt": 1797990853167,
+  "ipFingerprint": "XYrMVE3vwbMbAcEunGPPLmE8"
+}
