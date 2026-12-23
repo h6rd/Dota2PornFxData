@@ -1,0 +1,32 @@
+{
+  "id": "514bdda0",
+  "name": "Shadow Fiend Desolation Gold",
+  "category": "hero-items",
+  "heroName": "Shadow Fiend",
+  "subcategory": null,
+  "tags": {
+    "arms": true,
+    "effects": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "XIIIpsiblade",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Shadow Fiend Desolation Gold",
+  "zip": {
+    "path": "pending/514bdda0/Shadow Fiend Desolation Gold.zip",
+    "sha": "c96cef835224ff8e8b8295770f30b6ff9408fd98",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/514bdda0/Shadow Fiend Desolation Gold.webp",
+    "sha": "beb1a755041fc8ef074bcf3ad96adde8ebc8cc2a",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798021832357,
+  "ipFingerprint": "oupV7tArsRMFuXfI5EJA6Fsa"
+}
