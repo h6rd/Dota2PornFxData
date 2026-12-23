@@ -1,0 +1,31 @@
+{
+  "id": "1daad49d",
+  "name": "Shadow Fiend Arms Red",
+  "category": "hero-items",
+  "heroName": "Shadow Fiend",
+  "subcategory": null,
+  "tags": {
+    "arms": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "XIIIpsiblade",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Shadow Fiend Arms Red",
+  "zip": {
+    "path": "pending/1daad49d/Shadow Fiend Arms Red.zip",
+    "sha": "aeb647f2f0af3970395d12c13baac117bc95aae2",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/1daad49d/Shadow Fiend Arms Red.webp",
+    "sha": "776e06b1ec4052bae5ce1409e92bad8c751b3526",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798037005114,
+  "ipFingerprint": "oupV7tArsRMFuXfI5EJA6Fsa"
+}
