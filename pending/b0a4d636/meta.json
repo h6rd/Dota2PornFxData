@@ -1,0 +1,71 @@
+{
+  "id": "b0a4d636",
+  "name": "Forest V2",
+  "category": "backgrounds",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {
+    "video": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "gothprince",
+      "isNew": false
+    },
+    {
+      "type": "source",
+      "url": "https://t.me/umbriferous01",
+      "isNew": false,
+      "direct": true
+    }
+  ],
+  "filenameBase": "Forest V2",
+  "zip": {
+    "path": "pending/b0a4d636/Forest V2.zip",
+    "sha": "a437cd04fb7ced459ceb890e7c3cb4460143bad8",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/b0a4d636/Forest V2.webp",
+    "sha": "73dab5ab2cd066142bbc3318bf3a31fe1fbc4863",
+    "ext": "webp"
+  },
+  "styles": [
+    {
+      "label": "1",
+      "colors": [
+        "#000000"
+      ],
+      "zip": {
+        "path": "pending/b0a4d636/Forest V2.zip",
+        "sha": "a437cd04fb7ced459ceb890e7c3cb4460143bad8",
+        "ext": "zip"
+      },
+      "preview": {
+        "path": "pending/b0a4d636/Forest V2.webp",
+        "sha": "73dab5ab2cd066142bbc3318bf3a31fe1fbc4863",
+        "ext": "webp"
+      }
+    },
+    {
+      "label": "2",
+      "colors": [
+        "#000000"
+      ],
+      "zip": {
+        "path": "pending/b0a4d636/Forest V2 2.zip",
+        "sha": "aca71b112c1165ad130d69c024eb054541297303",
+        "ext": "zip"
+      },
+      "preview": {
+        "path": "pending/b0a4d636/Forest V2 2.webp",
+        "sha": "9e3ef063eee8341659e8fe90a616265aa0f1227f",
+        "ext": "webp"
+      }
+    }
+  ],
+  "status": "pending",
+  "createdAt": 1798097172013,
+  "ipFingerprint": "XIJXPjM2hZcB8rdegSSFIFKe"
+}
