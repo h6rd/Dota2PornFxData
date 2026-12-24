@@ -1,0 +1,29 @@
+{
+  "id": "cc440cbc",
+  "name": "Largo Ult A Ya Ebu Y Ne Potey",
+  "category": "hero-sounds",
+  "heroName": "Largo",
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "Шарбек Гульвижинов",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Largo Ult A Ya Ebu Y Ne Potey",
+  "zip": {
+    "path": "pending/cc440cbc/Largo Ult A Ya Ebu Y Ne Potey.zip",
+    "sha": "70d523fddfc5ca7ba78b6e09cdc9180fb1c4166f",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/cc440cbc/Largo Ult A Ya Ebu Y Ne Potey.webp",
+    "sha": "d00312d6c4f2f6f94a6987ce231b654ab1c7e423",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798128186535,
+  "ipFingerprint": "Po6wgVDyuy-foyoc8CeknghI"
+}
