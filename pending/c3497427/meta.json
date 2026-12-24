@@ -1,0 +1,30 @@
+{
+  "id": "c3497427",
+  "name": "Bex Bogg Dynasty",
+  "category": "hero-sounds",
+  "heroName": "Bex Bogg",
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "𝒸𝓋𝓇𝓈𝓍𝒹 𓆰 𓆪",
+      "isNew": true,
+      "newAuthorUrl": ""
+    }
+  ],
+  "filenameBase": "Bex Bogg Dynasty",
+  "zip": {
+    "path": "pending/c3497427/Bex Bogg Dynasty.zip",
+    "sha": "d2e944851a0872a7cde23020a892beffe4032a1a",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/c3497427/Bex Bogg Dynasty.webp",
+    "sha": "1f3c67a70703549e9ccddecea6c90098a0b9675d",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798102902248,
+  "ipFingerprint": "axLWoYnBvDKUYPJSrah_868_"
+}
