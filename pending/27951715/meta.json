@@ -1,0 +1,37 @@
+{
+  "id": "27951715",
+  "name": "Ambient 50",
+  "category": "backgrounds",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {
+    "video": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "gothprince",
+      "isNew": false
+    },
+    {
+      "type": "source",
+      "url": "https://t.me/umbriferous01",
+      "isNew": false,
+      "direct": true
+    }
+  ],
+  "filenameBase": "Ambient 50",
+  "zip": {
+    "path": "pending/27951715/Ambient 50.zip",
+    "sha": "35501dc4b2d2d00d85908fad4d09e26ba13b51a8",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/27951715/Ambient 50.webp",
+    "sha": "6a253b6c182266202dc511b94754bd48a7eb731b",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798098524791,
+  "ipFingerprint": "XIJXPjM2hZcB8rdegSSFIFKe"
+}
