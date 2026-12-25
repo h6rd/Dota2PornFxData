@@ -1,0 +1,30 @@
+{
+  "id": "c15f2232",
+  "name": "Misolo",
+  "category": "mega-kill",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "Kropiva",
+      "isNew": true,
+      "newAuthorUrl": ""
+    }
+  ],
+  "filenameBase": "Misolo",
+  "zip": {
+    "path": "pending/c15f2232/Misolo.zip",
+    "sha": "5e05c4dd8adf054aed943dd367207fa54bbb2b3d",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/c15f2232/Misolo.webp",
+    "sha": "381ec9f0988d812b28f8f7c25b427ce2aff42300",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798187380435,
+  "ipFingerprint": "D_7Koluc0PEP-bwTxTyQIu1b"
+}
