@@ -1,0 +1,32 @@
+{
+  "id": "be788ba2",
+  "name": "Shadow Knight",
+  "category": "backgrounds",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {
+    "video": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "Akiwx",
+      "isNew": true,
+      "newAuthorUrl": ""
+    }
+  ],
+  "filenameBase": "Shadow Knight",
+  "zip": {
+    "path": "pending/be788ba2/Shadow Knight.zip",
+    "sha": "d8f38586e8d2027b84009f7f1375f56086e8b882",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/be788ba2/Shadow Knight.webp",
+    "sha": "dfd71c856cf8f91439bc9177f952f13c2051c8e5",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798206604427,
+  "ipFingerprint": "ZNM_8H2nb2Uho7hhQI1egeqf"
+}
