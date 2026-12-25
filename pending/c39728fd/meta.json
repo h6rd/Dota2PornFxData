@@ -1,0 +1,30 @@
+{
+  "id": "c39728fd",
+  "name": "The Speech Of The Units",
+  "category": "mega-kill",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "Boush",
+      "isNew": true,
+      "newAuthorUrl": ""
+    }
+  ],
+  "filenameBase": "The Speech Of The Units",
+  "zip": {
+    "path": "pending/c39728fd/The Speech Of The Units.zip",
+    "sha": "ddf19d4c7367d7d1ddf92f1941e9dc43be23a16d",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/c39728fd/The Speech Of The Units.webp",
+    "sha": "db9b65fdad6d755642c349136fd21b9a29ea3962",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798217303263,
+  "ipFingerprint": "arIspGb4coxcaMsUTj-UICPL"
+}
