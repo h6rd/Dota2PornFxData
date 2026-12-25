@@ -1,0 +1,33 @@
+{
+  "id": "9b836b39",
+  "name": "Nyx Assassin Cosmic",
+  "category": "heroes",
+  "heroName": "Nyx Assassin",
+  "subcategory": null,
+  "tags": {
+    "effects": true,
+    "icons": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "Anonymous",
+      "isNew": true,
+      "newAuthorUrl": ""
+    }
+  ],
+  "filenameBase": "Nyx Assassin Cosmic",
+  "zip": {
+    "path": "pending/9b836b39/Nyx Assassin Cosmic.zip",
+    "sha": "b86eb9e037ce22d1d97ed20263f607563832807b",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/9b836b39/Nyx Assassin Cosmic.webp",
+    "sha": "0ae309cc232d91ea1d57bd7ee1ce3d286fae9fee",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798214676614,
+  "ipFingerprint": "YMYZktAriGhPak3oL7gKozKT"
+}
