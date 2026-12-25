@@ -1,0 +1,32 @@
+{
+  "id": "6a61cbd9",
+  "name": "Hoodwink Xranitel Lesa",
+  "category": "heroes",
+  "heroName": "Hoodwink",
+  "subcategory": null,
+  "tags": {
+    "effects": true,
+    "icons": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "Akvyla",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Hoodwink Xranitel Lesa",
+  "zip": {
+    "path": "pending/6a61cbd9/Hoodwink Xranitel Lesa.zip",
+    "sha": "af1328064a22eaebfff4d31e663fcd4560f47ac5",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/6a61cbd9/Hoodwink Xranitel Lesa.webp",
+    "sha": "99d01e908dd84617153509d2652bf1b80f52c20b",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798209804877,
+  "ipFingerprint": "yfYIaXNi0a8ZWzopITf8sxmh"
+}
