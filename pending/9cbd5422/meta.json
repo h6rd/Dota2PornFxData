@@ -1,0 +1,31 @@
+{
+  "id": "9cbd5422",
+  "name": "Shadow Fiend Bukaki Zxc",
+  "category": "heroes",
+  "heroName": "Shadow Fiend",
+  "subcategory": null,
+  "tags": {
+    "effects": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "Mirik522",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Shadow Fiend Bukaki Zxc",
+  "zip": {
+    "path": "pending/9cbd5422/Shadow Fiend Bukaki Zxc.zip",
+    "sha": "3daffa3fff00b4d7a0d3b43db6f86be8c40706a1",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/9cbd5422/Shadow Fiend Bukaki Zxc.webp",
+    "sha": "2db8f5279f20e4bdac367c7100829a537e8102ce",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798184340319,
+  "ipFingerprint": "czvv-0BWN2yYH_HT-SZa3VZ4"
+}
