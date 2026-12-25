@@ -1,0 +1,29 @@
+{
+  "id": "6975fca2",
+  "name": "Ogre Magi Fernando",
+  "category": "heroes",
+  "heroName": "Ogre Magi",
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "Mirik522",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Ogre Magi Fernando",
+  "zip": {
+    "path": "pending/6975fca2/Ogre Magi Fernando.zip",
+    "sha": "db77d2025c95db7f90f08724499550b7d27abeae",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/6975fca2/Ogre Magi Fernando.webp",
+    "sha": "70ac75c47b8e4523af679e9388d767a5851154da",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798183655402,
+  "ipFingerprint": "czvv-0BWN2yYH_HT-SZa3VZ4"
+}
