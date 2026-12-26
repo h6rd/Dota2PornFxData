@@ -1,0 +1,29 @@
+{
+  "id": "2a60ee9d",
+  "name": "Toxic Emblem",
+  "category": "emblems",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "smirnoff",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Toxic Emblem",
+  "zip": {
+    "path": "pending/2a60ee9d/Toxic Emblem.zip",
+    "sha": "f48089dfc4023714d95cde86ef1315d7596e7d84",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/2a60ee9d/Toxic Emblem.webp",
+    "sha": "b146cdb1d3b4ae535ee5b1434333630c0ad36e7e",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798296652523,
+  "ipFingerprint": "mbRt8W_TFV1xfYRjI47OHT_d"
+}
