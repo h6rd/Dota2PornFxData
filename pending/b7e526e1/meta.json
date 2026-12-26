@@ -1,0 +1,33 @@
+{
+  "id": "b7e526e1",
+  "name": "Eiooossrt Enchantress",
+  "category": "heroes",
+  "heroName": "Enchantress",
+  "subcategory": null,
+  "tags": {
+    "effects": true,
+    "icons": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "eiooossrt",
+      "isNew": true,
+      "newAuthorUrl": ""
+    }
+  ],
+  "filenameBase": "Eiooossrt Enchantress",
+  "zip": {
+    "path": "pending/b7e526e1/Eiooossrt Enchantress.zip",
+    "sha": "015e1b7c0d3511927f0066debb761f0d8dcb8cbf",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/b7e526e1/Eiooossrt Enchantress.webp",
+    "sha": "ffb2407b3d447157e3d5702d75b9cc3b173b62d9",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798282233767,
+  "ipFingerprint": "Li1VUn0auSg0tWHI8nLvp_lw"
+}
