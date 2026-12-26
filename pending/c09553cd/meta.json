@@ -1,0 +1,29 @@
+{
+  "id": "c09553cd",
+  "name": "Pink Emblem",
+  "category": "emblems",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "smirnoff",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Pink Emblem",
+  "zip": {
+    "path": "pending/c09553cd/Pink Emblem.zip",
+    "sha": "461b7500fdd9a00ad4b9143a06638673d5a541a3",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/c09553cd/Pink Emblem.webp",
+    "sha": "001027ed4b8617962f9b66155768d4ffa37a359a",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798296524074,
+  "ipFingerprint": "mbRt8W_TFV1xfYRjI47OHT_d"
+}
