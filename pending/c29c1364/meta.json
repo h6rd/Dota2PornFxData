@@ -1,0 +1,64 @@
+{
+  "id": "c29c1364",
+  "name": "25 30 Tier Pings",
+  "category": "pings",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "emorose",
+      "isNew": true,
+      "newAuthorUrl": ""
+    }
+  ],
+  "filenameBase": "25 30 Tier Pings",
+  "zip": {
+    "path": "pending/c29c1364/25 30 Tier Pings.zip",
+    "sha": "2b57ede489338bcf55ab81e8dc0c625632ff7820",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/c29c1364/25 30 Tier Pings.webp",
+    "sha": "af385c6192c01f6912fc7fd44ce492e494e7d354",
+    "ext": "webp"
+  },
+  "styles": [
+    {
+      "label": "30 tier",
+      "colors": [
+        "#ddd4ff"
+      ],
+      "zip": {
+        "path": "pending/c29c1364/25 30 Tier Pings.zip",
+        "sha": "2b57ede489338bcf55ab81e8dc0c625632ff7820",
+        "ext": "zip"
+      },
+      "preview": {
+        "path": "pending/c29c1364/25 30 Tier Pings.webp",
+        "sha": "af385c6192c01f6912fc7fd44ce492e494e7d354",
+        "ext": "webp"
+      }
+    },
+    {
+      "label": "25",
+      "colors": [
+        "#ff8f8f"
+      ],
+      "zip": {
+        "path": "pending/c29c1364/25 30 Tier Pings 25.zip",
+        "sha": "ceac522abbfea3e02d9ab8ab48c069fcf2633484",
+        "ext": "zip"
+      },
+      "preview": {
+        "path": "pending/c29c1364/25 30 Tier Pings 25.webp",
+        "sha": "e5fc10ebef41277cefa8e5d8aca05d34775dc64c",
+        "ext": "webp"
+      }
+    }
+  ],
+  "status": "pending",
+  "createdAt": 1798284208975,
+  "ipFingerprint": "RDOaW_4tfZvz-b64htvZv7cw"
+}
