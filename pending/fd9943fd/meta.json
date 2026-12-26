@@ -1,0 +1,32 @@
+{
+  "id": "fd9943fd",
+  "name": "Tinker Ironman",
+  "category": "heroes",
+  "heroName": "Tinker",
+  "subcategory": null,
+  "tags": {
+    "effects": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "kwazik.",
+      "isNew": true,
+      "newAuthorUrl": ""
+    }
+  ],
+  "filenameBase": "Tinker Ironman",
+  "zip": {
+    "path": "pending/fd9943fd/Tinker Ironman.zip",
+    "sha": "6a7b5a8a98bcd8044ba81d1a2d66007db5b4deec",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/fd9943fd/Tinker Ironman.webp",
+    "sha": "a84c58c17bdfa6a4d83bbf83d1437d18c7aaf784",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798265616846,
+  "ipFingerprint": "gyQqejeVE2AqQ5Qqa7RnCsBl"
+}
