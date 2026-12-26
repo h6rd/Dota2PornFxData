@@ -1,0 +1,29 @@
+{
+  "id": "18ef2ceb",
+  "name": "Flower Emblem",
+  "category": "emblems",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "smirnoff",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Flower Emblem",
+  "zip": {
+    "path": "pending/18ef2ceb/Flower Emblem.zip",
+    "sha": "a48c8977bdcd432fd92576c6e941f14ee1d82874",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/18ef2ceb/Flower Emblem.webp",
+    "sha": "334017da420863fcda5a098f1cb201d18f572cd4",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798296448196,
+  "ipFingerprint": "mbRt8W_TFV1xfYRjI47OHT_d"
+}
