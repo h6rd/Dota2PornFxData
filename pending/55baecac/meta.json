@@ -1,0 +1,32 @@
+{
+  "id": "55baecac",
+  "name": "Broodmother Gofren",
+  "category": "heroes",
+  "heroName": "Broodmother",
+  "subcategory": null,
+  "tags": {
+    "effects": true,
+    "icons": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "Mirik522",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Broodmother Gofren",
+  "zip": {
+    "path": "pending/55baecac/Broodmother Gofren.zip",
+    "sha": "86443724218f59bacf17bc2f0b127a8614eb6778",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/55baecac/Broodmother Gofren.webp",
+    "sha": "8de7dfd08c01afd3a05a4ab91086680794ceb16a",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798306835975,
+  "ipFingerprint": "NslriJxlIhBepRbO3_6rmKGe"
+}
