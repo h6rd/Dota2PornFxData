@@ -1,0 +1,29 @@
+{
+  "id": "fcee0433",
+  "name": "Text For Killstreak",
+  "category": "mega-kill",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "Boush",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Text For Killstreak",
+  "zip": {
+    "path": "pending/fcee0433/Text For Killstreak.zip",
+    "sha": "cd768e1c0f5466638122a52d88a8a1ff15b9badc",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/fcee0433/Text For Killstreak.webp",
+    "sha": "bf23e85bc2d7a2238859af117f34e50303e24aca",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798306005789,
+  "ipFingerprint": "arIspGb4coxcaMsUTj-UICPL"
+}
