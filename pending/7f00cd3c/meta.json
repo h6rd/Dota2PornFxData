@@ -1,0 +1,32 @@
+{
+  "id": "7f00cd3c",
+  "name": "Tinker Iron-Man V2",
+  "category": "heroes",
+  "heroName": "Tinker",
+  "subcategory": null,
+  "tags": {
+    "effects": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "kwazik",
+      "isNew": true,
+      "newAuthorUrl": ""
+    }
+  ],
+  "filenameBase": "Tinker Iron-Man V2",
+  "zip": {
+    "path": "pending/7f00cd3c/Tinker Iron-Man V2.zip",
+    "sha": "1424b6f446565fa00503aa6b9e645f4c2f9008f7",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/7f00cd3c/Tinker Iron-Man V2.webp",
+    "sha": "a84c58c17bdfa6a4d83bbf83d1437d18c7aaf784",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798303348534,
+  "ipFingerprint": "gyQqejeVE2AqQ5Qqa7RnCsBl"
+}
