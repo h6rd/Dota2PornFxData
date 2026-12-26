@@ -1,0 +1,29 @@
+{
+  "id": "b4d9a9dd",
+  "name": "Citrus Anime Hud",
+  "category": "huds",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "tapich",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Citrus Anime Hud",
+  "zip": {
+    "path": "pending/b4d9a9dd/Citrus Anime Hud.zip",
+    "sha": "30de53070ad50f7ad8a78b9068c740527933bf86",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/b4d9a9dd/Citrus Anime Hud.webp",
+    "sha": "6397ba175ebbdab42066b15da6f52d9fe07554f9",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798098504502,
+  "ipFingerprint": "Gnv-hmmHSbm1mO5Bsc1vHLK5"
+}
