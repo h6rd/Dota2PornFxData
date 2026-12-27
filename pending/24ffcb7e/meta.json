@@ -1,0 +1,35 @@
+{
+  "id": "24ffcb7e",
+  "name": "Sora Emblem",
+  "category": "emblems",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "smirnoff",
+      "isNew": false,
+      "locked": true
+    }
+  ],
+  "filenameBase": "Sora Emblem",
+  "zip": {
+    "path": "pending/24ffcb7e/Sora Emblem.zip",
+    "sha": "62fde2b9812c0082570eff8e05813ab565afcced",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/24ffcb7e/Sora Emblem.webp",
+    "sha": "09f117574ff6a60670a5a05cbf78fe0f9c9d68fd",
+    "ext": "webp"
+  },
+  "update": {
+    "name": "Sora Emblem",
+    "file": "Sora Emblem.zip",
+    "preview": "Sora Emblem.webp"
+  },
+  "status": "pending",
+  "createdAt": 1798366311436,
+  "ipFingerprint": "vO-1htHSq0DM7E93RBZKa9Pv"
+}
