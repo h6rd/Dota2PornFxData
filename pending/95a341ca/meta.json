@@ -1,0 +1,35 @@
+{
+  "id": "95a341ca",
+  "name": "Winlose E3E3E3 Sound Kit",
+  "category": "sounds",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "e3e3e3",
+      "isNew": true,
+      "newAuthorUrl": "https://t.me/e3e3e3e3e3e3s"
+    },
+    {
+      "type": "preview",
+      "url": "https://www.youtube.com/watch?v=E9XM8C_YK4k",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Winlose E3E3E3 Sound Kit",
+  "zip": {
+    "path": "pending/95a341ca/Winlose E3E3E3 Sound Kit.zip",
+    "sha": "7431b0205924eb6591d1be0a5eee7a311dacdec6",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/95a341ca/Winlose E3E3E3 Sound Kit.webp",
+    "sha": "ffb4ed863f5124e0fd8afb4b2e40e27064976890",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798390642214,
+  "ipFingerprint": "wCw8akFmGTDlHfDt0WYVxfX4"
+}
