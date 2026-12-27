@@ -1,0 +1,29 @@
+{
+  "id": "e26c4166",
+  "name": "Juggernaut Red String",
+  "category": "heroes",
+  "heroName": "Juggernaut",
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "Mirik522",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Juggernaut Red String",
+  "zip": {
+    "path": "pending/e26c4166/Juggernaut Red String.zip",
+    "sha": "68bae1bca657232a37a45bd5ee2547dd6e2dd86f",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/e26c4166/Juggernaut Red String.webp",
+    "sha": "1d7f54b1a8be2e2037cd12eeee167e4a348c5e67",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798371322430,
+  "ipFingerprint": "yUKe-_07OFC121yzW2rB9vaI"
+}
