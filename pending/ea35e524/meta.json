@@ -1,0 +1,32 @@
+{
+  "id": "ea35e524",
+  "name": "Milana Star",
+  "category": "backgrounds",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {
+    "video": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "wxxu",
+      "isNew": true,
+      "newAuthorUrl": ""
+    }
+  ],
+  "filenameBase": "Milana Star",
+  "zip": {
+    "path": "pending/ea35e524/Milana Star.zip",
+    "sha": "c42874ee858c1f875ea7e263621b1934b1d7c344",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/ea35e524/Milana Star.webp",
+    "sha": "9bae8b3144fd4560c8e992665bf4c4616c920ede",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798394199234,
+  "ipFingerprint": "eDLo1by7vhI_n73-qA5ide9j"
+}
