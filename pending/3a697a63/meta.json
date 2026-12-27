@@ -1,0 +1,33 @@
+{
+  "id": "3a697a63",
+  "name": "Marci Celeste",
+  "category": "heroes",
+  "heroName": "Marci",
+  "subcategory": null,
+  "tags": {
+    "effects": true,
+    "icons": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "swq, мопсоголовач",
+      "isNew": true,
+      "newAuthorUrl": ""
+    }
+  ],
+  "filenameBase": "Marci Celeste",
+  "zip": {
+    "path": "pending/3a697a63/Marci Celeste.zip",
+    "sha": "9c17a5a254f1d3dbc311ff6352f7ec867f5ecfc7",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/3a697a63/Marci Celeste.webp",
+    "sha": "30d320e9d80c8382f77c4e2db4a27aef3af3f910",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798367668858,
+  "ipFingerprint": "ByU_89o2lSrJ3jSbRieGgD6x"
+}
