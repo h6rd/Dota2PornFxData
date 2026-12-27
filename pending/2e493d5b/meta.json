@@ -1,0 +1,32 @@
+{
+  "id": "2e493d5b",
+  "name": "Svenautomaton",
+  "category": "heroes",
+  "heroName": "Sven",
+  "subcategory": null,
+  "tags": {
+    "effects": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "wwfaded6",
+      "isNew": true,
+      "newAuthorUrl": ""
+    }
+  ],
+  "filenameBase": "Svenautomaton",
+  "zip": {
+    "path": "pending/2e493d5b/Svenautomaton.zip",
+    "sha": "29e2b7c890e1f139cc9273d7ca71798d684c2882",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/2e493d5b/Svenautomaton.webp",
+    "sha": "c89a62a157e62ec73c4c35ba6ca00524d8c6ff1f",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798374139405,
+  "ipFingerprint": "WhBsgQ0aFjcWwQk6hbB7ro8L"
+}
