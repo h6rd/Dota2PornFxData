@@ -1,0 +1,30 @@
+{
+  "id": "7f630b78",
+  "name": "Cc Cod Geass",
+  "category": "huds",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "Anonymous",
+      "isNew": true,
+      "newAuthorUrl": ""
+    }
+  ],
+  "filenameBase": "Cc Cod Geass",
+  "zip": {
+    "path": "pending/7f630b78/Cc Cod Geass.zip",
+    "sha": "add9389d5eefb0549c9b5e06e90d60bd152e5dc7",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/7f630b78/Cc Cod Geass.webp",
+    "sha": "fb4aeceb572a59dd326c2559db4ec1d7daac3bd0",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798385660265,
+  "ipFingerprint": "3MMX8W8onmOEi81KnYkn3LnB"
+}
