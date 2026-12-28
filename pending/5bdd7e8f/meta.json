@@ -1,0 +1,29 @@
+{
+  "id": "5bdd7e8f",
+  "name": "Mega-Kill Text",
+  "category": "other",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "Boush",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Mega-Kill Text",
+  "zip": {
+    "path": "pending/5bdd7e8f/Mega-Kill Text.zip",
+    "sha": "8dfc5324ec701cce0614fefec8ea09ca588005af",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/5bdd7e8f/Mega-Kill Text.webp",
+    "sha": "d433c1f066bb0a423f787937c5a1aa0e14ee1152",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798446036322,
+  "ipFingerprint": "arIspGb4coxcaMsUTj-UICPL"
+}
