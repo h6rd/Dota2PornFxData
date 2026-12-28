@@ -1,0 +1,30 @@
+{
+  "id": "c2fdd78e",
+  "name": "Broodmother Broodnaga",
+  "category": "heroes",
+  "heroName": "Broodmother",
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "tt-user4tfzbyzu0t",
+      "isNew": true,
+      "newAuthorUrl": ""
+    }
+  ],
+  "filenameBase": "Broodmother Broodnaga",
+  "zip": {
+    "path": "pending/c2fdd78e/Broodmother Broodnaga.zip",
+    "sha": "de58504dc64e5f13c27b0cf8d65234dc6f995c06",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/c2fdd78e/Broodmother Broodnaga.webp",
+    "sha": "03248ab651e81341a6111c50839cdfd79f6a209f",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798426651228,
+  "ipFingerprint": "sDlymx0kt3f3zUB3d2vOsl5h"
+}
