@@ -1,0 +1,36 @@
+{
+  "id": "0a0682eb",
+  "name": "Sergay Chapalov",
+  "category": "backgrounds",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {
+    "image": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "Kaspolter",
+      "isNew": false
+    },
+    {
+      "type": "author",
+      "url": "Kura",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Sergay Chapalov",
+  "zip": {
+    "path": "pending/0a0682eb/Sergay Chapalov.zip",
+    "sha": "d48ebae170f5996fb1df67cb1615be125a41f1cb",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/0a0682eb/Sergay Chapalov.webp",
+    "sha": "9c95eade60bdc81620c1d4ca9341dfa095d2cd20",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798474053907,
+  "ipFingerprint": "RMxr8HEB2LcG4L9_R20MzkC9"
+}
