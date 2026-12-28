@@ -1,0 +1,35 @@
+{
+  "id": "1c5d0852",
+  "name": "Dota2 Lost Media",
+  "category": "sounds",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "waitureally",
+      "isNew": false
+    },
+    {
+      "type": "source",
+      "url": "https://web.telegram.org/a/#-1001684734302",
+      "isNew": false,
+      "direct": true
+    }
+  ],
+  "filenameBase": "Dota2 Lost Media",
+  "zip": {
+    "path": "pending/1c5d0852/Dota2 Lost Media.zip",
+    "sha": "cf68492c7c01cc14386bce31ef56a5703bf1ab76",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/1c5d0852/Dota2 Lost Media.webp",
+    "sha": "e5defdd061ab4a2b1fffebb7ec24b0ea2347e54a",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798450484139,
+  "ipFingerprint": "L4jZjn1W1drkctHwjwJyRsQL"
+}
