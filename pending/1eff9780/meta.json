@@ -1,0 +1,66 @@
+{
+  "id": "1eff9780",
+  "name": "Earthshaker Stariybog",
+  "category": "heroes",
+  "heroName": "Earthshaker",
+  "subcategory": null,
+  "tags": {
+    "effects": true,
+    "icons": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "J0nathan550",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Earthshaker Stariybog",
+  "zip": {
+    "path": "pending/1eff9780/Earthshaker Stariybog.zip",
+    "sha": "7918346bf900512f76f58fc7b4929336c8695627",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/1eff9780/Earthshaker Stariybog.webp",
+    "sha": "858581ded5d8919f66772756f289bdd36cdfd73a",
+    "ext": "webp"
+  },
+  "styles": [
+    {
+      "label": "Legend",
+      "colors": [
+        "#8fd3ff"
+      ],
+      "zip": {
+        "path": "pending/1eff9780/Earthshaker Stariybog.zip",
+        "sha": "7918346bf900512f76f58fc7b4929336c8695627",
+        "ext": "zip"
+      },
+      "preview": {
+        "path": "pending/1eff9780/Earthshaker Stariybog.webp",
+        "sha": "858581ded5d8919f66772756f289bdd36cdfd73a",
+        "ext": "webp"
+      }
+    },
+    {
+      "label": "Evgenii",
+      "colors": [
+        "#ff8f8f"
+      ],
+      "zip": {
+        "path": "pending/1eff9780/Earthshaker Stariybog Evgenii.zip",
+        "sha": "5fbd3e14cc75871d5217d74ff1da8e52b13d1343",
+        "ext": "zip"
+      },
+      "preview": {
+        "path": "pending/1eff9780/Earthshaker Stariybog Evgenii.webp",
+        "sha": "1bf1e9248c98011e3730ae92133cd3f20f334e1f",
+        "ext": "webp"
+      }
+    }
+  ],
+  "status": "pending",
+  "createdAt": 1798452837559,
+  "ipFingerprint": "zAANH37i8PmUWRPu17bYQeAU"
+}
