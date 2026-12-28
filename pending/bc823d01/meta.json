@@ -1,0 +1,29 @@
+{
+  "id": "bc823d01",
+  "name": "Tinker True Spellstechies Tru",
+  "category": "other",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "кирпич фиолетовый",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Tinker True Spellstechies Tru",
+  "zip": {
+    "path": "pending/bc823d01/Tinker True Spellstechies Tru.zip",
+    "sha": "b59e652d8b360ca9a826823e35f52175bb2ef82a",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/bc823d01/Tinker True Spellstechies Tru.webp",
+    "sha": "8379ab74cded1f91ba6664e19975afeea02a17a7",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798470358026,
+  "ipFingerprint": "B2f4dzJ4jHBGPsof-NA1HQgG"
+}
