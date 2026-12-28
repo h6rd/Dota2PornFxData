@@ -1,0 +1,31 @@
+{
+  "id": "cab3d23b",
+  "name": "Faceless Void Timeless Void",
+  "category": "heroes",
+  "heroName": "Faceless Void",
+  "subcategory": null,
+  "tags": {
+    "effects": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "Mirik522",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Faceless Void Timeless Void",
+  "zip": {
+    "path": "pending/cab3d23b/Faceless Void Timeless Void.zip",
+    "sha": "8f348494eb11a58948fc4f9965af8bb3d9033279",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/cab3d23b/Faceless Void Timeless Void.webp",
+    "sha": "36e10bbbb2529cc3d2ee55bc0113577da1b45d05",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798471288152,
+  "ipFingerprint": "V1DIZ1NChGwySIkGTe2xnftj"
+}
