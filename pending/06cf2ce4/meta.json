@@ -1,0 +1,32 @@
+{
+  "id": "06cf2ce4",
+  "name": "Visage Night",
+  "category": "heroes",
+  "heroName": "Visage",
+  "subcategory": null,
+  "tags": {
+    "effects": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "Anonymous",
+      "isNew": true,
+      "newAuthorUrl": ""
+    }
+  ],
+  "filenameBase": "Visage Night",
+  "zip": {
+    "path": "pending/06cf2ce4/Visage Night.zip",
+    "sha": "1a54b88de5a2787fc0dadce35131f4f184f89c36",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/06cf2ce4/Visage Night.webp",
+    "sha": "56db77f590d25c78d14134a2fbfc39aec32b3368",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798482232721,
+  "ipFingerprint": "OeHcROB9Sb0dT8GnG-LF6u04"
+}
