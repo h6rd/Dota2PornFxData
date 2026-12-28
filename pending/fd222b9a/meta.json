@@ -1,0 +1,66 @@
+{
+  "id": "fd222b9a",
+  "name": "Invoker Blood Harlord",
+  "category": "heroes",
+  "heroName": "Invoker",
+  "subcategory": null,
+  "tags": {
+    "effects": true,
+    "icons": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "Harlord",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Invoker Blood Harlord",
+  "zip": {
+    "path": "pending/fd222b9a/Invoker Blood Harlord.zip",
+    "sha": "1ad7e5e4415a6b0a56bd20465ed6245e4a0840c8",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/fd222b9a/Invoker Blood Harlord.webp",
+    "sha": "9880aa7ea595cf7eb277f92598a75bbad9cb24d3",
+    "ext": "webp"
+  },
+  "styles": [
+    {
+      "label": "with icon",
+      "colors": [
+        "#ddd4ff"
+      ],
+      "zip": {
+        "path": "pending/fd222b9a/Invoker Blood Harlord.zip",
+        "sha": "1ad7e5e4415a6b0a56bd20465ed6245e4a0840c8",
+        "ext": "zip"
+      },
+      "preview": {
+        "path": "pending/fd222b9a/Invoker Blood Harlord.webp",
+        "sha": "9880aa7ea595cf7eb277f92598a75bbad9cb24d3",
+        "ext": "webp"
+      }
+    },
+    {
+      "label": "without icon",
+      "colors": [
+        "#ff8f8f"
+      ],
+      "zip": {
+        "path": "pending/fd222b9a/Invoker Blood Harlord without icon.zip",
+        "sha": "809e32aceeb9ab43f7eeef6298c830ad7ea15076",
+        "ext": "zip"
+      },
+      "preview": {
+        "path": "pending/fd222b9a/Invoker Blood Harlord without icon.webp",
+        "sha": "9880aa7ea595cf7eb277f92598a75bbad9cb24d3",
+        "ext": "webp"
+      }
+    }
+  ],
+  "status": "pending",
+  "createdAt": 1798467224913,
+  "ipFingerprint": "djG4BG57qHV3_MErdXi3noXg"
+}
