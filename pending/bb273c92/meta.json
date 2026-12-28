@@ -1,0 +1,29 @@
+{
+  "id": "bb273c92",
+  "name": "Waitureally Sound",
+  "category": "sounds",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "waitureally",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Waitureally Sound",
+  "zip": {
+    "path": "pending/bb273c92/Waitureally Sound.zip",
+    "sha": "d3b6705e4f00e12b4c139df3af4cc74390b88fdd",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/bb273c92/Waitureally Sound.webp",
+    "sha": "e07962c72ed9b7a509391a47f67a53ff3fb9e421",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798455390628,
+  "ipFingerprint": "L4jZjn1W1drkctHwjwJyRsQL"
+}
