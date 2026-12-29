@@ -1,0 +1,35 @@
+{
+  "id": "9e7a4720",
+  "name": "Show Networth",
+  "category": "other",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "Anonymous",
+      "isNew": true,
+      "newAuthorUrl": ""
+    },
+    {
+      "type": "source",
+      "url": "Minify",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Show Networth",
+  "zip": {
+    "path": "pending/9e7a4720/Show Networth.zip",
+    "sha": "c3cebd3fd525984b1f801c671315c30ea837e6d1",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/9e7a4720/Show Networth.webp",
+    "sha": "1d19b8fd0251e38da212ade6906a91e1e24337a9",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798562576728,
+  "ipFingerprint": "IxiboS3Ltr8fv-o7haQiBiys"
+}
