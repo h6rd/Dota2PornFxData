@@ -1,0 +1,34 @@
+{
+  "id": "1db9cd00",
+  "name": "Arc Warden Sounds And Taunt",
+  "category": "hero-sounds",
+  "heroName": "Arc Warden",
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "e3e3e3",
+      "isNew": false
+    },
+    {
+      "type": "preview",
+      "url": "https://youtu.be/kUizgfaXj1E",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Arc Warden Sounds And Taunt",
+  "zip": {
+    "path": "pending/1db9cd00/Arc Warden Sounds And Taunt.zip",
+    "sha": "55b76fce950dd10c07833bf8abd7f711a1eb828e",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/1db9cd00/Arc Warden Sounds And Taunt.webp",
+    "sha": "da36cb0cc02c0b2ca4bac70e6b1113b0ac8ac43c",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798556239709,
+  "ipFingerprint": "4ZYtzoYtK90ml5-J_beTHgQy"
+}
