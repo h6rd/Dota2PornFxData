@@ -1,9 +1,9 @@
 {
   "id": "c2fdd78e",
   "name": "Broodmother Broodnaga",
-  "category": "heroes",
+  "category": "hero-items",
   "heroName": "Broodmother",
-  "subcategory": null,
+  "subcategory": "spiderling",
   "tags": {},
   "links": [
     {
