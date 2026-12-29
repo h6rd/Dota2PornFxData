@@ -3,8 +3,10 @@
   "name": "Broodmother Broodnaga",
   "category": "hero-items",
   "heroName": "Broodmother",
-  "subcategory": "spiderling",
-  "tags": {},
+  "subcategory": null,
+  "tags": {
+    "spiderling": true,
+  },
   "links": [
     {
       "type": "author",
