@@ -1,0 +1,2 @@
+vpk==1.4.0 \
+    --hash=sha256:021a40fa28eece9909dfce6f2b55abfd39fff22ac4a4a18ddf7a10afa4c1232f

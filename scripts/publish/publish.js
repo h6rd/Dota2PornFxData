@@ -16,6 +16,35 @@ const RELEASES_DIR = process.env.RELEASES_DIR || "../releases-repo";
 const RELEASES_REPO = process.env.RELEASES_REPO || "h6rd/Dota2PornFx";
 const MIGRATE_SCRIPT = process.env.MIGRATE_SCRIPT || path.join(MAIN_DIR, "scripts/migrate_to_releases.py");
 const STAGE_DIR = process.env.RELEASE_STAGE_DIR || path.join(os.tmpdir(), "release-stage");
+const AUTOFIX_DIR = process.env.AUTOFIX_DIR ? path.resolve(process.env.AUTOFIX_DIR) : "";
+const AUTOFIX_FAILED_MARKER = "AUTOFIX_FAILED.txt";
+const BACKGROUND_CATEGORY = process.env.BG_CATEGORY || "backgrounds";
+
+function zipSource(rel) {
+  if (AUTOFIX_DIR) {
+    const candidate = path.resolve(AUTOFIX_DIR, rel);
+    if (candidate.startsWith(AUTOFIX_DIR + path.sep) && fs.existsSync(candidate)) return candidate;
+  }
+  return path.join(DATA_DIR, rel);
+}
+
+function processedBackgroundIds() {
+  const file = path.join(AUTOFIX_DIR, "processed.txt");
+  if (!fs.existsSync(file)) return new Set();
+  return new Set(fs.readFileSync(file, "utf8").split(/\r?\n/).map((l) => l.trim()).filter(Boolean));
+}
+
+function assertAutofixed(id, meta) {
+  if (!AUTOFIX_DIR || typeof id !== "string") return;
+  const marker = path.resolve(AUTOFIX_DIR, "pending", id, AUTOFIX_FAILED_MARKER);
+  if (marker.startsWith(AUTOFIX_DIR + path.sep) && fs.existsSync(marker)) {
+    const reason = fs.readFileSync(marker, "utf8").split(/\r?\n/)[0].slice(0, 300);
+    throw new ValidationError(`Automatic fix failed: ${reason}`);
+  }
+  if (meta && meta.category === BACKGROUND_CATEGORY && !processedBackgroundIds().has(id)) {
+    throw new ValidationError("Background was not processed by the autofix step (it arrived after that step ran); it will be published on the next run");
+  }
+}
 
 const MAX_NAME_LEN = 80;
 const MAX_MOD_NAME_LEN = 30;
@@ -481,6 +510,7 @@ function syncReleases() {
 }
 
 function publishOne(id, meta, constants, mods, ledger = new Set()) {
+  assertAutofixed(id, meta);
   if (meta && meta.update) return publishUpdate(id, meta, constants, mods, ledger);
   assertField(
     typeof meta.name === "string" && MOD_NAME_RE.test(meta.name) && !MISPLACED_HYPHEN_RE.test(meta.name) &&
@@ -536,7 +566,7 @@ function publishOne(id, meta, constants, mods, ledger = new Set()) {
   const baseFilename = sanitizeFilename(meta.name);
   assertField(baseFilename === meta.filenameBase || !meta.filenameBase, "Invalid filename metadata");
 
-  const srcZipAbs = path.join(DATA_DIR, meta.zip.path);
+  const srcZipAbs = zipSource(meta.zip.path);
   assertField(fs.existsSync(srcZipAbs), "Source zip missing in DATA repo checkout");
 
   let previewFilename = null;
@@ -553,7 +583,7 @@ function publishOne(id, meta, constants, mods, ledger = new Set()) {
     baseFilename,
     meta.preview ? meta.preview.ext : null,
     styleSuffixes || [""],
-    styleDefs ? styleDefs.map((st) => path.join(DATA_DIR, st.zip.path)) : [srcZipAbs],
+    styleDefs ? styleDefs.map((st) => zipSource(st.zip.path)) : [srcZipAbs],
     mods
   );
 
@@ -661,7 +691,7 @@ function publishOne(id, meta, constants, mods, ledger = new Set()) {
     for (const st of styleFiles.slice(1)) {
       const previewAbs = path.join(MAIN_DIR, `assets/previews/${meta.category}/${st.previewName}`);
       fs.mkdirSync(path.dirname(previewAbs), { recursive: true });
-      placeZip(meta.category, st.fileName, path.join(DATA_DIR, st.zip.path));
+      placeZip(meta.category, st.fileName, zipSource(st.zip.path));
       fs.copyFileSync(path.join(DATA_DIR, st.preview.path), previewAbs);
     }
   }
@@ -708,7 +738,7 @@ function publishUpdate(id, meta, constants, mods, ledger = new Set()) {
     "This mod's file is hosted externally and can't be replaced by an update"
   );
 
-  const srcZipAbs = path.join(DATA_DIR, meta.zip.path);
+  const srcZipAbs = zipSource(meta.zip.path);
   const srcPreviewAbs = path.join(DATA_DIR, meta.preview.path);
   assertField(fs.existsSync(srcZipAbs), "Source zip missing in DATA repo checkout");
   assertField(fs.existsSync(srcPreviewAbs), "Source preview missing in DATA repo checkout");
@@ -981,6 +1011,8 @@ module.exports = {
   loadPendingMetas,
   publishOne,
   publishUpdate,
+  zipSource,
+  assertAutofixed,
   clearStage,
   MODS_STORAGE,
 };

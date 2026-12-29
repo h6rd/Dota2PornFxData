@@ -34,6 +34,15 @@ jobs:
           ref: ${{ github.event.pull_request.head.sha }}
           fetch-depth: 1
 
+      - name: Checkout trusted scripts (base branch)
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          path: trusted
+          fetch-depth: 1
+          sparse-checkout: scripts
+          persist-credentials: false
+
       - name: Setup Python
         uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
         with:
@@ -103,7 +112,27 @@ jobs:
           echo "Found ZIP files:"
           echo "$ZIP_FILES"
           export ZIP_FILES
-          python scripts/vpk-inspector.py
+          python trusted/scripts/inspect/vpk-inspector.py
+
+      - name: Preview automatic fixes
+        if: ${{ always() }}
+        continue-on-error: true
+        shell: bash
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          python -m pip install --require-hashes --only-binary=:all: --no-deps -r trusted/scripts/autofix/requirements.txt
+          gh api "repos/${{ github.repository }}/pulls/${{ github.event.pull_request.number }}/files" \
+            --paginate --jq '.[] | select(.status != "removed") | .filename' \
+            | sed -n 's#^pending/\([A-Za-z0-9._-]*\)/.*#\1#p' \
+            | sort -u > "$RUNNER_TEMP/pr-ids.txt"
+          python trusted/scripts/autofix/autofix.py --check --data-dir . --ids-file "$RUNNER_TEMP/pr-ids.txt" --report autofix_note.md
+          if [ -s autofix_note.md ]; then
+            [ -f vpk_report.md ] || echo '<!-- vpk-inspector-report -->' > vpk_report.md
+            printf '\n' >> vpk_report.md
+            cat autofix_note.md >> vpk_report.md
+          fi
 
       - name: Post or Update PR Comment
         if: ${{ always() && hashFiles('vpk_report.md') != '' }}
