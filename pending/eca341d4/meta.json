@@ -1,0 +1,29 @@
+{
+  "id": "eca341d4",
+  "name": "Bex Bogg Madness Dynasty",
+  "category": "hero-sounds",
+  "heroName": "Bex Bogg",
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "Шарбек Гульвижинов",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Bex Bogg Madness Dynasty",
+  "zip": {
+    "path": "pending/eca341d4/Bex Bogg Madness Dynasty.zip",
+    "sha": "7066666892820fd4c1be96c8be97558f18c406db",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/eca341d4/Bex Bogg Madness Dynasty.webp",
+    "sha": "935ad4148a137830d8dcef8efc994e7fb9edae9f",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798549615358,
+  "ipFingerprint": "Po6wgVDyuy-foyoc8CeknghI"
+}
