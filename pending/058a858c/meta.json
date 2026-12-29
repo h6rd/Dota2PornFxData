@@ -1,0 +1,35 @@
+{
+  "id": "058a858c",
+  "name": "Kez Itachi",
+  "category": "heroes",
+  "heroName": "Kez",
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "kostyan",
+      "isNew": false,
+      "locked": true
+    }
+  ],
+  "filenameBase": "Kez Itachi",
+  "zip": {
+    "path": "pending/058a858c/Kez Itachi.zip",
+    "sha": "5525d29908574cfa12a57f72b7c774157f73a744",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/058a858c/Kez Itachi.webp",
+    "sha": "1e5a086f7cb21a6184a1d433cd304e7dbe80ff33",
+    "ext": "webp"
+  },
+  "update": {
+    "name": "Kez Itachi",
+    "file": "Kez Itachi.zip",
+    "preview": "Kez Itachi.webp"
+  },
+  "status": "pending",
+  "createdAt": 1798451415983,
+  "ipFingerprint": "X5eC2oomB6JKtuJbNFyvOHBm"
+}
