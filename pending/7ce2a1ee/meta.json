@@ -1,0 +1,37 @@
+{
+  "id": "7ce2a1ee",
+  "name": "Ambient 24",
+  "category": "backgrounds",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {
+    "video": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "gothprince",
+      "isNew": false
+    },
+    {
+      "type": "source",
+      "url": "https://t.me/umbriferous01",
+      "isNew": false,
+      "direct": true
+    }
+  ],
+  "filenameBase": "Ambient 24",
+  "zip": {
+    "path": "pending/7ce2a1ee/Ambient 24.zip",
+    "sha": "a0b68359bc01a8cf80ef3c907030ba680fee1a02",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/7ce2a1ee/Ambient 24.webp",
+    "sha": "ba94899c111c712c63acb2a5c529356c19c2c957",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798568747597,
+  "ipFingerprint": "n51zN3YGxZkq7w8aNTgSmYAN"
+}
