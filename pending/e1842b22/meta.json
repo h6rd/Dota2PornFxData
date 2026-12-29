@@ -1,0 +1,35 @@
+{
+  "id": "e1842b22",
+  "name": "Pudge Proshaet Teba",
+  "category": "hero-sounds",
+  "heroName": "Pudge",
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "Когда",
+      "isNew": true,
+      "newAuthorUrl": "https://steamcommunity.com/profiles/76561198671980690/"
+    },
+    {
+      "type": "preview",
+      "url": "https://youtu.be/JY-h60LyBQk",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Pudge Proshaet Teba",
+  "zip": {
+    "path": "pending/e1842b22/Pudge Proshaet Teba.zip",
+    "sha": "06fb2c68b0f3a1e1deb9875cc7c1b67c25fc50d4",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/e1842b22/Pudge Proshaet Teba.webp",
+    "sha": "638287e8e505ab012260bf85599f74d423434301",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798555460594,
+  "ipFingerprint": "GWtwar_NGagtOWJTQleUlHNT"
+}
