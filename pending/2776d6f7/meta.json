@@ -1,0 +1,35 @@
+{
+  "id": "2776d6f7",
+  "name": "Alchemist Taunt Malo Polovin",
+  "category": "hero-sounds",
+  "heroName": "Alchemist",
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "Когда",
+      "isNew": true,
+      "newAuthorUrl": ""
+    },
+    {
+      "type": "preview",
+      "url": "https://youtu.be/KivD2TW6jhg",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Alchemist Taunt Malo Polovin",
+  "zip": {
+    "path": "pending/2776d6f7/Alchemist Taunt Malo Polovin.zip",
+    "sha": "4e8fa36cb8bf89e52f7e1a2a983fe20c7fce8599",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/2776d6f7/Alchemist Taunt Malo Polovin.webp",
+    "sha": "6a46689fcd55244b9088ded687d9b4e385ff3c77",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798561424842,
+  "ipFingerprint": "GWtwar_NGagtOWJTQleUlHNT"
+}
