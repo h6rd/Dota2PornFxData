@@ -1,0 +1,29 @@
+{
+  "id": "c4a58460",
+  "name": "Pug Tree",
+  "category": "trees",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "danier",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Pug Tree",
+  "zip": {
+    "path": "pending/c4a58460/Pug Tree.zip",
+    "sha": "2ad03f7f8c579c7a6db0437acfb009c08b8bde2f",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/c4a58460/Pug Tree.webp",
+    "sha": "723e9dad8b7fdfc4083be78e8105472e9d562560",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798644394188,
+  "ipFingerprint": "9xXCuvSj2jhQBQJ9J5V6mpp2"
+}
