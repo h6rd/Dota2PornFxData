@@ -1,0 +1,33 @@
+{
+  "id": "2ca85e09",
+  "name": "Chaos Knight Burning Legion",
+  "category": "heroes",
+  "heroName": "Chaos Knight",
+  "subcategory": null,
+  "tags": {
+    "effects": true,
+    "icons": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "bldthx",
+      "isNew": true,
+      "newAuthorUrl": "https://t.me/vpkbldthx"
+    }
+  ],
+  "filenameBase": "Chaos Knight Burning Legion",
+  "zip": {
+    "path": "pending/2ca85e09/Chaos Knight Burning Legion.zip",
+    "sha": "2bc6bf61b1ffa327f55d1ee33d5c09384408463f",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/2ca85e09/Chaos Knight Burning Legion.webp",
+    "sha": "f4721fb553f35e95bc6f4e72b90effd904715b15",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798631319561,
+  "ipFingerprint": "PbPjTG8DzOez-pkfMyYm5_9Y"
+}
