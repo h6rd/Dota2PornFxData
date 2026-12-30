@@ -1,0 +1,37 @@
+{
+  "id": "62c1afa5",
+  "name": "Spectre Crescent Huntress",
+  "category": "heroes",
+  "heroName": "Spectre",
+  "subcategory": null,
+  "tags": {
+    "effects": true
+  },
+  "links": [
+    {
+      "type": "modded",
+      "url": "bldthx",
+      "isNew": true,
+      "newAuthorUrl": "https://t.me/vpkbldthx"
+    },
+    {
+      "type": "author",
+      "url": "Harlord",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Spectre Crescent Huntress",
+  "zip": {
+    "path": "pending/62c1afa5/Spectre Crescent Huntress.zip",
+    "sha": "9b039d346dae195ce57caa35d12385c0180bbffd",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/62c1afa5/Spectre Crescent Huntress.webp",
+    "sha": "c8585252ba7feb2e0909c6fec130da554a762995",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798644870371,
+  "ipFingerprint": "NMFJZB4UdDRw1kH92-zY1x7X"
+}
