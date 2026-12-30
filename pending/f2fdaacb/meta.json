@@ -1,0 +1,32 @@
+{
+  "id": "f2fdaacb",
+  "name": "Kan3K1 K3N",
+  "category": "backgrounds",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {
+    "image": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "babyswishh",
+      "isNew": true,
+      "newAuthorUrl": "https://www.twitch.tv/n1dexa"
+    }
+  ],
+  "filenameBase": "Kan3K1 K3N",
+  "zip": {
+    "path": "pending/f2fdaacb/Kan3K1 K3N.zip",
+    "sha": "0f344c82aa13f97db3c27e8463e04587650efe93",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/f2fdaacb/Kan3K1 K3N.webp",
+    "sha": "1fe50c84856cfdbbb963a786a9815a71584ce969",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798666596509,
+  "ipFingerprint": "NMkXtgI4hOZCEPFFPWrjtjb9"
+}
