@@ -1,0 +1,32 @@
+{
+  "id": "46f4a48d",
+  "name": "Keeper Of The Light Bratan",
+  "category": "heroes",
+  "heroName": "Keeper of the Light",
+  "subcategory": null,
+  "tags": {
+    "effects": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "opiumseed",
+      "isNew": true,
+      "newAuthorUrl": ""
+    }
+  ],
+  "filenameBase": "Keeper Of The Light Bratan",
+  "zip": {
+    "path": "pending/46f4a48d/Keeper Of The Light Bratan.zip",
+    "sha": "8c184d9705edfea8c69bfcde1d87b67e51598669",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/46f4a48d/Keeper Of The Light Bratan.webp",
+    "sha": "0c67f6e1f7b87093e0f332bcf47aba837c5c5049",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798656277002,
+  "ipFingerprint": "GCdhBtghwQsHEa2XXbYh4Cva"
+}
