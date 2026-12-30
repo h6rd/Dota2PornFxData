@@ -9,10 +9,15 @@
   },
   "links": [
     {
-      "type": "author",
+      "type": "modded",
       "url": "bldthx",
       "isNew": true,
       "newAuthorUrl": "https://t.me/vpkbldthx"
+    },
+    {
+      "type": "author",
+      "url": "Harlord",
+      "isNew": false,
     }
   ],
   "filenameBase": "Spectre Crescent Huntress",
