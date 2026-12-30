@@ -1,0 +1,33 @@
+{
+  "id": "1581aa5c",
+  "name": "Test",
+  "category": "heroes",
+  "heroName": "Juggernaut",
+  "subcategory": null,
+  "tags": {
+    "effects": true,
+    "icons": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "Zalupka",
+      "isNew": true,
+      "newAuthorUrl": ""
+    }
+  ],
+  "filenameBase": "Test",
+  "zip": {
+    "path": "pending/1581aa5c/Test.zip",
+    "sha": "00e982e3104cd92e947b8dedefe21d8acf37ace8",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/1581aa5c/Test.webp",
+    "sha": "b8ff43a9429fb28d877075274a2285c7e975a143",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798612631281,
+  "ipFingerprint": "uxFLUKBdKyvTs4fTCOouu2uT"
+}
