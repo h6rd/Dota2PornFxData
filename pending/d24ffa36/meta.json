@@ -1,0 +1,31 @@
+{
+  "id": "d24ffa36",
+  "name": "Enigma Black Hole",
+  "category": "heroes",
+  "heroName": "Enigma",
+  "subcategory": null,
+  "tags": {
+    "effects": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "Mirik522",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Enigma Black Hole",
+  "zip": {
+    "path": "pending/d24ffa36/Enigma Black Hole.zip",
+    "sha": "5014574ff5e93c48b7a3b3ce66052e4ee81e2881",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/d24ffa36/Enigma Black Hole.webp",
+    "sha": "0f39337af76a82218b43365a0b6a63543fbe83af",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798601648834,
+  "ipFingerprint": "dViQSSjdT7t1s51cU-LLFK3H"
+}
