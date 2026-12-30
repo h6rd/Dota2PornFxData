@@ -1,0 +1,33 @@
+{
+  "id": "fcecf2e5",
+  "name": "Viper Immortal",
+  "category": "heroes",
+  "heroName": "Viper",
+  "subcategory": null,
+  "tags": {
+    "effects": true,
+    "icons": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "bldthx",
+      "isNew": true,
+      "newAuthorUrl": "https://t.me/vpkbldthx"
+    }
+  ],
+  "filenameBase": "Viper Immortal",
+  "zip": {
+    "path": "pending/fcecf2e5/Viper Immortal.zip",
+    "sha": "1253589185b937a8f3fa65649add9baefd466038",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/fcecf2e5/Viper Immortal.webp",
+    "sha": "05d7d18a5480791455fa24721abd0d64edb74438",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798644710377,
+  "ipFingerprint": "NMFJZB4UdDRw1kH92-zY1x7X"
+}
