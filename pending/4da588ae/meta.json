@@ -1,0 +1,33 @@
+{
+  "id": "4da588ae",
+  "name": "Muerta Kurumi Tokisaki",
+  "category": "heroes",
+  "heroName": "Muerta",
+  "subcategory": null,
+  "tags": {
+    "effects": true,
+    "icons": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "gothbleed",
+      "isNew": true,
+      "newAuthorUrl": "https://discord.com/users/952197145321164812"
+    }
+  ],
+  "filenameBase": "Muerta Kurumi Tokisaki",
+  "zip": {
+    "path": "pending/4da588ae/Muerta Kurumi Tokisaki.zip",
+    "sha": "88df57688cc4a8a1d70dfa90ec5f504d2b6b9a88",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/4da588ae/Muerta Kurumi Tokisaki.webp",
+    "sha": "d129967ddc93a1871034ea3a6ef0aa8b919b8485",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798675519530,
+  "ipFingerprint": "zltgsLY_C9PWOmNbRCBdvV8V"
+}
