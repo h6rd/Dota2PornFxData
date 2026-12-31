@@ -1,0 +1,32 @@
+{
+  "id": "2766eb55",
+  "name": "Kaneki Na Stule",
+  "category": "backgrounds",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {
+    "video": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "turboglist",
+      "isNew": true,
+      "newAuthorUrl": ""
+    }
+  ],
+  "filenameBase": "Kaneki Na Stule",
+  "zip": {
+    "path": "pending/2766eb55/Kaneki Na Stule.zip",
+    "sha": "9043e1d400d89c5a69ee4eaa8df293a8ae3dc3ae",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/2766eb55/Kaneki Na Stule.webp",
+    "sha": "1ca801e0bdbcefc3c946a5bd4c558f77d165fadc",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798742606418,
+  "ipFingerprint": "3K1oeKz0EVoF2nTpe87iKmpI"
+}
