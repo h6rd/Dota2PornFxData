@@ -1,0 +1,30 @@
+{
+  "id": "a6a517ee",
+  "name": "Lol Cursor",
+  "category": "other",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "Anonymous",
+      "isNew": true,
+      "newAuthorUrl": ""
+    }
+  ],
+  "filenameBase": "Lol Cursor",
+  "zip": {
+    "path": "pending/a6a517ee/Lol Cursor.zip",
+    "sha": "48b21fec5c26ccbda7e1c832fd4d495783ad9baf",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/a6a517ee/Lol Cursor.webp",
+    "sha": "b54b6ba765f65104a4b9798c5ec8edbdb926e5fd",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798690707106,
+  "ipFingerprint": "WhBsgQ0aFjcWwQk6hbB7ro8L"
+}
