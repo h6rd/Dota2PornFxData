@@ -1,0 +1,29 @@
+{
+  "id": "0b63f080",
+  "name": "Cursed Spell Radius",
+  "category": "other",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "YZT",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Cursed Spell Radius",
+  "zip": {
+    "path": "pending/0b63f080/Cursed Spell Radius.zip",
+    "sha": "ded35558abd0c665f3215b3b84206d6627e43903",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/0b63f080/Cursed Spell Radius.webp",
+    "sha": "c2ea64b1205981e0751423bc9d7cf5d993cf9427",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798665228887,
+  "ipFingerprint": "TrylAp0JyUEAdVABlSwAAqjb"
+}
