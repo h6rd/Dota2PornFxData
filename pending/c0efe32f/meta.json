@@ -1,0 +1,38 @@
+{
+  "id": "c0efe32f",
+  "name": "Kez Black Ronin",
+  "category": "heroes",
+  "heroName": "Kez",
+  "subcategory": null,
+  "tags": {
+    "effects": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "eternalxsadness",
+      "isNew": true,
+      "newAuthorUrl": "https://t.me/eternalsadnessclub"
+    },
+    {
+      "type": "author",
+      "url": "フeternal tiltedフ sad",
+      "isNew": true,
+      "newAuthorUrl": ""
+    }
+  ],
+  "filenameBase": "Kez Black Ronin",
+  "zip": {
+    "path": "pending/c0efe32f/Kez Black Ronin.zip",
+    "sha": "d4391163560cd6c331bcda3f13c548ef6356bfce",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/c0efe32f/Kez Black Ronin.webp",
+    "sha": "99d38d2ffc009aad665febf91c7c94c2290017f7",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798798322763,
+  "ipFingerprint": "gGgFxYGRQNbye-sN1gpbLRJU"
+}
