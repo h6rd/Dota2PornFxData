@@ -1,0 +1,31 @@
+{
+  "id": "79319985",
+  "name": "Daenerys",
+  "category": "backgrounds",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {
+    "image": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "ittem",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Daenerys",
+  "zip": {
+    "path": "pending/79319985/Daenerys.zip",
+    "sha": "dce4d9e3964d6866b06736fd245b3069691762f5",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/79319985/Daenerys.webp",
+    "sha": "14aa96c627f5cf57f2aa79d9f4b434a4235476d4",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798768816615,
+  "ipFingerprint": "rAqoWKix2YCrzgwwp88wG4SL"
+}
