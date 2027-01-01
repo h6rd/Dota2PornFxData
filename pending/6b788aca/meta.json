@@ -1,0 +1,37 @@
+{
+  "id": "6b788aca",
+  "name": "Jenna Wallpaper",
+  "category": "backgrounds",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {
+    "image": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "ittem",
+      "isNew": false,
+      "locked": true
+    }
+  ],
+  "filenameBase": "Jenna Wallpaper",
+  "zip": {
+    "path": "pending/6b788aca/Jenna Wallpaper.zip",
+    "sha": "d467a769c720dd85e70a083150ca4c3f94358e6d",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/6b788aca/Jenna Wallpaper.webp",
+    "sha": "468ef5e3c6863525016601c4d3d14c6205945a68",
+    "ext": "webp"
+  },
+  "update": {
+    "name": "Jenna Wallpaper",
+    "file": "Jenna Wallpaper.zip",
+    "preview": "Jenna Wallpaper.webp"
+  },
+  "status": "pending",
+  "createdAt": 1798768067600,
+  "ipFingerprint": "rAqoWKix2YCrzgwwp88wG4SL"
+}
