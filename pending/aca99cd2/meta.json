@@ -1,0 +1,33 @@
+{
+  "id": "aca99cd2",
+  "name": "Warlock Warlok 8Zmeuka8",
+  "category": "heroes",
+  "heroName": "Warlock",
+  "subcategory": null,
+  "tags": {
+    "effects": true,
+    "icons": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "ansuff",
+      "isNew": true,
+      "newAuthorUrl": ""
+    }
+  ],
+  "filenameBase": "Warlock Warlok 8Zmeuka8",
+  "zip": {
+    "path": "pending/aca99cd2/Warlock Warlok 8Zmeuka8.zip",
+    "sha": "032f2381e8d07b2647d7207a553d849389adae61",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/aca99cd2/Warlock Warlok 8Zmeuka8.webp",
+    "sha": "4e4cec43e16bbde732aa1dbee388efaee96a89d3",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798827097578,
+  "ipFingerprint": "roUZadu0lBd__b-KhlFQ96f5"
+}
