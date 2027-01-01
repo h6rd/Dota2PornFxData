@@ -1,0 +1,32 @@
+{
+  "id": "089e287a",
+  "name": "Earth Spirit Zdraviy",
+  "category": "heroes",
+  "heroName": "Earth Spirit",
+  "subcategory": null,
+  "tags": {
+    "effects": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "Olek",
+      "isNew": true,
+      "newAuthorUrl": ""
+    }
+  ],
+  "filenameBase": "Earth Spirit Zdraviy",
+  "zip": {
+    "path": "pending/089e287a/Earth Spirit Zdraviy.zip",
+    "sha": "619d3af7ab24bfccaf3c34d9203f339426d8c1c4",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/089e287a/Earth Spirit Zdraviy.webp",
+    "sha": "b395edadfe41d27de60868d4cdbd6a4a63b84e5f",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798772797493,
+  "ipFingerprint": "4Z1IUBOJku3kBl9OzIjO6AkQ"
+}
