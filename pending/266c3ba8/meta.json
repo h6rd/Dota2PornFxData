@@ -1,0 +1,31 @@
+{
+  "id": "266c3ba8",
+  "name": "Daenerys Better Quality",
+  "category": "backgrounds",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {
+    "image": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "ittem",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Daenerys Better Quality",
+  "zip": {
+    "path": "pending/266c3ba8/Daenerys Better Quality.zip",
+    "sha": "546e55c28c48a0e0a095361f8f0bb0386a83f36a",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/266c3ba8/Daenerys Better Quality.webp",
+    "sha": "153c6332a7a55db2031fcb9a762a6ed30f6d7fce",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798819268343,
+  "ipFingerprint": "rAqoWKix2YCrzgwwp88wG4SL"
+}
