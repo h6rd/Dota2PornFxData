@@ -1,0 +1,30 @@
+{
+  "id": "80753f24",
+  "name": "Warlock Roblox",
+  "category": "heroes",
+  "heroName": "Warlock",
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "ansuff",
+      "isNew": true,
+      "newAuthorUrl": ""
+    }
+  ],
+  "filenameBase": "Warlock Roblox",
+  "zip": {
+    "path": "pending/80753f24/Warlock Roblox.zip",
+    "sha": "e2dbe4ba16cc973f9b9c683d697d06586ebfd4ce",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/80753f24/Warlock Roblox.webp",
+    "sha": "cbc091384b870b87f33831a8a34c1a440aa6d719",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798809510005,
+  "ipFingerprint": "roUZadu0lBd__b-KhlFQ96f5"
+}
