@@ -1,0 +1,33 @@
+{
+  "id": "0d3a1299",
+  "name": "Templar Assassin Fire",
+  "category": "heroes",
+  "heroName": "Templar Assassin",
+  "subcategory": null,
+  "tags": {
+    "effects": true,
+    "icons": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "bldthx",
+      "isNew": true,
+      "newAuthorUrl": "https://t.me/vpkbldthx"
+    }
+  ],
+  "filenameBase": "Templar Assassin Fire",
+  "zip": {
+    "path": "pending/0d3a1299/Templar Assassin Fire.zip",
+    "sha": "a5619ae1043d4ac9d8bf8dc9bb9036c81ccfe62f",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/0d3a1299/Templar Assassin Fire.webp",
+    "sha": "dd623f427d958834f0d60b325b427e73e4cb627f",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798644785947,
+  "ipFingerprint": "NMFJZB4UdDRw1kH92-zY1x7X"
+}
