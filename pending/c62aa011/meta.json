@@ -1,0 +1,33 @@
+{
+  "id": "c62aa011",
+  "name": "Queenslayer Kez",
+  "category": "heroes",
+  "heroName": "Kez",
+  "subcategory": null,
+  "tags": {
+    "effects": true,
+    "icons": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "волк с луз-стрик",
+      "isNew": true,
+      "newAuthorUrl": "https://steamcommunity.com/profiles/76561199434880155/"
+    }
+  ],
+  "filenameBase": "Queenslayer Kez",
+  "zip": {
+    "path": "pending/c62aa011/Queenslayer Kez.zip",
+    "sha": "8a34c7df64445dc18784b6640e6801c85495f22f",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/c62aa011/Queenslayer Kez.webp",
+    "sha": "a2ade98083e9253f83d0c9ac6b8421236b8c9960",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798790395791,
+  "ipFingerprint": "mnbeq0XlWIujXpVFM4TJLEnq"
+}
