@@ -1,0 +1,32 @@
+{
+  "id": "3ad94a2e",
+  "name": "Verity Juggernaut",
+  "category": "heroes",
+  "heroName": "Juggernaut",
+  "subcategory": null,
+  "tags": {
+    "effects": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "пенис",
+      "isNew": true,
+      "newAuthorUrl": ""
+    }
+  ],
+  "filenameBase": "Verity Juggernaut",
+  "zip": {
+    "path": "pending/3ad94a2e/Verity Juggernaut.zip",
+    "sha": "079e0c49f2f57d41eabb3877e33ed45a9b8c775d",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/3ad94a2e/Verity Juggernaut.webp",
+    "sha": "44db154458a98c0af5dbf7a69de81b33b2f177f6",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798827820871,
+  "ipFingerprint": "oYe6z22RmKX5GnunMiYo2qI6"
+}
