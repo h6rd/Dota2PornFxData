@@ -1,0 +1,30 @@
+{
+  "id": "263736a2",
+  "name": "Keeper Of The Light Beanie Hat",
+  "category": "heroes",
+  "heroName": "Keeper of the Light",
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "пенис",
+      "isNew": true,
+      "newAuthorUrl": ""
+    }
+  ],
+  "filenameBase": "Keeper Of The Light Beanie Hat",
+  "zip": {
+    "path": "pending/263736a2/Keeper Of The Light Beanie Hat.zip",
+    "sha": "6800884d9c2f6ce6e7071561a2f63bc466cc02d2",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/263736a2/Keeper Of The Light Beanie Hat.webp",
+    "sha": "171309ff9f80de8d0686fd14930ccd571678c69d",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798828343146,
+  "ipFingerprint": "oYe6z22RmKX5GnunMiYo2qI6"
+}
