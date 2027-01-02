@@ -5,7 +5,14 @@ import sys
 import zipfile
 import ipaddress
 import json
+import struct
 from urllib.parse import urlsplit
+
+sys.path.insert(
+    0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "autofix")
+)
+
+from vpk_fix import read_tree
 
 CLI = os.environ["S2V_CLI"]
 MAX_VPK_BYTES = 100 * 1024 * 1024
@@ -526,6 +533,30 @@ def render_security():
     return lines
 
 
+def find_empty_files(vpk_file):
+    with open(vpk_file, "rb") as fh:
+        data = fh.read()
+    try:
+        _, version, tree_size = struct.unpack_from("<3I", data, 0)
+        header = {1: 12, 2: 28}[version]
+        base = header + tree_size
+        entries, _ = read_tree(data[header:base] + bytes(2))
+    except (KeyError, ValueError, struct.error):
+        return [], 0
+    missing = []
+    for ext, folder, name, _, archive, offset, length, preload in entries:
+        if archive != 0x7FFF:
+            lost = length > 0
+        else:
+            lost = base + offset + length > len(data)
+        if lost or length + len(preload) == 0:
+            path = name + b"." + ext
+            if folder != b" ":
+                path = folder + b"/" + path
+            missing.append(clean(path.decode("utf-8", "replace")))
+    return missing, len(entries)
+
+
 def inspect(zip_file, index):
     with zipfile.ZipFile(zip_file) as zf:
         file_infos = [i for i in zf.infolist() if not i.is_dir()]
@@ -603,6 +634,28 @@ def inspect(zip_file, index):
             return corrupt(
                 "the file does not start with a VPK signature (wrong file type)"
             )
+
+    missing, total = find_empty_files(vpk_file)
+    if missing:
+        print(f"::error::Empty files in {zip_file}: {len(missing)} of {total}")
+        listing = missing[:MAX_SHOWN]
+        if len(missing) > MAX_SHOWN:
+            listing.append(f"... ({len(missing) - MAX_SHOWN} more)")
+        return False, [
+            "⚠️ **Rejected: the files in this `.vpk` are empty.**",
+            "",
+            f"- **File:** `{vpk_name}`",
+            f"- **Size:** {written} bytes",
+            f"- **Empty files:** {len(missing)} of {total}",
+            "",
+            "~~~~~text",
+            *listing,
+            "~~~~~",
+            "",
+            "The archive lists these files but does not contain their data "
+            "(for example, only `_dir.vpk` was packed without its `_000.vpk` parts). "
+            "Re-pack the mod into a single `.vpk` and resubmit.",
+        ]
 
     try:
         proc = subprocess.run(
