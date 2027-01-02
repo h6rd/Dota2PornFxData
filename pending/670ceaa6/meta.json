@@ -1,0 +1,31 @@
+{
+  "id": "670ceaa6",
+  "name": "Kurumi After Class",
+  "category": "backgrounds",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {
+    "video": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "gothbleed",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Kurumi After Class",
+  "zip": {
+    "path": "pending/670ceaa6/Kurumi After Class.zip",
+    "sha": "f9e55693bbce7a9ed4bfc538cddb825bcae501d2",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/670ceaa6/Kurumi After Class.webp",
+    "sha": "6e262c494a352308ef0b6f8a02900cfb3699e031",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798877919699,
+  "ipFingerprint": "8eQrdhJ9PJxVPo3mGwdSalHn"
+}
