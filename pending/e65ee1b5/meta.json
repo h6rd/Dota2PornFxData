@@ -1,0 +1,29 @@
+{
+  "id": "e65ee1b5",
+  "name": "Kurumi Noir HUD",
+  "category": "huds",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "gothbleed",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Kurumi Noir HUD",
+  "zip": {
+    "path": "pending/e65ee1b5/Kurumi Noir HUD.zip",
+    "sha": "22d3fc4f8a7960fefe0cff58d510691db3dabdc4",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/e65ee1b5/Kurumi Noir HUD.webp",
+    "sha": "2cbc48adc9007f47ed5427b36d4cda55b322aee2",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798877329941,
+  "ipFingerprint": "8eQrdhJ9PJxVPo3mGwdSalHn"
+}
