@@ -1,0 +1,34 @@
+{
+  "id": "af57a9f2",
+  "name": "Hero Picked Tcoaal",
+  "category": "sounds",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "XIIIpsiblade",
+      "isNew": false
+    },
+    {
+      "type": "preview",
+      "url": "https://youtu.be/SbBywrtlDSw",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Hero Picked Tcoaal",
+  "zip": {
+    "path": "pending/af57a9f2/Hero Picked Tcoaal.zip",
+    "sha": "ebb314b1dbcf05bc9d21099eb9515855fdc32119",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/af57a9f2/Hero Picked Tcoaal.webp",
+    "sha": "c7e36e78c3b048e3a2b597d72971f54903327781",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798854964316,
+  "ipFingerprint": "Nuvbz5ix-Jqd5pdWI-dlcHFp"
+}
