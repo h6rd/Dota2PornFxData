@@ -1,0 +1,31 @@
+{
+  "id": "da59dcaf",
+  "name": "Kurumi Sugar Rush",
+  "category": "backgrounds",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {
+    "video": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "gothbleed",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Kurumi Sugar Rush",
+  "zip": {
+    "path": "pending/da59dcaf/Kurumi Sugar Rush.zip",
+    "sha": "380514ff53ffd321ea41e2dbf0e986807fc5b54c",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/da59dcaf/Kurumi Sugar Rush.webp",
+    "sha": "ced0c9fbd543654a5beac29c4a4d7d2c8a20b07a",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798878094978,
+  "ipFingerprint": "8eQrdhJ9PJxVPo3mGwdSalHn"
+}
