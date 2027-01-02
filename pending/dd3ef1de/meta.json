@@ -1,0 +1,37 @@
+{
+  "id": "dd3ef1de",
+  "name": "Bex Bogg Better Goth",
+  "category": "heroes",
+  "heroName": "Bex Bogg",
+  "subcategory": null,
+  "tags": {
+    "effects": true,
+    "icons": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "шемле",
+      "isNew": false
+    },
+    {
+      "type": "modded",
+      "url": "gothbleed",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Bex Bogg Better Goth",
+  "zip": {
+    "path": "pending/dd3ef1de/Bex Bogg Better Goth.zip",
+    "sha": "b94ceaa92087dae605c06e25878eb8420a27f45e",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/dd3ef1de/Bex Bogg Better Goth.webp",
+    "sha": "328f09582fb2ec6947dcbc1a793194993ae51102",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798887666311,
+  "ipFingerprint": "-X_7K9P9OPV0Yaf34dfoqtZH"
+}
