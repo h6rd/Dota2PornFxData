@@ -1,0 +1,30 @@
+{
+  "id": "556c6b30",
+  "name": "Meepo Bog",
+  "category": "heroes",
+  "heroName": "Meepo",
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "Anonymous",
+      "isNew": true,
+      "newAuthorUrl": ""
+    }
+  ],
+  "filenameBase": "Meepo Bog",
+  "zip": {
+    "path": "pending/556c6b30/Meepo Bog.zip",
+    "sha": "3a661a126dd56166ab1e3caf1aca6b615a2c5610",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/556c6b30/Meepo Bog.webp",
+    "sha": "6e7731fe79c59084cd764f0c9abf0fda0d21a99d",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798863235919,
+  "ipFingerprint": "nX-GqbdCN0fEWr5ewX19aHc1"
+}
