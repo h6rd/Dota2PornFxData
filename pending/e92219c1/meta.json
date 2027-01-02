@@ -1,0 +1,31 @@
+{
+  "id": "e92219c1",
+  "name": "Kurumi Blue Reverie",
+  "category": "backgrounds",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {
+    "video": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "gothbleed",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Kurumi Blue Reverie",
+  "zip": {
+    "path": "pending/e92219c1/Kurumi Blue Reverie.zip",
+    "sha": "4380e654a6c8bb4e2604ba07950c852ec51280ae",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/e92219c1/Kurumi Blue Reverie.webp",
+    "sha": "c2286af9c4425a4e729d56fac1acb09e6befdd99",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798887890531,
+  "ipFingerprint": "z2AKqxeXfos_UBnSeXq_6x19"
+}
