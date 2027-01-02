@@ -1,0 +1,30 @@
+{
+  "id": "4180aa9c",
+  "name": "heaven megakill",
+  "category": "mega-kill",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {},
+  "links": [
+    {
+      "type": "author",
+      "url": "skkdjskdjwkekdi8e88w9w99393848",
+      "isNew": true,
+      "newAuthorUrl": ""
+    }
+  ],
+  "filenameBase": "heaven megakill",
+  "zip": {
+    "path": "pending/4180aa9c/heaven megakill.zip",
+    "sha": "58951b5163fb1f4e554c04c527f37f7fd74bcd50",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/4180aa9c/heaven megakill.webp",
+    "sha": "d82c9dcf1dc2ce0b3cc3b6c8052b46df741259af",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798851119104,
+  "ipFingerprint": "UMcAFV4uIoCYq28cBJwgHLXk"
+}
