@@ -1,0 +1,37 @@
+{
+  "id": "d456b50d",
+  "name": "Ambient 38",
+  "category": "backgrounds",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {
+    "video": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "gothprince",
+      "isNew": false
+    },
+    {
+      "type": "source",
+      "url": "https://t.me/umbriferous01",
+      "isNew": false,
+      "direct": true
+    }
+  ],
+  "filenameBase": "Ambient 38",
+  "zip": {
+    "path": "pending/d456b50d/Ambient 38.zip",
+    "sha": "1177f83b3cae0c491673c429b10f4a53448551f9",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/d456b50d/Ambient 38.webp",
+    "sha": "0959fc00d13695fea21ff0842f9cb89f3bbb668b",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798885875325,
+  "ipFingerprint": "n51zN3YGxZkq7w8aNTgSmYAN"
+}
