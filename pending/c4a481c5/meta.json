@@ -1,0 +1,32 @@
+{
+  "id": "c4a481c5",
+  "name": "Blue Archive Tsukatsuki Rio",
+  "category": "backgrounds",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {
+    "image": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "ShxdowBorn",
+      "isNew": true,
+      "newAuthorUrl": "https://steamcommunity.com/id/SHXDOWBORN/"
+    }
+  ],
+  "filenameBase": "Blue Archive Tsukatsuki Rio",
+  "zip": {
+    "path": "pending/c4a481c5/Blue Archive Tsukatsuki Rio.zip",
+    "sha": "16a6ad4640d587ba1d047565c8c51ff5329eefe6",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/c4a481c5/Blue Archive Tsukatsuki Rio.webp",
+    "sha": "485325bef621ab5483aa3689e1346f84c40826e5",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798888506053,
+  "ipFingerprint": "j42B8yuL6G5P9tkElFrtDGS3"
+}
