@@ -1,0 +1,31 @@
+{
+  "id": "d3f01843",
+  "name": "Kurumi Crimson Dusk",
+  "category": "backgrounds",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {
+    "video": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "gothbleed",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Kurumi Crimson Dusk",
+  "zip": {
+    "path": "pending/d3f01843/Kurumi Crimson Dusk.zip",
+    "sha": "82e912b004336d477da35d961f5c4e9a70eb2074",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/d3f01843/Kurumi Crimson Dusk.webp",
+    "sha": "f89ad366f5b6b0aa26611a60f251418f4588a7a7",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798877991719,
+  "ipFingerprint": "8eQrdhJ9PJxVPo3mGwdSalHn"
+}
