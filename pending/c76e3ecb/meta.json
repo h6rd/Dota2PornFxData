@@ -1,0 +1,31 @@
+{
+  "id": "c76e3ecb",
+  "name": "Kurumi Midnight Waltz",
+  "category": "backgrounds",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {
+    "video": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "gothbleed",
+      "isNew": false
+    }
+  ],
+  "filenameBase": "Kurumi Midnight Waltz",
+  "zip": {
+    "path": "pending/c76e3ecb/Kurumi Midnight Waltz.zip",
+    "sha": "73c507500d3c58d814154c9aaad88f2191f21b85",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/c76e3ecb/Kurumi Midnight Waltz.webp",
+    "sha": "7818d797d8156625ddb1e32ffefe3ac3b5dd8d4d",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798888119950,
+  "ipFingerprint": "-X_7K9P9OPV0Yaf34dfoqtZH"
+}
