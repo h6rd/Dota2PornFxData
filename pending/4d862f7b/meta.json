@@ -1,0 +1,37 @@
+{
+  "id": "4d862f7b",
+  "name": "Ambient 47",
+  "category": "backgrounds",
+  "heroName": null,
+  "subcategory": null,
+  "tags": {
+    "video": true
+  },
+  "links": [
+    {
+      "type": "author",
+      "url": "gothprince",
+      "isNew": false
+    },
+    {
+      "type": "source",
+      "url": "https://t.me/umbriferous01",
+      "isNew": false,
+      "direct": true
+    }
+  ],
+  "filenameBase": "Ambient 47",
+  "zip": {
+    "path": "pending/4d862f7b/Ambient 47.zip",
+    "sha": "23b6eb7f0cf24d8a0872a977f52cb10e92c4b6e9",
+    "ext": "zip"
+  },
+  "preview": {
+    "path": "pending/4d862f7b/Ambient 47.webp",
+    "sha": "86c3b0d1e64ae6586df3e6efebbe478bfa0d9ce5",
+    "ext": "webp"
+  },
+  "status": "pending",
+  "createdAt": 1798885514687,
+  "ipFingerprint": "n51zN3YGxZkq7w8aNTgSmYAN"
+}
